@@ -1,0 +1,246 @@
+**2025年4月3日更新。**
+
+***
+
+**一、Mac Hiddify免费翻墙软件**
+
+Mac客户端 Hiddify 2.5.7客户端 文件名称：Hiddify-MacOS.dmg
+
+[下载地址1](https://d2.freessr2.xyz/Hiddify-MacOS.dmg)
+[下载地址2](https://d.dtku35.xyz/Hiddify-MacOS.dmg)
+[下载地址3](https://free.zhujicn2.net/Hiddify-MacOS.dmg)
+[github最新版下载](https://github.com/hiddify/hiddify-app/releases)
+
+[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+
+MAC安装：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-002.jpg)
+
+MAC启动：
+
+⚠️【必读】如提示：无法打开“Hiddify”，看下图解决方案【按1、2、3、4 红字顺序操作】。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-001.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-003.jpg)
+
+安装好后，点击+新的配置文件，找到v2ray节点的一键导入链接，复制链接，点击“剪贴板添加”。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-004.jpg)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-005.jpg)
+
+***
+
+**二、Mac ss/ssr免费翻墙软件**
+
+[全平台SS/SSR客户端下载汇总](http://www.mediafire.com/folder/sfqz8bmodqdx5/shadowsocks相关客户端)
+
+[点我获取最新免费ss或ssr账号](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+
+具体步骤：
+
+STEP1，下载用于MAC OS X的SHADOWSOCKSX软件 
+
+**SSR客户端下载地址：** 
+
+[下载地址1](https://d2.freessr2.xyz/ShadowsocksX-NG-R8.dmg)
+[下载地址2](https://d.dtku35.xyz/ShadowsocksX-NG-R8.dmg)
+[下载地址3](https://free.zhujicn2.net/ShadowsocksX-NG-R8.dmg)
+[github最新版下载](https://github.com/shadowsocksr-backup/ShadowsocksX-NG/releases/download/1.4.2-R8-subscribe-alpha-3/ShadowsocksX-NG-R8.dmg) 
+
+
+***
+
+以SS客户端为例：
+
+STEP2，打开下载的DMG文件，将程序图标拖到右边的APPLICATIONS，安装完成
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/MAC1.png)
+
+STEP3，进入LAUNCHPAD，打开SHADOWSOCKSX,右上方出现程序图标，点击图标–“服务器”–“打开服务器设定”
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/MAC2.png)
+
+STEP4，根据帐号信息，填写服务器地址（IP或者域名），端口，加密方式和密码，点确定
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/MAC3.png)
+
+STEP5，选择刚刚配置好的服务器，点“打开SHADOWSOCKS”，DONE!
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/MAC4.png)
+
+上面是使用SS客户端填写SS账号的方法，如果账号是SSR账号，使用SSR客户端时把协议和混淆填写好就可以了。
+
+SSR客户端填写好SSR账号后，将浏览器代理设置成http 127.0.0.1和1080就可以用浏览器翻墙了。
+
+**注意：如果SSR Mac版软件下载后打不开，怎么办？这是软件权限问题，按照以下步骤操作即可解决：**
+
+```bash
+1.请先打开“系统偏好设置”应用。
+
+2.接着在系统设置窗口点击打开“安全与隐私”选项。
+
+3.随后在安全与隐私的通用设置中，可以看到系统默认是只允许“Mac APP Store 和被认可的开发者”选项，也就是其它应用程序都会被系统阻止打开。不过这时我们可以看到一个“仍要打开”按钮，点击它。
+
+4.如果此时仍然出现不能打开应用程序的话，请点击“好”按钮继续。
+
+5.此时我们返回“安全与隐私”的设置窗口，点击左下角的“锁”按钮。
+
+6.接着输入自己的登录密码，解锁安全设置。
+
+7.当解锁了系统的安全锁以后，接着请先点击“任何来源”选项，再点击“允许来自任何来源”按钮。
+
+8.随后我们点击之前打不开的应用程序，再点击“打开”按钮即可。
+
+也可以参考这个《MacBook在网上下载的软件打不开怎么办?》图文介绍：https://jingyan.baidu.com/article/90bc8fc8ac7052f653640c91.html
+```
+
+***
+
+**三、Mac v2ray免费翻墙软件**
+
+使用Mac客户端[v2rayU（第三方开发）](https://github.com/yanue/V2rayU/releases)  
+
+Mac客户端 v2rayU 3.8.0客户端 文件名称：V2rayU-64.dmg
+
+[下载地址1](https://d2.freessr2.xyz/V2rayU-64.dmg)
+[下载地址2](https://d.dtku35.xyz/V2rayU-64.dmg)
+[下载地址3](https://free.zhujicn2.net/V2rayU-64.dmg)
+[github最新版下载](https://github.com/yanue/V2rayU/releases)
+
+[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+
+使用方法参考[v2ray各平台图文使用教程](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%90%84%E5%B9%B3%E5%8F%B0%E5%9B%BE%E6%96%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+
+> 注意：如果下载的软件Mac电脑打不开，这是权限问题，请参考第一种和第二种方法的解决办法。
+
+
+***
+
+**四、高速机场(付费)**
+
+[w1.v2free.cyou](https://w1.v2free.cyou/auth/register?code=UsUP)是海外人士运营的高速翻墙服务，2020年开始已稳定运行4年。支持Windows/MAC/iOS/安卓/Linux/路由器等各平台高速翻墙：解锁大多数流媒体（Netflix、TVB、HKTV、ViuTV等），1080P高清视频、4K高清视频秒开，超低延迟。任意套餐的高速节点都支持访问openAI ChatGPT。
+
+节点位置有台湾、香港、韩国、日本、美国、新加坡等，付费套餐节点包括v2ray节点和SS节点。截至2024年10月22日，节点共100个左右。
+
+试用套餐5元（5天）、月付套餐A 20元、月付套餐B 39元、月付套餐C 58元、年付套餐A 168元、年付套餐A2 218元等，[套餐购买](https://w1.v2free.cyou/auth/register?code=UsUP)
+
+详细介绍及购买方法：https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA
+
+有问题也可以问在线客服。
+
+
+***
+
+**五、Mac 神盾VPN(付费)**
+
+免费试用，有限速。
+
+下载: 目前可用下方这个Mac测试版。先安装TestFlight，TestFlight下载地址：https://apps.apple.com/us/app/testflight/id899247664 
+
+再安装这个Mac测试版：https://testflight.apple.com/join/dvNhQgfX
+
+有两个网站可以购买服务：
+
+官网：https://cn.tipas.net
+
+镜像：https://tipasvpn.com
+
+使用支付宝购买亚马逊礼品卡很方便，在结账和常见问题里面有说明和购买教程视频：
+
+https://tipasvpn.com/faq
+
+8折优惠码 TYZH 可以在两个网站上使用，大小写没有关系。
+
+官网：https://cn.tipas.net/shop2/
+
+镜像站：https://sd0501.com
+
+有问题联系官方客服邮箱：support@tipas.net
+
+图文教程:
+
+第一步：如图点击“前往”，再点击"应用程序"。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac1.png)
+
+第二步：如图双击dmg文件打开，将Tipas拖拽到“应用程序”窗口里面。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac2.png)
+
+第三步：右键单击“应用程序”中的Tipas，选择“打开”，系统弹出“Tipas是从互联网下载的App。您確定要打开它吗？”。点击“打开”。
+
+第四步：如图点击“打开安全性偏好设置"。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac3.png)
+
+第五步：如图点击。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac4.png)
+
+第六步：如图点击。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac5.png)
+
+第七步：如图点击。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac6.png)
+
+第八步：如图点击。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac7.png)
+
+第九步：如图。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac8.png)
+
+第十步：
+
+点击第九步图里的右上角圆标设置账号密码和刷新中继器。(需要购买服务后设置帐号密码，然后刷新中继器。)
+
+> 注意：如果下载的软件Mac电脑打不开，这是权限问题，请参考第一种方法的解决办法。
+
+***
+
+### 🌍 翻墙后推荐网站
+
+🔍 **搜索类**：[Google](https://www.google.com)  
+📰 **新闻类**：[动态网](http://dongtaiwang.com) | [大纪元](https://www.epochtimes.com/gb) | [阿波罗新闻网](https://www.aboluowang.com) | [禁书网](https://www.bannedbook.org/bbook.php) |  [自由亚洲电台](https://www.rfa.org/mandarin/)  
+📺 **视频类**：[YouTube](https://www.youtube.com) | [干净世界](https://www.ganjing.com/zh-CN) | [新唐人电视台](https://www.ntdtv.com)  
+📻 **广播电台类**：[希望之声](https://www.soundofhope.org)  
+🎨 **文化艺术类**：[神韵](https://zh-cn.shenyun.org/what-is-shen-yun) | [神韵作品](https://www.shenyuncreations.com/zh-CN)  
+📚 **百科类**：[维基百科](https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5)  
+🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo AI Chat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1)  
+
+
+**▶️ YouTube频道推荐**
+
+[文昭谈古论今](https://www.youtube.com/@wenzhaoofficial/videos) | [时事金扫描](https://www.youtube.com/@jinsaomiao/videos)  | [新唐人电视台](https://www.youtube.com/@NTDCHINESE/videos) | [江峰时刻](https://www.youtube.com/@JiangFengTimes/videos) | [天亮时分](https://www.youtube.com/@TianLiangTimes/streams)      |   [Leonard](https://www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)   |   [人民报](https://www.youtube.com/@renminbao1/videos)  | [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://www.youtube.com/@xbxynfun/videos) | [樵夫侃侃](https://www.youtube.com/@qfchat/videos)
+
+**📺 视频推荐**
+
+- [1989六四事件:广场备忘录-BBC News 中文](https://www.youtube.com/watch?v=ExqqdUXXdgA&ab_channel=BBCNews%E4%B8%AD%E6%96%87)
+- [第51届哥伦布国际电影电视节荣誉奖——《伪火》](http://cn.ntdtv.com/gb/2014/01/07/a24016.html) 
+- [关于台湾的5大真相](https://www.youtube.com/watch?v=O2hbHbdYG2w&ab_channel=Leonard)
+- [《九评》历史真相系列纪录片](https://www.ntdtv.com/gb/2023/02/04/a103641795.html)
+- [北宋预言《梅花诗》](https://www.ganjingworld.com/zh-CN/video/1h1avcli4jj3fuuswOXnh1ULh1pc1c)
+- [“三阿哥”的戏剧人生（上）](https://www.ntdtv.com/gb/2021/02/12/a103052600.html)
+- [“三阿哥”的戏剧人生（中）](https://www.ntdtv.com/gb/2021/02/25/a103061565.html)
+- [“三阿哥”的戏剧人生（下）](https://www.ntdtv.com/gb/2021/03/24/a103080241.html)
+
+**📺 神韵视频推荐**
+
+- [2025神韵晚会预告片](https://www.shenyuncreations.com/zh-CN/video/_video_a51cc67b9f23439380f4866d3887fcb3/Shen-Yun-2025-Official-Trailer)
+- [神韵晚会观众反馈(2024)](https://www.shenyuncreations.com/zh-CN/video/_video_6315b8f544de40ee95975bfff2e2d966/Shen-Yun-Audience-Reviews-2024?pid=up-next)
+- [关于神韵的五个事实](https://www.shenyuncreations.com/zh-CN/video/_video_6383b459b549440897914760fe302331/5-Things-About-Shen-Yun-You-Probably-Didnt-Know?pid=up-next)
+- [如何炼就神韵制作部](https://www.shenyuncreations.com/zh-CN/video/_video_a81c6d107bc242299e1779afb3f2ae9e/What-Does-It-Take-to-be-a-Shen-Yun-Production-Member?pid=p_QN0mwWlwQQWV&view=)
+- [神韵领舞演员专访-王琛](https://www.shenyuncreations.com/zh-CN/video/_video_83840b81df8a4aaeae36addd762cd715/Meet-Principal-Dancer-Angelia-Wang?pid=p_Q3bw9EA4TyKu&view=)
+- [神韵艺术团简介](https://www.shenyuncreations.com/zh-CN/video/_video_98e3a94cfcda495e9364572c3481f938/Shen-Yun-Performing-Arts-Intro?pid=up-next)
+- [神韵艺术家的摇篮—飞天大学剪影](https://www.shenyuncreations.com/zh-CN/video/_video_d02cce6f428843d3bafa1acf596d6f22/Student-Life-at-Fei-Tian-College?pid=p_EVJnxzchTYmh&view=)
+
+
+***
+
+有问题可以发邮件至海外邮箱rebeccalane27@gmail.com

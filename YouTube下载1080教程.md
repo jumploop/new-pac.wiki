@@ -1,0 +1,73 @@
+**2025年3月28日更新。**
+
+**YouTube(油管)下载特点**：
+- 利用在线视频转换网站来解析YouTube(油管)视频地址，从而实现下载YouTube(油管)视频的目的
+- 下载的YouTube视频含声音，无需合成，免安装软件
+- 大多数网站可支持下载1080p、2k、4k清晰度视频
+- 高清晰视频播放器推荐PotPlayer
+
+***
+
+翻墙打开视频转换网站：
+
+网站1：https://youtube4kdownloader.com （视频质量最高设置为4k）
+
+网站2：https://yt5s.biz/zh-cn  （视频质量最高设置为4K）
+
+网站3：https://ddownr.com/zh/youtube-video-downloader  （视频质量最高设置为4k）
+
+网站4：https://downmp3.yt/zhCH/youtube-video-downloader  （视频质量最高设置为4k）
+
+网站5：https://yt1d.com/zh-tw （视频质量最高设置为4k）
+
+网站6：https://www.y2mate.com/en858/download-youtube （视频质量最高设置为1440p）
+
+网站7：https://9convert.com/zh-tw425  （视频质量最高设置为720p）
+
+网站8：https://freesave.co/zh-cn/index.html  （视频质量最高设置为4k）
+
+网站9：https://cobalt.tools （视频质量默认1080p）
+
+***
+
+图文教程如下：
+
+复制视频URL地址，粘贴到转换栏里
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ytb1.png)
+
+选择视频清晰度点击download下载
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ytb2.png)
+
+***
+
+**▶️ YouTube频道推荐**
+
+[文昭谈古论今](https://www.youtube.com/@wenzhaoofficial/videos) | [时事金扫描](https://www.youtube.com/@jinsaomiao/videos)  | [新唐人电视台](https://www.youtube.com/@NTDCHINESE/videos) | [江峰时刻](https://www.youtube.com/@JiangFengTimes/videos) | [天亮时分](https://www.youtube.com/@TianLiangTimes/streams)      |   [Leonard](https://www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)   |   [人民报](https://www.youtube.com/@renminbao1/videos)  | [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://www.youtube.com/@xbxynfun/videos) | [樵夫侃侃](https://www.youtube.com/@qfchat/videos)
+
+**📺 视频推荐**
+
+- [1989六四事件:广场备忘录-BBC News 中文](https://www.youtube.com/watch?v=ExqqdUXXdgA&ab_channel=BBCNews%E4%B8%AD%E6%96%87)
+- [第51届哥伦布国际电影电视节荣誉奖——《伪火》](http://cn.ntdtv.com/gb/2014/01/07/a24016.html) 
+- [关于台湾的5大真相](https://www.youtube.com/watch?v=O2hbHbdYG2w&ab_channel=Leonard)
+- [《九评》历史真相系列纪录片](https://www.ntdtv.com/gb/2023/02/04/a103641795.html)
+- [北宋预言《梅花诗》](https://www.ganjingworld.com/zh-CN/video/1h1avcli4jj3fuuswOXnh1ULh1pc1c)
+- [“三阿哥”的戏剧人生（上）](https://www.ntdtv.com/gb/2021/02/12/a103052600.html)
+- [“三阿哥”的戏剧人生（中）](https://www.ntdtv.com/gb/2021/02/25/a103061565.html)
+- [“三阿哥”的戏剧人生（下）](https://www.ntdtv.com/gb/2021/03/24/a103080241.html)
+
+**📺 神韵视频推荐**
+
+- [2025神韵晚会预告片](https://www.shenyuncreations.com/zh-CN/video/_video_a51cc67b9f23439380f4866d3887fcb3/Shen-Yun-2025-Official-Trailer)
+- [神韵晚会观众反馈(2024)](https://www.shenyuncreations.com/zh-CN/video/_video_6315b8f544de40ee95975bfff2e2d966/Shen-Yun-Audience-Reviews-2024?pid=up-next)
+- [关于神韵的五个事实](https://www.shenyuncreations.com/zh-CN/video/_video_6383b459b549440897914760fe302331/5-Things-About-Shen-Yun-You-Probably-Didnt-Know?pid=up-next)
+- [如何炼就神韵制作部](https://www.shenyuncreations.com/zh-CN/video/_video_a81c6d107bc242299e1779afb3f2ae9e/What-Does-It-Take-to-be-a-Shen-Yun-Production-Member?pid=p_QN0mwWlwQQWV&view=)
+- [神韵领舞演员专访-王琛](https://www.shenyuncreations.com/zh-CN/video/_video_83840b81df8a4aaeae36addd762cd715/Meet-Principal-Dancer-Angelia-Wang?pid=p_Q3bw9EA4TyKu&view=)
+- [神韵艺术团简介](https://www.shenyuncreations.com/zh-CN/video/_video_98e3a94cfcda495e9364572c3481f938/Shen-Yun-Performing-Arts-Intro?pid=up-next)
+- [神韵艺术家的摇篮—飞天大学剪影](https://www.shenyuncreations.com/zh-CN/video/_video_d02cce6f428843d3bafa1acf596d6f22/Student-Life-at-Fei-Tian-College?pid=p_EVJnxzchTYmh&view=)
+
+
+***
+
+有问题可以发邮件至海外邮箱rebeccalane27@gmail.com
