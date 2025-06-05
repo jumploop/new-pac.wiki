@@ -44,7 +44,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年5月27日7点00分  
+**更新时间：** 北京时间2025年6月4日23点30分  
 **节点单用户限速：** 1000kb/s
 
 如果想拥有自己的账号，可以考虑根据[教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)自己搭建节点，或者购买推荐的[付费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA)。
@@ -68,7 +68,7 @@
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | 195.154.40.247|
-| Port（端口）       | 34747|
+| Port（端口）       | 19750|
 | UUID（用户ID）     | ade83fd4-5fe3-4862-8edf-be9eeb182435 |
 | alterid（额外ID）     | 0                 |
 | security（加密方式）| auto                           |
@@ -82,7 +82,7 @@
 **节点1（vmess）一键导入链接**
 
 ```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImRvbmd0YWl3YW5nLmNvbVx1ODI4Mlx1NzBCOTEiLA0KICAiYWRkIjogIjE5NS4xNTQuNDAuMjQ3IiwNCiAgInBvcnQiOiAiMzQ3NDciLA0KICAiaWQiOiAiYWRlODNmZDQtNWZlMy00ODYyLThlZGYtYmU5ZWViMTgyNDM1IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJ3d3cuYmluZy5jb20iLA0KICAicGF0aCI6ICJnaXRodWIuY29tL0FsdmluOTk5OSIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImRvbmd0YWl3YW5nLmNvbVx1ODI4Mlx1NzBCOTEiLA0KICAiYWRkIjogIjE5NS4xNTQuNDAuMjQ3IiwNCiAgInBvcnQiOiAiMTk3NTAiLA0KICAiaWQiOiAiYWRlODNmZDQtNWZlMy00ODYyLThlZGYtYmU5ZWViMTgyNDM1IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJ3d3cuYmluZy5jb20iLA0KICAicGF0aCI6ICJnaXRodWIuY29tL0FsdmluOTk5OSIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
 ```
 
 **🚀 节点2（vless）**
@@ -92,24 +92,24 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImRvbmd0YWl3YW5nLmNvbVx1ODI4Mlx1NzBCOTEi
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | 212.129.5.242|
-| Port（端口）       | 55866|
-| UUID（用户ID）     | ade83fd4-5fe3-4862-8edf-be9eeb182435 |
+| Port（端口）       | 58591|
+| UUID（用户ID）     | 36966032-2469-43e5-9255-42bb754d802f |
 | flow（流控）       | xtls-rprx-vision                  |
 | encryption（加密方式）| none                           |
 | network（传输协议） | tcp                               |
 | headerType（伪装类型）| none                           |
 | TLS（传输层安全）   | reality                           |
-| SNI (serverName)   | www.yahoo.com                     |
+| SNI (serverName)   | www.ebay.com                     |
 | Fingerprint （指纹）| chrome                            |
-| Public key （公钥） | wj5rtBzhRsju4lciRg02M3SKfBJyP0wKMRM93yHj-h0|
-| Shortld            | 100cf71a|
+| Public key （公钥） | A6yZRp0CHsfpc7Y3oSZtrhWPwOLKmebHjfsS7x9gUms|
+| Shortld            | |
 
 
 
 **节点2（vless）一键导入链接**
 
 ```bash
-vless://ade83fd4-5fe3-4862-8edf-be9eeb182435@212.129.5.242:55866?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.yahoo.com&fp=chrome&pbk=wj5rtBzhRsju4lciRg02M3SKfBJyP0wKMRM93yHj-h0&sid=100cf71a&type=tcp&headerType=none#dongtaiwang.com%E8%8A%82%E7%82%B92
+vless://36966032-2469-43e5-9255-42bb754d802f@212.129.5.242:58591?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.ebay.com&fp=chrome&pbk=A6yZRp0CHsfpc7Y3oSZtrhWPwOLKmebHjfsS7x9gUms&type=tcp&headerType=none#dongtaiwang.com%E8%8A%82%E7%82%B92
 ```
 
 **如果想搭建自己的v2ray节点，参考[自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 或[一键搭建多个协议节点教程](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E5%A4%9A%E4%B8%AA%E5%8D%8F%E8%AE%AE%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B) 。也可以考虑[付费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA) ,2020年开始已稳定运行4年。**
