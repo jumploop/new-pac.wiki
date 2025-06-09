@@ -1,4 +1,4 @@
-**2025年3月28日更新。**
+**2025年6月9日更新。**
 
 **YouTube(油管)下载特点**：
 - 利用在线视频转换网站来解析YouTube(油管)视频地址，从而实现下载YouTube(油管)视频的目的
@@ -44,7 +44,7 @@
 
 **▶️ YouTube频道推荐**
 
-[文昭谈古论今](https://www.youtube.com/@wenzhaoofficial/videos) | [时事金扫描](https://www.youtube.com/@jinsaomiao/videos)  | [新唐人电视台](https://www.youtube.com/@NTDCHINESE/videos) | [江峰时刻](https://www.youtube.com/@JiangFengTimes/videos) | [天亮时分](https://www.youtube.com/@TianLiangTimes/streams)      |   [Leonard](https://www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)   |   [人民报](https://www.youtube.com/@renminbao1/videos)  | [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://www.youtube.com/@xbxynfun/videos) | [樵夫侃侃](https://www.youtube.com/@qfchat/videos)
+[文昭谈古论今](https://www.youtube.com/@wenzhaoofficial/videos) | [时事金扫描](https://www.youtube.com/@jinsaomiao/videos)  | [新唐人电视台](https://www.youtube.com/@NTDCHINESE/videos)  | [天亮时分](https://www.youtube.com/@TianLiangTimes/featured)      |   [Leonard](https://www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)   |   [人民报](https://www.youtube.com/@renminbao1/videos)  | [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://www.youtube.com/@xbxynfun/videos) | [樵夫侃侃](https://www.youtube.com/@qfchat/videos) | [晨曦晓屋](https://www.youtube.com/@chenxixiaowu/videos)
 
 **📺 视频推荐**
 

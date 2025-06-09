@@ -1,4 +1,4 @@
-**北京时间2025年6月5日16点00分更新。**
+**北京时间2025年6月9日10点00分更新。**
 
 | **备用网址**                                                                  | **说明**                            |
 |---------------------------------------------------------------------------|-------------------------------------|
@@ -56,13 +56,13 @@
 
 **▶️ YouTube频道**
 
-[文昭谈古论今](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@wenzhaoofficial/videos) |  [新唐人电视台](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@NTDCHINESE/videos) |  [江峰时刻](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@JiangFengTimes/videos)  | [天亮时分](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@TianLiangTimes/streams)    |  [时事金扫描](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@jinsaomiao/videos)   |   [Leonard](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)  | [人民报](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@renminbao1/videos)  |  [文昭思绪飞扬](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@xbxynfun/videos)
+[文昭谈古论今](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@wenzhaoofficial/videos) |  [新唐人电视台](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@NTDCHINESE/videos) |  [江峰时刻](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@JiangFengTimes/videos)  | [天亮时分](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@TianLiangTimes/streams)    |  [时事金扫描](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@jinsaomiao/videos)   |   [Leonard](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)  | [人民报](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@renminbao1/videos)  |  [文昭思绪飞扬](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@xbxynfun/videos)  | [晨曦晓屋](https://fan2.764282.xyz/Alvin9999/https/www.youtube.com/@chenxixiaowu/videos)
 
 **▶️ 干净世界频道**
 
 除了YouTube网站，也推荐干净世界网站。干净世界（GanJing World）是一个整合主流媒体及自媒体的新兴综合平台，总部位于美国纽约。平台内容遵循四项原则：无暴力、无色情、无犯罪、无毒品，且重视数据安全。以上大多数自媒体在干净世界都有开设频道。
 
-[文昭谈古论今](https://fan1.452906.xyz/120) |  [新唐人电视台](https://fan1.452906.xyz/121) |  [江峰时刻](https://fan1.452906.xyz/122)  | [天亮时分](https://fan1.452906.xyz/123)    |  [时事金扫描](https://fan1.452906.xyz/124)   |   [远见快评](https://fan1.452906.xyz/125)  | [人民报](https://fan1.452906.xyz/126)  |  [文昭思绪飞扬](https://fan1.452906.xyz/127)  | [信不信由你](https://fan1.452906.xyz/128)
+[文昭谈古论今](https://fan1.452906.xyz/120) |  [新唐人电视台](https://fan1.452906.xyz/121) |  [江峰时刻](https://fan1.452906.xyz/122)  | [天亮时分](https://fan1.452906.xyz/123)    |  [时事金扫描](https://fan1.452906.xyz/124)   |   [远见快评](https://fan1.452906.xyz/125)  | [人民报](https://fan1.452906.xyz/126)  |  [文昭思绪飞扬](https://fan1.452906.xyz/127)  | [信不信由你](https://fan1.452906.xyz/128) | [晨曦晓屋](https://fan1.452906.xyz/129)
 
 [干净世界自媒体频道汇总](https://fan1.452906.xyz/89)
 
