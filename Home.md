@@ -15,7 +15,7 @@
 
 **▶️ YouTube频道推荐**
 
-[文昭谈古论今](https://www.youtube.com/@wenzhaoofficial/videos) | [时事金扫描](https://www.youtube.com/@jinsaomiao/videos)  | [新唐人电视台](https://www.youtube.com/@NTDCHINESE/videos)  | [天亮时分](https://www.youtube.com/@TianLiangTimes/featured)      |   [Leonard](https://www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)   |   [人民报](https://www.youtube.com/@renminbao1/videos)  | [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://www.youtube.com/@xbxynfun/videos) | [樵夫侃侃](https://www.youtube.com/@qfchat/videos) | [晨曦晓屋](https://www.youtube.com/@chenxixiaowu/videos)
+[文昭谈古论今](https://www.youtube.com/@wenzhaoofficial/videos) | [时事金扫描](https://www.youtube.com/@jinsaomiao/videos)  | [新唐人电视台](https://www.youtube.com/@NTDCHINESE/videos)  | [章天亮指月闲谈](https://www.youtube.com/@TianliangZhang/streams)      |   [Leonard](https://www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)   |   [人民报](https://www.youtube.com/@renminbao1/videos)  | [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://www.youtube.com/@xbxynfun/videos) | [樵夫侃侃](https://www.youtube.com/@qfchat/videos) | [晨曦晓屋](https://www.youtube.com/@chenxixiaowu/videos)
 
 **📺 视频推荐**
 
@@ -105,7 +105,7 @@
 | [Linux系统翻墙软件](https://github.com/Alvin9999/new-pac/wiki/Linux%E7%B3%BB%E7%BB%9F%E7%BF%BB%E5%A2%99%E6%96%B9%E6%B3%95) | 2025年6月9日更新             |
 | [直翻通道](https://github.com/Alvin9999/new-pac/wiki/%E7%9B%B4%E7%BF%BB%E9%80%9A%E9%81%93) | 2025年6月8日更新            |
 | [谷歌镜像](https://github.com/Alvin9999/new-pac/wiki/%E8%B0%B7%E6%AD%8C%E9%95%9C%E5%83%8F) | 2025年5月22日更新            |
-| [YouTube镜像](https://github.com/Alvin9999/new-pac/wiki/YouTube%E9%95%9C%E5%83%8F) | 2025年6月9日更新            |
+| [YouTube镜像](https://github.com/Alvin9999/new-pac/wiki/YouTube%E9%95%9C%E5%83%8F) | 2025年6月13日更新            |
 | [平板电脑翻墙方法](https://github.com/Alvin9999/new-pac/wiki/%E5%B9%B3%E6%9D%BF%E7%94%B5%E8%84%91%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2023年11月6日更新             |
 | [YouTube下载1080教程](https://github.com/Alvin9999/new-pac/wiki/YouTube%E4%B8%8B%E8%BD%BD1080%E6%95%99%E7%A8%8B) | 2025年6月9日更新             |
 | [自建ss/ssr服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年2月10日更新             |
