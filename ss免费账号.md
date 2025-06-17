@@ -42,7 +42,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年6月16日12点30分  
+**更新时间：** 北京时间2025年6月17日10点00分  
 **节点单用户限速：** 1000kb/s
 
 如果想拥有自己的账号，可以考虑根据[教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)自己搭建节点，或者购买推荐的[付费ss账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA)。
@@ -74,13 +74,13 @@ ssr://ZG9uZ3RhaXdhbmc1LmNvbToxMTAwMDphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLj
 
 | 节点  | 地址         | 端口  | 密码             | 加密方式        |
 |-------|--------------|-------|------------------|-----------------|
-| 节点  | 163.172.114.203| 13355| dongtaiwang.com  | aes-256-gcm     |
+| 节点  | 45.140.169.91| 22288| dongtaiwang.com  | aes-256-gcm     |
 
 
 **SS链接**
 
 ```bash
-ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@163.172.114.203:13355#dongtaiwang.com%E8%8A%82%E7%82%B9ss
+ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@45.140.169.91:22288#dongtaiwang.com%E8%8A%82%E7%82%B9ss
 ```
 
 **如果想搭建自己的ss/ssr节点，参考[自建ss/ssr服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)。或者考虑[付费ss账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA) 或搬瓦工付费ss/ssr账号-[Just My Socks](https://github.com/Alvin9999/new-pac/wiki/Just-My-Socks)。**
