@@ -62,7 +62,6 @@
 | 节点  | 地址                      | 端口 | 密码             | 加密方式 | 协议          | 混淆                     |
 |-------|---------------------------|------|------------------|----------|---------------|--------------------------|
 | 节点 | dongtaiwang5.com          | 11000| dongtaiwang.com  | chacha20-ietf     | auth_chain_a  | tls1.2_ticket_auth                    |
-| 节点 | ssr.612671.xyz          | 22233| dongtaiwang.com  | chacha20-ietf     | origin| plain|
 
 **SSR节点链接**
 
@@ -70,9 +69,6 @@
 ssr://ZG9uZ3RhaXdhbmc1LmNvbToxMTAwMDphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLjJfdGlja2V0X2F1dGg6Wkc5dVozUmhhWGRoYm1jdVkyOXQvP29iZnNwYXJhbT0mcmVtYXJrcz1aRzl1WjNSaGFYZGhibWN1WTI5dDZJcUM1NEs1
 ```
 
-```
-ssr://c3NyLjYxMjY3MS54eXo6MjIyMzM6b3JpZ2luOmNoYWNoYTIwLWlldGY6cGxhaW46Wkc5dVozUmhhWGRoYm1jdVkyOXQvP29iZnNwYXJhbT0mcmVtYXJrcz1aRzl1WjNSaGFYZGhibWN1WTI5dDZJcUM1NEs1TWc
-```
 
 **🚀 SS节点**
 
