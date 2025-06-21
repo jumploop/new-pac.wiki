@@ -44,7 +44,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年6月20日8点30分  
+**更新时间：** 北京时间2025年6月21日8点30分  
 **节点单用户限速：** 1000kb/s
 
 如果想拥有自己的账号，可以考虑根据[教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)自己搭建节点，或者购买推荐的[付费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA)。
@@ -68,7 +68,7 @@
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | 195.154.40.247|
-| Port（端口）       | 19230|
+| Port（端口）       | 25051|
 | UUID（用户ID）     | ade83fd4-5fe3-4862-8edf-be9eeb182435 |
 | alterid（额外ID）     | 0                 |
 | security（加密方式）| auto                           |
@@ -82,7 +82,7 @@
 **节点1（vmess）一键导入链接**
 
 ```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImRvbmd0YWl3YW5nLmNvbVx1ODI4Mlx1NzBCOTEiLA0KICAiYWRkIjogIjE5NS4xNTQuNDAuMjQ3IiwNCiAgInBvcnQiOiAiMTkyMzAiLA0KICAiaWQiOiAiYWRlODNmZDQtNWZlMy00ODYyLThlZGYtYmU5ZWViMTgyNDM1IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJ3d3cuYmluZy5jb20iLA0KICAicGF0aCI6ICJnaXRodWIuY29tL0FsdmluOTk5OSIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImRvbmd0YWl3YW5nLmNvbVx1ODI4Mlx1NzBCOTEiLA0KICAiYWRkIjogIjE5NS4xNTQuNDAuMjQ3IiwNCiAgInBvcnQiOiAiMjUwNTEiLA0KICAiaWQiOiAiYWRlODNmZDQtNWZlMy00ODYyLThlZGYtYmU5ZWViMTgyNDM1IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJ3d3cuYmluZy5jb20iLA0KICAicGF0aCI6ICJnaXRodWIuY29tL0FsdmluOTk5OSIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
 ```
 
 **🚀 节点2（vless）**
