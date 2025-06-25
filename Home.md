@@ -55,34 +55,33 @@
 **🔔 近期重要更新提醒**
 
 
-**北京时间 2025 年 5 月 29日**：
-- 更新Chrome 135 集合版，更新clash.meta、xray、singbox、naiveproxy工具至最新版，更新使用说明文档。
-- 更新Chrome 109 集合版，更新xray工具，更新使用说明文档。
-- 更新Chrome 135 Quick版，更新Quick工具，更新使用说明文档。
-- 更新Chrome 109 Quick版，更新使用说明文档。
-- 更新 Supermium 126 集合版，更新xray工具，更新使用说明文档。
-- 更新 Firefox 集合版，更新xray工具，更新使用说明文档。
-
-
-**北京时间 2025 年 5 月 27日**：
-- Chrome 136和Chrome 137都会闪退，Chrome 135最稳定。
+**北京时间 2025 年 6 月 26日**：
+- 更新Chrome 135 集合版，更新clash.meta、xray、singbox、hysteria2、naiveproxy、mieru工具至最新版，优化浏览器。
+- 更新Chrome 109 集合版，更新xray工具至最新版，优化浏览器。
+- 更新Chrome 135 Quick版，更新Quick工具至最新版，优化浏览器。
+- 更新Chrome 109 Quick版，优化浏览器。
+- 更新 Supermium 126 集合版，更新xray工具至最新版，优化浏览器。
+- 更新 Firefox 集合版，更新xray工具至最新版，优化浏览器。之后不再更新火狐版。
 
 ---
 
 <details>
     <summary>历史更新 history（点击即可展开或收起）</summary>
 
+    - 北京时间 2025 年 5 月 29 日：
+        - 更新Chrome 135 集合版，更新clash.meta、xray、singbox、naiveproxy工具至最新版，更新使用说明文档。
+        - 更新Chrome 109 集合版，更新xray工具，更新使用说明文档。
+        - 更新Chrome 135 Quick版，更新Quick工具，更新使用说明文档。
+        - 更新Chrome 109 Quick版，更新使用说明文档。
+        - 更新 Supermium 126 集合版，更新xray工具，更新使用说明文档。
+        - 更新 Firefox 集合版，更新xray工具，更新使用说明文档。
+
+    - 北京时间 2025 年 5 月 27 日：
+        - Chrome 136和Chrome 137都会闪退，Chrome 135最稳定。
+
     - 北京时间 2025 年 5 月 10 日：
         - 更新 Chrome 135 集合版，更新clash.meta、xray、singbox、naiveproxy、mieru工具至最新版。
         - 更新 Chrome 135 Quick 版，更新Quick工具。
-
-    - 北京时间 2025 年 4 月 4 日：
-        - 更新 Chrome 135 集合版，升级浏览器内核到 Chrome 135，优化浏览器，提高速度，更新clash.meta、xray、singbox、naiveproxy、mieru工具至最新版。
-        - 更新 Chrome 109 集合版，更新mieru工具至最新版，优化浏览器，提高速度。
-        - 更新 Chrome 135 Quick 版，升级浏览器内核到Chrome 135，优化浏览器，提高速度，更新Quick工具。
-        - 更新 Chrome 109 Quick 版，优化浏览器，提高速度。
-        - 更新 Supermium 126 集合版，优化浏览器，提高速度。更新 mieru 工具。
-        - 更新 Firefox 集合版，优化浏览器，提高速度。更新 mieru 工具至最新版。 
 
     - ......
 
@@ -95,9 +94,9 @@
 
 | 网址                                                                 | 说明                          |
 |----------------------------------------------------------------------|-------------------------------|
-| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年5月29日更新            |
-| [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年5月29日更新            |
-| [火狐翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年5月29日更新            |
+| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年6月26日更新            |
+| [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年6月26日更新            |
+| [火狐翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年6月26日更新            |
 | [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年6月25日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2024年9月4日更新              |
 | [安卓手机版](https://github.com/Alvin9999/new-pac/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2025年6月9日更新            |
