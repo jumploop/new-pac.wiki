@@ -82,7 +82,7 @@
 **节点1（vmess）一键导入链接**
 
 ```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImRvbmd0YWl3YW5nLmNvbVx1ODI4Mlx1NzBCOTEiLA0KICAiYWRkIjogIjE5NS4xNTQuNDAuMjQ3IiwNCiAgInBvcnQiOiAiMjk4NDkiLA0KICAiaWQiOiAiYWRlODNmZDQtNWZlMy00ODYyLThlZGYtYmU5ZWViMTgyNDM1IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJ3d3cuYmluZy5jb20iLA0KICAicGF0aCI6ICJnaXRodWIuY29tL0FsdmluOTk5OSIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNTXHU4MjgyXHU3MEI5MSIsDQogICJhZGQiOiAiMTk1LjE1NC40MC4yNDciLA0KICAicG9ydCI6ICIyOTg0OSIsDQogICJpZCI6ICJhZGU4M2ZkNC01ZmUzLTQ4NjItOGVkZi1iZTllZWIxODI0MzUiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogImdpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
 ```
 
 **🚀 节点2（vless）**
@@ -109,7 +109,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogImRvbmd0YWl3YW5nLmNvbVx1ODI4Mlx1NzBCOTEi
 **节点2（vless）一键导入链接**
 
 ```bash
-vless://d7703b51-41e8-42c1-aa71-2b5099148227@212.129.5.242:15194?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.paypal.com&fp=chrome&pbk=78FJmeccKt0_704WnpAy9eY7Q2cfUJ301yZGcxkKbVU&type=tcp&headerType=none#dongtaiwang.com%E8%8A%82%E7%82%B92
+vless://d7703b51-41e8-42c1-aa71-2b5099148227@212.129.5.242:15194?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.paypal.com&fp=chrome&pbk=78FJmeccKt0_704WnpAy9eY7Q2cfUJ301yZGcxkKbVU&type=tcp&headerType=none#VLESS%E8%8A%82%E7%82%B92
 ```
 
 **如果想搭建自己的v2ray节点，参考[自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 或[一键搭建多个协议节点教程](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E5%A4%9A%E4%B8%AA%E5%8D%8F%E8%AE%AE%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B) 。也可以考虑[付费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA) ,2020年开始已稳定运行4年。**
