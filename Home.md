@@ -54,6 +54,10 @@
 
 **🔔 近期重要更新提醒**
 
+**北京时间 2025 年 6 月 28日**：
+- 增加Chrome 138 集合版，更新浏览器内核到Chrome 138，优化浏览器。
+- 增加Chrome 138 Quick版，更新浏览器内核到Chrome 138，优化浏览器。
+
 **北京时间 2025 年 6 月 26日**：
 - 更新Chrome 135 集合版，更新clash.meta、xray、singbox、hysteria2、naiveproxy、mieru工具至最新版，优化浏览器。
 - 更新Chrome 109 集合版，更新xray工具至最新版，优化浏览器。
@@ -93,7 +97,7 @@
 
 | 网址                                                                 | 说明                          |
 |----------------------------------------------------------------------|-------------------------------|
-| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年6月26日更新            |
+| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年6月28日更新            |
 | [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年6月26日更新            |
 | [火狐翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年6月26日更新            |
 | [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年6月28日更新            |
