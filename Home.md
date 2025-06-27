@@ -54,6 +54,8 @@
 
 **🔔 近期重要更新提醒**
 
+**北京时间 2025 年 6 月 27日**：
+- 为了确定Chrome 138是否闪退，请大家帮忙测试一下。win10、win11系统专用：Chrome 138 集合版（测试版）[下载地址](https://d2.freessr2.xyz/Chrome138_AllNew_2025.6.27-2.7z)，测试结果请发邮件到海外邮箱rebeccalane27@gmail.com
 
 **北京时间 2025 年 6 月 26日**：
 - 更新Chrome 135 集合版，更新clash.meta、xray、singbox、hysteria2、naiveproxy、mieru工具至最新版，优化浏览器。
