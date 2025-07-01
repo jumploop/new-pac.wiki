@@ -42,7 +42,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年6月30日8点00分  
+**更新时间：** 北京时间2025年7月1日16点00分，提升SSR账号稳定性  
 **节点单用户限速：** 1000kb/s
 
 如果想拥有自己的账号，可以考虑根据[教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)自己搭建节点，或者购买推荐的[付费ss账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA)。
