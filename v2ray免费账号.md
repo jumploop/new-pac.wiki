@@ -135,7 +135,7 @@ hysteria2://dongtaiwang.com@51.15.172.84:38800/?sni=apple.com&alpn=h3&insecure=1
 
 ***
 
-### 自己搭建服务器教程（ss/ssr、v2ray、hysteria、trojan、brook） 
+### 自己搭建服务器教程（ss/ssr、v2ray、hysteria、trojan） 
 
 **图文教程，步骤详细，适合新手**
 

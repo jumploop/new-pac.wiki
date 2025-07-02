@@ -87,7 +87,7 @@ ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@46.17.40.79:38674#SS%E8%8A%82%E7%82%B9
 
 ***
 
-### 自己搭建服务器教程（ss/ssr、v2ray、hysteria、trojan、brook） 
+### 自己搭建服务器教程（ss/ssr、v2ray、hysteria、trojan） 
 
 **图文教程，步骤详细，适合新手**
 

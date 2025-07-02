@@ -112,7 +112,7 @@ Mac：cloudflare 里面 SSL/TLS 菜单里面 选上 Flexible，不要关闭成of
 
 ***
 
-### 自己搭建服务器教程（ss/ssr、v2ray、hysteria、trojan、brook） 
+### 自己搭建服务器教程（ss/ssr、v2ray、hysteria、trojan） 
 
 **图文教程，步骤详细，适合新手**
 
