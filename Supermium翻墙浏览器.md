@@ -52,7 +52,7 @@ Supermium支持Win7、Win8及更高系统。
 ---
 
 **下载链接**：
-- [国外云盘1下载](https://d2.freessr2.xyz/Supermium126_AllNew_2025.6.26.7z) 
+- [国外云盘1下载](https://download.574981.xyz/Supermium126_AllNew_2025.6.26.7z) 
 - [国外云盘2下载](https://d.dtku35.xyz/Supermium126_AllNew_2025.6.26.7z) 
 - [国外云盘3下载](https://free.zhujicn2.net/Supermium126_AllNew_2025.6.26.7z)
 
