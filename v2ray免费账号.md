@@ -44,7 +44,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年7月22日9点30分
+**更新时间：** 北京时间2025年7月23日9点00分
 **节点单用户限速：** 1000kb/s
 
 如果想拥有自己的账号，可以考虑根据[教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)自己搭建节点，或者购买推荐的[付费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA)。
@@ -68,7 +68,7 @@
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | 195.154.40.247|
-| Port（端口）       | 50902|
+| Port（端口）       | 22332|
 | UUID（用户ID）     | ade83fd4-5fe3-4862-8edf-be9eeb182435 |
 | alterid（额外ID）     | 0                 |
 | security（加密方式）| auto                           |
@@ -82,7 +82,7 @@
 **节点1（vmess）一键导入链接**
 
 ```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNTXHU4MjgyXHU3MEI5MSIsDQogICJhZGQiOiAiMTk1LjE1NC40MC4yNDciLA0KICAicG9ydCI6ICI1MDkwMiIsDQogICJpZCI6ICJhZGU4M2ZkNC01ZmUzLTQ4NjItOGVkZi1iZTllZWIxODI0MzUiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogImdpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNTXHU4MjgyXHU3MEI5MSIsDQogICJhZGQiOiAiMTk1LjE1NC40MC4yNDciLA0KICAicG9ydCI6ICIyMjMzMiIsDQogICJpZCI6ICJhZGU4M2ZkNC01ZmUzLTQ4NjItOGVkZi1iZTllZWIxODI0MzUiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogImdpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
 ```
 
 **🚀 节点2（vless）**
@@ -116,8 +116,8 @@ vless://d7703b51-41e8-42c1-aa71-2b5099148227@212.129.5.242:35780?encryption=none
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
-| Address（地址）    | 51.15.172.84|
-| Port（端口）       | 38800|
+| Address（地址）    | 62.210.113.151|
+| Port（端口）       | 55423|
 | Password（密码）     | dongtaiwang.com |
 | TLS（传输层安全）   | tls                           |
 | SNI (serverName)   | apple.com               |
@@ -128,7 +128,7 @@ vless://d7703b51-41e8-42c1-aa71-2b5099148227@212.129.5.242:35780?encryption=none
 **节点3（hysteria2）一键导入链接**
 
 ```bash
-hysteria2://dongtaiwang.com@51.15.172.84:38800/?sni=apple.com&alpn=h3&insecure=1#Hysteria2%E8%8A%82%E7%82%B9
+hysteria2://dongtaiwang.com@62.210.113.151:55423/?sni=apple.com&alpn=h3&insecure=1#Hysteria2%E8%8A%82%E7%82%B9
 ```
 
 **如果想搭建自己的v2ray节点，参考[自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) 或[一键搭建多个协议节点教程](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E5%A4%9A%E4%B8%AA%E5%8D%8F%E8%AE%AE%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B) 。也可以考虑[付费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA) ,2020年开始已稳定运行4年。**
