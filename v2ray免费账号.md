@@ -44,7 +44,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年7月28日7点30分
+**更新时间：** 北京时间2025年7月29日7点30分
 
 **节点单用户限速：** 1000kb/s
 
@@ -69,7 +69,7 @@
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | 195.154.40.247|
-| Port（端口）       | 12435|
+| Port（端口）       | 48227|
 | UUID（用户ID）     | ade83fd4-5fe3-4862-8edf-be9eeb182435 |
 | alterid（额外ID）     | 0                 |
 | security（加密方式）| auto                           |
@@ -83,7 +83,7 @@
 **节点1（vmess）一键导入链接**
 
 ```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MSIsDQogICJhZGQiOiAiMTk1LjE1NC40MC4yNDciLA0KICAicG9ydCI6ICIxMjQzNSIsDQogICJpZCI6ICJhZGU4M2ZkNC01ZmUzLTQ4NjItOGVkZi1iZTllZWIxODI0MzUiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogImdpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MSIsDQogICJhZGQiOiAiMTk1LjE1NC40MC4yNDciLA0KICAicG9ydCI6ICI0ODIyNyIsDQogICJpZCI6ICJhZGU4M2ZkNC01ZmUzLTQ4NjItOGVkZi1iZTllZWIxODI0MzUiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogImdpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
 ```
 
 **🚀 节点2（vless）**
