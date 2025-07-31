@@ -23,11 +23,12 @@ Supermium支持Win7、Win8及更高系统。
 
 适用于Win7、Win8、Win10、Win11系统。
 
-- **2025年6月26日更新**：更新xray工具至最新版，优化浏览器。
+- **2025年8月1日更新**：增加新工具shadowquic，更新xray工具至最新版，优化浏览器。
 
 <details>
     <summary>历史更新 history（点击展开或收起）</summary>
     <br>
+    > 2025年6月26日更新：更新xray工具至最新版，优化浏览器。<br>
     > 2025年5月29日更新：更新xray工具，更新使用说明文档。<br>
     > 2025年4月4日更新：更新mieru工具至最新版，优化浏览器，提高速度。<br>
     > ......<br>
@@ -43,18 +44,18 @@ Supermium支持Win7、Win8及更高系统。
 
 ---
 
-  - 压缩包名称：Supermium126_AllNew_2025.6.26.7z
-  - 文件大小：201.64M  
-  - SHA512：800a6776b6219ef52d3bec5bd86e0d84ffa66fb475cf0ecaca7dc18e674159ed376f4132a632be71cb0f82af6de005fc03d8750bbfc443bcb1c2ebeefff1a68e
+  - 压缩包名称：Supermium126_AllNew_2025.8.1.7z
+  - 文件大小：202.96M  
+  - SHA512：f3cf9f2529c11472e3e72960caa31d4b520613e9ddfe785a4231160e62ec0cedf15d5f0aeba0e580552e02fda4f9b9d8fad07b4ca532cd309b30a8b086305a4f
   
 **提醒**：如被谷歌浏览器拦截，请访问 `chrome://downloads/` 找到文件并点击“保留文件”。软件本身无问题，可能因集合多款工具被误报。
 
 ---
 
 **下载链接**：
-- [国外云盘1下载](https://download.574981.xyz/Supermium126_AllNew_2025.6.26.7z) 
-- [国外云盘2下载](https://d.dtku35.xyz/Supermium126_AllNew_2025.6.26.7z) 
-- [国外云盘3下载](https://free.zhujicn2.net/Supermium126_AllNew_2025.6.26.7z)
+- [国外云盘1下载](https://download.574981.xyz/Supermium126_AllNew_2025.8.1.7z) 
+- [国外云盘2下载](https://d.dtku35.xyz/Supermium126_AllNew_2025.8.1.7z) 
+- [国外云盘3下载](https://free.zhujicn2.net/Supermium126_AllNew_2025.8.1.7z)
 
 ---
 
