@@ -34,7 +34,7 @@ Supermium支持Win7、Win8及更高系统。
     > ......<br>
 </details>
 
-**介绍**：集成7种代理工具，包括clash.meta、Xray、hysteria等。
+**介绍**：集成多种代理工具，包括Clash.Meta、Xray、Singbox、Naiveproxy、Hysteria2、Mieru、shadowquic等。
 
 **注意**：使用clash.meta、Xray、hysteria工具需安装最新版.NET Framework，[下载链接](https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net48)。
 
