@@ -45,8 +45,8 @@ Supermium支持Win7、Win8及更高系统。
 ---
 
   - 压缩包名称：Supermium126_AllNew_2025.8.1.7z
-  - 文件大小：202.96M  
-  - SHA512：f3cf9f2529c11472e3e72960caa31d4b520613e9ddfe785a4231160e62ec0cedf15d5f0aeba0e580552e02fda4f9b9d8fad07b4ca532cd309b30a8b086305a4f
+  - 文件大小：202.06M  
+  - SHA512：624025bfa807d828738b0acc779d583be8395ea33f47a9d12d75e1403292d7a592a83b5d20566ed92b02b0050086ddd4303209b15c67802aade568b2f24cc13a
   
 **提醒**：如被谷歌浏览器拦截，请访问 `chrome://downloads/` 找到文件并点击“保留文件”。软件本身无问题，可能因集合多款工具被误报。
 
