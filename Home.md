@@ -54,7 +54,7 @@
 
 **🔔 近期重要更新提醒**
 
-**北京时间 2025 年 8 月 1日**：
+**北京时间 2025 年 8 月 1 日**：
 - 更新Chrome 138 集合版，增加新工具shadowquic，更新clash.meta、xray、singbox、hysteria2、naiveproxy、juicity、mieru工具至最新版，更新浏览器内核到v138.0.7204.184。
 - 更新Chrome 135 集合版，更新Chrome 135 集合版，增加新工具shadowquic，更新clash.meta、xray、singbox、hysteria2、naiveproxy、juicity、mieru工具至最新版。
 - 更新Chrome 109 集合版，增加新工具shadowquic，更新xray工具至最新版，优化浏览器。
