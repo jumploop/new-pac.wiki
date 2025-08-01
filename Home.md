@@ -7,11 +7,11 @@
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/%E5%9B%BE%E6%A0%87.PNG)
 
-**🔹介绍**：Clash.Meta、Xray、Hysteria、Singbox、Naiveproxy、Hysteria2、Juicity、Mieru、Quick 等翻墙工具适用于 Windows 操作系统（Win7、Win8、Win10、Win11）。软件采用 7z 压缩格式，如遇解压失败，请使用 [7z 解压软件](https://sparanoid.com/lab/7z/) 进行解压。
+**🔹介绍**：Clash.Meta、Xray、Hysteria、Singbox、Naiveproxy、Hysteria2、Juicity、Mieru、ShadowQuic、Quick 等翻墙工具适用于 Windows 操作系统（Win7、Win8、Win10、Win11）。软件采用 7z 压缩格式，如遇解压失败，请使用 [7z 解压软件](https://sparanoid.com/lab/7z/) 进行解压。
 
 **⚠️ 注意**：所有软件均采用 加密方式，但为了确保翻墙的 稳定性和安全性，建议 卸载国产杀毒软件，或 至少在翻墙时禁用，如：🚫 360安全卫士、360杀毒软件、腾讯管家、金山卫士 等，它们可能干扰软件运行，甚至影响网络速度，并与防火墙有密切关联。 推荐使用 国外安全软件，不会干扰电脑运行，比如：[Avast](https://www.avast.com/zh-cn/index#pc)、[Simplewall](https://github.com/henrypp/simplewall/releases)。
 
-**✅ 选择指南**：集合版(clash.meta、Xray、hysteria、singbox、naiveproxy、hysteria2、juicity、mieru)、Quick版。国内网络环境和地区不同，封锁强度会有所差异，使用效果也会有所不同。建议依次尝试，找到最适合自己网络环境的软件！
+**✅ 选择指南**：集合版(clash.meta、Xray、hysteria、singbox、naiveproxy、hysteria2、juicity、mieru、ShadowQuic)、Quick版。国内网络环境和地区不同，封锁强度会有所差异，使用效果也会有所不同。建议依次尝试，找到最适合自己网络环境的软件！
 
 **▶️ YouTube频道推荐**
 
@@ -54,22 +54,32 @@
 
 **🔔 近期重要更新提醒**
 
-**北京时间 2025 年 6 月 28日**：
-- 增加Chrome 138 集合版，更新浏览器内核到Chrome 138，优化浏览器。
-- 增加Chrome 138 Quick版，更新浏览器内核到Chrome 138，优化浏览器。
-
-**北京时间 2025 年 6 月 26日**：
-- 更新Chrome 135 集合版，更新clash.meta、xray、singbox、hysteria2、naiveproxy、mieru工具至最新版，优化浏览器。
-- 更新Chrome 109 集合版，更新xray工具至最新版，优化浏览器。
-- 更新Chrome 135 Quick版，更新Quick工具至最新版，优化浏览器。
+**北京时间 2025 年 8 月 1日**：
+- 更新Chrome 138 集合版，增加新工具shadowquic，更新clash.meta、xray、singbox、hysteria2、naiveproxy、juicity、mieru工具至最新版，更新浏览器内核到v138.0.7204.184。
+- 更新Chrome 135 集合版，更新Chrome 135 集合版，增加新工具shadowquic，更新clash.meta、xray、singbox、hysteria2、naiveproxy、juicity、mieru工具至最新版。
+- 更新Chrome 109 集合版，增加新工具shadowquic，更新xray工具至最新版，优化浏览器。
+- 更新Chrome 138 Quick版，更新浏览器内核到v138.0.7204.184，更新quick工具。
+- 更新Chrome 135 Quick版，更新Quick工具，优化浏览器。
 - 更新Chrome 109 Quick版，优化浏览器。
-- 更新 Supermium 126 集合版，更新xray工具至最新版，优化浏览器。
-- 更新 Firefox 低内核集合版，更新xray工具至最新版，优化浏览器。之后不再更新火狐低内核版。
+- 更新 Supermium 126 集合版，增加新工具shadowquic，更新xray工具至最新版，优化浏览器。
+- 发布 Firefox 140 高内核集合版。
 
 ---
 
 <details>
     <summary>历史更新 history（点击即可展开或收起）</summary>
+
+    - 北京时间 2025 年 6 月 28 日：
+        - 增加Chrome 138 集合版，更新浏览器内核到Chrome 138，优化浏览器。
+        - 增加Chrome 138 Quick版，更新浏览器内核到Chrome 138，优化浏览器。
+
+    - 北京时间 2025 年 6 月 26 日：
+        - 更新Chrome 135 集合版，更新clash.meta、xray、singbox、hysteria2、naiveproxy、mieru工具至最新版，优化浏览器。
+        - 更新Chrome 109 集合版，更新xray工具至最新版，优化浏览器。
+        - 更新Chrome 135 Quick版，更新Quick工具至最新版，优化浏览器。
+        - 更新Chrome 109 Quick版，优化浏览器。
+        - 更新 Supermium 126 集合版，更新xray工具至最新版，优化浏览器。
+        - 更新 Firefox 低内核集合版，更新xray工具至最新版，优化浏览器。之后不再更新火狐低内核版。
 
     - 北京时间 2025 年 5 月 29 日：
         - 更新Chrome 135 集合版，更新clash.meta、xray、singbox、naiveproxy工具至最新版，更新使用说明文档。
@@ -78,13 +88,6 @@
         - 更新Chrome 109 Quick版，更新使用说明文档。
         - 更新 Supermium 126 集合版，更新xray工具，更新使用说明文档。
         - 更新 Firefox 集合版，更新xray工具，更新使用说明文档。
-
-    - 北京时间 2025 年 5 月 27 日：
-        - Chrome 136和Chrome 137都会闪退，Chrome 135最稳定。
-
-    - 北京时间 2025 年 5 月 10 日：
-        - 更新 Chrome 135 集合版，更新clash.meta、xray、singbox、naiveproxy、mieru工具至最新版。
-        - 更新 Chrome 135 Quick 版，更新Quick工具。
 
     - ......
 
@@ -97,9 +100,10 @@
 
 | 网址                                                                 | 说明                          |
 |----------------------------------------------------------------------|-------------------------------|
-| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年6月28日更新            |
-| [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年6月26日更新            |
-| [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年7月30日更新            |
+| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年8月1日更新            |
+| [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年8月1日更新  |
+| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年8月1日发布  |
+| [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年8月1日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2024年9月4日更新              |
 | [安卓手机版](https://github.com/Alvin9999/new-pac/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2025年7月11日更新            |
 | [Mac翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年6月9日更新             |
