@@ -1,4 +1,4 @@
-**北京时间2025年7月29日15点30分更新。**
+**北京时间2025年8月4日19点30分更新。**
 
 | **备用网址**                                                                  | **说明**                            |
 |---------------------------------------------------------------------------|-------------------------------------|
@@ -60,15 +60,15 @@
 
 除了YouTube网站，也推荐干净世界网站。干净世界（GanJing World）是一个整合主流媒体及自媒体的新兴综合平台，总部位于美国纽约。平台内容遵循四项原则：无暴力、无色情、无犯罪、无毒品，且重视数据安全。以上大多数自媒体在干净世界都有开设频道。
 
-[文昭谈古论今](https://fan.754914.xyz/120) |  [新唐人电视台](https://fan.754914.xyz/121) |  [江峰时刻](https://fan.754914.xyz/122)  | [天亮时分](https://fan.754914.xyz/123)    |  [时事金扫描](https://fan.754914.xyz/124)   |   [远见快评](https://fan.754914.xyz/125)  | [人民报](https://fan.754914.xyz/126)  |  [文昭思绪飞扬](https://fan.754914.xyz/127)  | [信不信由你](https://fan.754914.xyz/128) | [晨曦晓屋](https://fan.754914.xyz/129)
+[文昭谈古论今](https://d44wuvv1xvfep.cloudfront.net/120) |  [新唐人电视台](https://d44wuvv1xvfep.cloudfront.net/121) |  [江峰时刻](https://d44wuvv1xvfep.cloudfront.net/122)  | [天亮时分](https://d44wuvv1xvfep.cloudfront.net/123)    |  [时事金扫描](https://d44wuvv1xvfep.cloudfront.net/124)   |   [远见快评](https://d44wuvv1xvfep.cloudfront.net/125)  | [人民报](https://d44wuvv1xvfep.cloudfront.net/126)  |  [文昭思绪飞扬](https://d44wuvv1xvfep.cloudfront.net/127)  | [信不信由你](https://d44wuvv1xvfep.cloudfront.net/128) | [晨曦晓屋](https://d44wuvv1xvfep.cloudfront.net/129)
 
-[干净世界自媒体频道汇总](https://fan.754914.xyz/89)
+[干净世界自媒体频道汇总](https://d44wuvv1xvfep.cloudfront.net/89)
 
 ***
 
 **🔗 常用镜像与导航**
 
-- [YouTube镜像](https://fan4.764282.xyz/Alvin9999/https/www.youtube.com) | [干净世界镜像](https://fan.754914.xyz/1)  
+- [YouTube镜像](https://fan4.764282.xyz/Alvin9999/https/www.youtube.com) | [干净世界镜像](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)  
 
 - [网站导航](https://fan4.764282.xyz/Alvin9999/)  
 
