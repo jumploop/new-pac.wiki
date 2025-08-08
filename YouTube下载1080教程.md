@@ -26,8 +26,6 @@
 
 网站8：https://freesave.co/zh-cn/index.html  （视频质量最高设置为4k）
 
-网站9：https://cobalt.tools （视频质量默认1080p）
-
 ***
 
 图文教程如下：
