@@ -1,4 +1,4 @@
-**北京时间2025年8月7日11点30分更新。**
+**北京时间2025年8月8日11点30分更新。**
 
 | **备用网址**                                                                  | **说明**                            |
 |---------------------------------------------------------------------------|-------------------------------------|
@@ -54,7 +54,7 @@
 
 **▶️ YouTube频道**
 
-[文昭谈古论今](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/@wenzhaoofficial/videos) |  [新唐人电视台](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/@NTDCHINESE/videos) |  [江峰时刻](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/@JiangFengTimes/videos)  | [天亮论政](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/@TianliangZhang/streams)    |  [时事金扫描](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/@jinsaomiao/videos)   |   [Leonard](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)  | [人民报](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/@renminbao1/videos)  |  [文昭思绪飞扬](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/@xbxynfun/videos)  | [晨曦晓屋](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com/@chenxixiaowu/videos)
+[文昭谈古论今](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/@wenzhaoofficial/videos) |  [新唐人电视台](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/@NTDCHINESE/videos) |  [江峰时刻](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/@JiangFengTimes/videos)  | [天亮论政](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/@TianliangZhang/streams)    |  [时事金扫描](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/@jinsaomiao/videos)   |   [Leonard](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)  | [人民报](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/@renminbao1/videos)  |  [文昭思绪飞扬](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/@xbxynfun/videos)  | [晨曦晓屋](https://fan.401988.xyz/Alvin9999/https/www.youtube.com/@chenxixiaowu/videos)
 
 **▶️ 干净世界频道**
 
@@ -68,9 +68,9 @@
 
 **🔗 常用镜像与导航**
 
-- [YouTube镜像](https://fan.401988.xyz.xyz/Alvin9999/https/www.youtube.com) | [干净世界镜像](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)  
+- [YouTube镜像](https://fan.401988.xyz/Alvin9999/https/www.youtube.com) | [干净世界镜像](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)  
 
-- [网站导航](https://fan.401988.xyz.xyz/Alvin9999/)  
+- [网站导航](https://fan.401988.xyz/Alvin9999/)  
 
 ***
 
