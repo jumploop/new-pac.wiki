@@ -112,7 +112,7 @@
 | [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年8月7日更新            |
 | [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年8月1日更新  |
 | [火狐翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年8月1日发布  |
-| [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年8月14日更新            |
+| [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年8月15日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2024年9月4日更新              |
 | [安卓手机版](https://github.com/Alvin9999/new-pac/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2025年8月8日更新            |
 | [Mac翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年8月8日更新             |
