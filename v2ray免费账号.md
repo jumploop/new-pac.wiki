@@ -45,7 +45,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年8月18日10点30分
+**更新时间：** 北京时间2025年8月19日12点30分
 
 **节点单用户限速：** 1000kb/s
 
@@ -65,29 +65,7 @@
 
 现在客户端很多都支持从剪贴板导入链接，复制粘贴一键导入链接即可。
 
-**🚀 节点1（vmess）**
-
-| 节点参数               | 参数值                              |
-|--------------------|-----------------------------------|
-| Address（地址）    | 195.154.40.247|
-| Port（端口）       | 20454|
-| UUID（用户ID）     | 52883970-dcf8-47a1-9dae-b642fd34e02a |
-| alterid（额外ID）     | 0                 |
-| security（加密方式）| auto                           |
-| network（传输协议） | ws                               |
-| headerType（伪装类型）| none                           |
-| host（伪装域名）            | www.bing.com                        |
-| path（路径）   | github.com/Alvin9999                           |
-| TLS (传输层安全)   | 不填                     |
-
-
-**节点1（vmess）一键导入链接**
-
-```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MSIsDQogICJhZGQiOiAiMTk1LjE1NC40MC4yNDciLA0KICAicG9ydCI6ICIyMDQ1NCIsDQogICJpZCI6ICI1Mjg4Mzk3MC1kY2Y4LTQ3YTEtOWRhZS1iNjQyZmQzNGUwMmEiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogImdpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
-```
-
-**🚀 节点2（vless）**
+**🚀 节点1（vless）**
 
 （使用vless-reality节点，需支持vless协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用最新版v2rayNG，Mac使用Hiddify，苹果手机使用[Streisand或V2BOX或shadowrocket](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)，Linux使用Linux hiddify）
 
@@ -108,10 +86,32 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MSIsDQogICJhZGQiOiAiMTk1
 
 
 
-**节点2（vless）一键导入链接**
+**节点1（vless）一键导入链接**
 
 ```bash
 vless://d7703b51-41e8-42c1-aa71-2b5099148227@212.129.5.242:35780?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.paypal.com&fp=chrome&pbk=78FJmeccKt0_704WnpAy9eY7Q2cfUJ301yZGcxkKbVU&type=tcp&headerType=none#VLESS%E8%8A%82%E7%82%B92
+```
+
+**🚀 节点2（vmess）**
+
+| 节点参数               | 参数值                              |
+|--------------------|-----------------------------------|
+| Address（地址）    | 195.154.40.247|
+| Port（端口）       | 47086|
+| UUID（用户ID）     | 52883970-dcf8-47a1-9dae-b642fd34e02a |
+| alterid（额外ID）     | 0                 |
+| security（加密方式）| auto                           |
+| network（传输协议） | ws                               |
+| headerType（伪装类型）| none                           |
+| host（伪装域名）            | www.bing.com                        |
+| path（路径）   | github.com/Alvin9999                           |
+| TLS (传输层安全)   | 不填                     |
+
+
+**节点2（vmess）一键导入链接**
+
+```bash
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MSIsDQogICJhZGQiOiAiMTk1LjE1NC40MC4yNDciLA0KICAicG9ydCI6ICI0NzA4NiIsDQogICJpZCI6ICI1Mjg4Mzk3MC1kY2Y4LTQ3YTEtOWRhZS1iNjQyZmQzNGUwMmEiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogImdpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
 ```
 
 **🚀 节点3（hysteria2）**
