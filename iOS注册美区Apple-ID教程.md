@@ -16,7 +16,7 @@
 
 [YouTube视频教程](https://www.youtube.com/watch?v=0hphAq3_yL8&ab_channel=%E6%B3%A2%E4%BB%94%E5%88%86%E4%BA%AB) （需翻墙观看）
 
-[本地观看视频教程](https://d.dtku35.xyz/freeAppleID.mp4) （无需翻墙观看，打开后右键选择“视频另存为”可下载视频）
+[本地观看视频教程](https://download.186408.xyz/freeAppleID.mp4) （无需翻墙观看，打开后右键选择“视频另存为”可下载视频）
 
 **图文教程**：https://iyuantiao.com/fenxiangfuli/jiaocheng/tiktok-3.html
 
