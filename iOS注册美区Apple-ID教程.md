@@ -1,5 +1,5 @@
 <!-- wp:paragraph -->
-<p><strong>2024年9月4日更新。 </strong></p>
+<p><strong>2025年8月21日更新。 </strong></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:separator -->
@@ -23,6 +23,8 @@
 注册网址：https://appleid.apple.com
 
 美国人地址生成器：https://www.meiguodizhi.com
+
+填写地址时建议用免税州，比如俄勒冈州，这样获取免费app时，无需补充付款方式。
 
 AppleID软件兑换码：如果下载付费软件，可以在淘宝或拼多多上购买苹果礼品卡。
 
