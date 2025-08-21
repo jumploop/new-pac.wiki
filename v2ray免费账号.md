@@ -45,7 +45,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年8月20日12点30分
+**更新时间：** 北京时间2025年8月21日23点30分
 
 **节点单用户限速：** 1000kb/s
 
@@ -96,7 +96,7 @@ vless://d7703b51-41e8-42c1-aa71-2b5099148227@212.129.5.242:35780?encryption=none
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
-| Address（地址）    | 195.154.40.247|
+| Address（地址）    | 2001:bc8:32d7:30b::201|
 | Port（端口）       | 63115|
 | UUID（用户ID）     | 52883970-dcf8-47a1-9dae-b642fd34e02a |
 | alterid（额外ID）     | 0                 |
@@ -111,7 +111,7 @@ vless://d7703b51-41e8-42c1-aa71-2b5099148227@212.129.5.242:35780?encryption=none
 **节点2（vmess）一键导入链接**
 
 ```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MSIsDQogICJhZGQiOiAiMTk1LjE1NC40MC4yNDciLA0KICAicG9ydCI6ICI2MzExNSIsDQogICJpZCI6ICI1Mjg4Mzk3MC1kY2Y4LTQ3YTEtOWRhZS1iNjQyZmQzNGUwMmEiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogImdpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MSIsDQogICJhZGQiOiAiMjAwMTpiYzg6MzJkNzozMGI6OjIwMSIsDQogICJwb3J0IjogIjYzMTE1IiwNCiAgImlkIjogIjUyODgzOTcwLWRjZjgtNDdhMS05ZGFlLWI2NDJmZDM0ZTAyYSIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAid3d3LmJpbmcuY29tIiwNCiAgInBhdGgiOiAiZ2l0aHViLmNvbS9BbHZpbjk5OTkiLA0KICAidGxzIjogIiIsDQogICJzbmkiOiAiIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=
 ```
 
 **🚀 节点3（hysteria2）**
