@@ -1,10 +1,10 @@
-**北京时间2025年8月18日18点30分更新。**
+**北京时间2025年8月21日14点30分更新。**
 
 | **备用网址**                                                                  | **说明**                            |
 |---------------------------------------------------------------------------|-------------------------------------|
 | [https://dgithub.xyz/Alvin9999/new-pac/wiki/YouTube镜像](https://dgithub.xyz/Alvin9999/new-pac/wiki/YouTube镜像) | 国内访问GitHub镜像，建议保存        |
 | [https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像](https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像) | 国内访问GitLab，建议保存           |
-| [https://s3.us-west-2.amazonaws.com/zhifan2/youtube.html](https://s3.us-west-2.amazonaws.com/zhifan2/youtube.html)                               |Free Air  |                          
+| [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html](s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html)                               |Free Air  |                          
                   
 
 
@@ -62,7 +62,7 @@
 
 除了YouTube网站，也推荐干净世界网站，以上大多数自媒体在干净世界都有开设频道。干净世界（GanJing World）是一个整合主流媒体及自媒体的新兴综合平台，总部位于美国纽约。平台内容遵循四项原则：无暴力、无色情、无犯罪、无毒品，且重视数据安全。
 
-[干净世界镜像](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)  
+[干净世界镜像](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/gj.html)  
 
 ***
 
