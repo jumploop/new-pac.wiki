@@ -48,7 +48,7 @@
 |--------------------------------------------------|-------------------------------|              
 | [https://dgithub.xyz/Alvin9999/new-pac/wiki](https://dgithub.xyz/Alvin9999/new-pac/wiki) | 国内访问GitHub镜像，建议保存 |  
 | [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | 国内访问GitLab，建议保存                      |  
-| [https://s3.us-west-2.amazonaws.com/zhifan2/wiki.html](https://s3.us-west-2.amazonaws.com/zhifan2/wiki.html)         | Free Air，建议保存|    
+| [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html)         | Free Air，建议保存|    
 
 
 ***
