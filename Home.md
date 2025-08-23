@@ -57,8 +57,8 @@
 **🔔 近期重要更新提醒**
 
 **北京时间 2025 年 8 月 23 日**：
-- 更新Chrome 139 集合版，更新xray、naiveproxy、juicity、mieru工具至最新版，优化浏览器。
-- 更新Chrome 135 集合版，更新xray、naiveproxy、juicity、mieru工具至最新版，优化浏览器。
+- 更新Chrome 139 集合版，更新xray、naiveproxy、mieru工具至最新版，优化浏览器。
+- 更新Chrome 135 集合版，更新xray、naiveproxy、mieru工具至最新版，优化浏览器。
 - 更新Chrome 109 集合版，更新xray工具至最新版，优化浏览器。
 - 更新Chrome 139 Quick版，优化浏览器。
 - 更新Chrome 135 Quick版，优化浏览器。
