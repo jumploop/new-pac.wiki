@@ -43,7 +43,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年8月23日0点30分
+**更新时间：** 北京时间2025年8月24日12点30分
 
 **节点单用户限速：** 1000kb/s
 
@@ -74,7 +74,7 @@ ssr://ZG9uZ3RhaXdhbmc1LmNvbTozMzMzNjphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLj
 
 **🚀 SS节点**
 
-使用ipv6节点，本地网络需要开启ipv6网络，如果是电话卡网络，默认运营商会给本地网络分配ipv6地址。如果是家里的无线网络，路由器需要开启ipv6。ipv6网络检测地址：https://www.test-ipv6.com
+使用ipv6节点，本地网络需要开启ipv6网络，参考[IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)
 
 | 节点  | 地址         | 端口  | 密码             | 加密方式        |
 |-------|--------------|-------|------------------|-----------------|
