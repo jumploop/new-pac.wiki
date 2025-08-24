@@ -56,7 +56,7 @@
 
 **🔔 近期重要更新提醒**
 
-⚠️征稿通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 **IPv6 网络翻墙并未受阻**。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络，**翻墙软件也会逐步适配 IPv6**。为此，现向大家征集各类操作系统和设备（包括 Windows 7/8/10/11、Linux、macOS，以及路由器）的 IPv6 开启与配置教程，我们将整理汇总后发布，帮助更多用户掌握应对方案。ipv6网络检测地址：https://www.test-ipv6.com
+⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 **IPv6 网络翻墙并未受阻**。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络，**翻墙软件也会逐步适配 IPv6**。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
 **北京时间 2025 年 8 月 23 日**：
 - 更新Chrome 139 集合版，更新xray、naiveproxy、mieru工具至最新版，优化浏览器。
@@ -115,6 +115,7 @@
 | [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年8月23日更新            |
 | [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年8月23日更新  |
 | [火狐翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年8月23日更新  |
+| [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B) | 2025年8月24日发布  |
 | [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年8月22日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2025年8月21日更新              |
 | [安卓手机版](https://github.com/Alvin9999/new-pac/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2025年8月16日更新            |
