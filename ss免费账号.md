@@ -43,7 +43,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年8月24日12点30分
+**更新时间：** 北京时间2025年8月25日18点30分
 
 **节点单用户限速：** 1000kb/s
 
@@ -78,14 +78,14 @@ ssr://ZG9uZ3RhaXdhbmc1LmNvbTozMzMzNjphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLj
 
 | 节点  | 地址         | 端口  | 密码             | 加密方式        |
 |-------|--------------|-------|------------------|-----------------|
-| ipv4 节点  | 92.118.205.61| 22222| dongtaiwang.com  | aes-256-gcm     |
+| ipv4 节点  | 92.118.205.61| 28855| dongtaiwang.com  | aes-256-gcm     |
 | ipv6 节点  | 2001:bc8:32d7:30b::202| 13355| dongtaiwang.com  | aes-256-gcm     |
 
 
 **SS链接**
 
 ```bash
-ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@92.118.205.61:22222#SS%E8%8A%82%E7%82%B9
+ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@92.118.205.61:28855#SS%E8%8A%82%E7%82%B9
 ```
 
 ```bash
