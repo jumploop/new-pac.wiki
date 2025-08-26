@@ -2,23 +2,34 @@
 
 **2025年8月26日更新。**
 
-适用于 **Windows 7/8/10/11、Linux、macOS，以及路由器 (OpenWrt 示例)**。  
+适用于 **Windows 7/8/10/11、Linux、macOS，以及路由器 (TP-LINK 示例)**。  
 同时补充了手机端的 IPv6 开启说明。
 
 ---
 
-## 一、路由器（OpenWrt 示例）
+## 一、路由器（TP-LINK 示例）
 
-### 1. 启用 IPv6
-- 登录路由器管理界面 → **网络 → 接口**  
-- 编辑 **WAN 接口** → 启用 **DHCPv6 客户端**
+### 1. 路由器IPv4上网方式为“宽带拨号上网”，IPv6选“宽带拨号上网”
+- 若路由器的上网方式为IPv4宽带拨号，且拨号成功后能正常上网，路由器的上网设置界面，如下图： 
 
-无线路由器设备的底部一般有路由器登录网址、用户名和密码。
+![tplink图1](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/tplink-1.png)
 
-### 2. 配置 LAN 下发
-- 编辑 **LAN 接口**  
-- 启用 **RA 服务**、**DHCPv6 服务**  
-- 模式选择 **服务器** 或 **中继**
+- 在“路由器管理界面→路由设置→IPv6设置”中，将IPv6功能开启，WAN口连接类型选择宽带拨号上网，并勾选“复用IPv4拨号链路”，然后点击“连接”，如下图：
+
+![tplink图2](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/tplink-2.png)
+
+### 2. 路由器IPv4上网方式为“自动获得IP地址”，IPv6选“桥模式”
+- 若路由器的上网方式为自动获得IP地址，且获取IP地址后能正常上网，路由器的上网设置界面，如下图：
+
+![tplink图3](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/tplink-3.png)
+
+- 则在“路由器管理界面→路由设置→IPv6设置”中，将IPv6功能开启，WAN口连接类型选择“桥模式”，点击“保存”，如下图：
+
+![tplink图4](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/tplink-4.png)
+
+资料来源：https://smb.tp-link.com.cn/service/detail_article_4739.html
+
+⚠️ 注意：一般路由器设备的底部有登录路由器方法，包括路由器网址、用户名和密码。各个路由器开启 IPv6 方法可能有差异，如果不成功，建议联系路由器官方客服。
 
 ---
 
