@@ -1,6 +1,6 @@
 # IPv6开启与配置教程
 
-**2025年8月24日发布。**
+**2025年8月26日更新。**
 
 适用于 **Windows 7/8/10/11、Linux、macOS，以及路由器 (OpenWrt 示例)**。  
 同时补充了手机端的 IPv6 开启说明。
@@ -13,6 +13,8 @@
 - 登录路由器管理界面 → **网络 → 接口**  
 - 编辑 **WAN 接口** → 启用 **DHCPv6 客户端**
 
+无线路由器设备的底部一般有路由器登录网址、用户名和密码。
+
 ### 2. 配置 LAN 下发
 - 编辑 **LAN 接口**  
 - 启用 **RA 服务**、**DHCPv6 服务**  
@@ -21,6 +23,10 @@
 ---
 
 ## 二、Windows 7/8/10/11 IPv6 配置
+
+![Windows开启ipv6图1](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ipv6-1.png)
+
+![Windows开启ipv6图2](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ipv6-2.png)
 
 1. 打开 **控制面板 → 网络和共享中心 → 更改适配器设置**  
 2. 右键当前网络连接 → **属性**  
