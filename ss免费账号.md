@@ -43,7 +43,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年8月25日18点30分
+**更新时间：** 北京时间2025年8月27日7点30分
 
 **节点单用户限速：** 1000kb/s
 
@@ -79,7 +79,7 @@ ssr://ZG9uZ3RhaXdhbmc1LmNvbTozMzMzNjphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLj
 | 节点  | 地址         | 端口  | 密码             | 加密方式        |
 |-------|--------------|-------|------------------|-----------------|
 | ipv4 节点  | 92.118.205.61| 28855| dongtaiwang.com  | aes-256-gcm     |
-| ipv6 节点  | 2001:bc8:32d7:30b::202| 13355| dongtaiwang.com  | aes-256-gcm     |
+| ipv6 节点  | 2001:bc8:1203:106::300| 33333| dongtaiwang.com  | aes-256-gcm     |
 
 
 **SS链接**
@@ -89,7 +89,7 @@ ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@92.118.205.61:28855#SS%E8%8A%82%E7%82%
 ```
 
 ```bash
-ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@[2001:bc8:32d7:30b::202]:13355#SS%E8%8A%82%E7%82%B9-ipv6
+ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@[2001:bc8:1203:106::300]:33333#SS%E8%8A%82%E7%82%B9-ipv6
 ```
 
 **如果想搭建自己的ss/ssr节点，参考[自建ss/ssr服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)。或者考虑[付费ss账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA) 或搬瓦工付费ss/ssr账号-[Just My Socks](https://github.com/Alvin9999/new-pac/wiki/Just-My-Socks)。**
