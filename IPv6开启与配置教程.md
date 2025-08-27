@@ -1,6 +1,6 @@
 # IPv6开启与配置教程
 
-**2025年8月26日更新。**
+**2025年8月27日更新。**
 
 适用于 **Windows 7/8/10/11、Linux、macOS，以及路由器 (TP-LINK 示例)**。  
 同时补充了手机端的 IPv6 开启说明。
@@ -107,7 +107,7 @@
 ## 六、检测 IPv6
 
 ### 1. 浏览器检测
-- 打开 [https://test-ipv6.com](https://test-ipv6.com)  
+- 打开 [https://testipv6.cn](https://testipv6.cn)  
 - 若能显示 IPv6 地址并通过测试，说明 IPv6 已启用  
 
 ### 2. 命令行检测
