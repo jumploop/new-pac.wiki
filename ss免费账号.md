@@ -43,7 +43,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年8月27日23点30分，ipv6节点维护中
+**更新时间：** 北京时间2025年8月28日0点30分，更新ipv6节点
 
 ⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 IPv6 网络翻墙并未受阻。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
@@ -66,7 +66,7 @@
 | 节点  | 地址                      | 端口 | 密码             | 加密方式 | 协议          | 混淆                     |
 |-------|---------------------------|------|------------------|----------|---------------|--------------------------|
 | ipv4 节点 | dongtaiwang5.com          | 33336| dongtaiwang.com  | chacha20-ietf     | auth_chain_a  | tls1.2_ticket_auth                    |
-| ipv6 节点 | 2001:bc8:1203:106::301         | 60066| dongtaiwang.com  | chacha20-ietf     | auth_chain_a  | tls1.2_ticket_auth                    |
+| ipv6 节点 | 2001:bc8:32d7:30b::203         | 33336| dongtaiwang.com  | chacha20-ietf     | auth_chain_a  | tls1.2_ticket_auth                    |
 
 **SSR节点链接**
 
@@ -75,7 +75,7 @@ ssr://ZG9uZ3RhaXdhbmc1LmNvbTozMzMzNjphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLj
 ```
 
 ```bash
-ssr://MjAwMTpiYzg6MTIwMzoxMDY6OjMwMTo2MDA2NjphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLjJfdGlja2V0X2F1dGg6Wkc5dVozUmhhWGRoYm1jdVkyOXQvP29iZnNwYXJhbT0mcmVtYXJrcz1VMU5TNklxQzU0SzVMV2x3ZGpZ
+ssr://MjAwMTpiYzg6MzJkNzozMGI6OjIwMzozMzMzNjphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLjJfdGlja2V0X2F1dGg6Wkc5dVozUmhhWGRoYm1jdVkyOXQvP29iZnNwYXJhbT0mcmVtYXJrcz1VMU5TNklxQzU0SzVMV2x3ZGpZ
 ```
 
 **🚀 SS节点**
@@ -85,7 +85,7 @@ ssr://MjAwMTpiYzg6MTIwMzoxMDY6OjMwMTo2MDA2NjphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zj
 | 节点  | 地址         | 端口  | 密码             | 加密方式        |
 |-------|--------------|-------|------------------|-----------------|
 | ipv4 节点  | 62.210.25.13| 11111| dongtaiwang.com  | aes-256-gcm     |
-| ipv6 节点  | 2001:bc8:1203:106::300| 33333| dongtaiwang.com  | aes-256-gcm     |
+| ipv6 节点  | 2001:bc8:32d7:30b::202| 13355| dongtaiwang.com  | aes-256-gcm     |
 
 
 
@@ -96,7 +96,7 @@ ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@62.210.25.13:11111#SS%E8%8A%82%E7%82%B
 ```
 
 ```bash
-ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@[2001:bc8:1203:106::300]:33333#SS%E8%8A%82%E7%82%B9-ipv6
+ss://YWVzLTI1Ni1nY206ZG9uZ3RhaXdhbmcuY29t@[2001:bc8:32d7:30b::202]:13355#SS%E8%8A%82%E7%82%B9-ipv6
 ```
 
 **如果想搭建自己的ss/ssr节点，参考[自建ss/ssr服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)。或者考虑[付费ss账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA) 或搬瓦工付费ss/ssr账号-[Just My Socks](https://github.com/Alvin9999/new-pac/wiki/Just-My-Socks)。**
