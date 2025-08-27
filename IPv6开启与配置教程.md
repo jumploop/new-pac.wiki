@@ -107,7 +107,7 @@
 ## 六、检测 IPv6
 
 ### 1. 浏览器检测
-- 打开 [https://testipv6.cn](https://testipv6.cn)  
+- 打开 [https://ipv6.uz](https://ipv6.uz)  
 - 若能显示 IPv6 地址并通过测试，说明 IPv6 已启用  
 
 ### 2. 命令行检测
