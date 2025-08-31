@@ -177,22 +177,35 @@ bash <(wget -qO- https://raw.githubusercontent.com/fscarmen/sing-box/main/sing-b
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray1.png)
 
+输入2，选择中文
+
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray2.png)
 
+输入1，安装
+
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray3.png)
+
+输入a，选择全部类型
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray4.png)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray5.png)
 
+全部回车
+
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray6.png)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray7.png)
 
+出现上面字样表示安装成功
+
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray8.png)
+
+安装完成后，节点会有多种类型的输出形式，适合多个不同的客户端导入，从上往下包括v2rayN、ShadowRocket、 Clash Verge、NekoBox、Sing-box。如果是用v2ray客户端，鼠标一直往上面翻，找到v2rayN下面的所有节点，有鼠标右键全部复制下来，一键全部倒入到软件中。
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray9.png)
 
+目前有9个不同类型的节点，有6～7个节点可以用。
 
 ***
 
