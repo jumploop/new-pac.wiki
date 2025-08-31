@@ -160,9 +160,9 @@ xshell5:
 bash <(wget -qO- https://raw.githubusercontent.com/fscarmen/sing-box/main/sing-box.sh)
 ```
 
-> 如果输入安装命令后提示curl: command not found，那是因为服务器系统没有自带wget命令，安装一下wget。
+> 如果输入安装命令后提示wget: command not found，那是因为服务器系统没有自带wget命令，安装一下wget。
 
-> CentOS系统安装curl命令：yum install -y wget
+> CentOS系统安装wget命令：yum install -y wget
 
 > Debian/Ubuntu系统安装curl命令：apt-get install -y wget
 
@@ -187,7 +187,7 @@ bash <(wget -qO- https://raw.githubusercontent.com/fscarmen/sing-box/main/sing-b
 
 输入a，选择全部类型
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray4.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray4-2.png)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray5.png)
 
