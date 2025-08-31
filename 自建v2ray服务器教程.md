@@ -160,11 +160,11 @@ xshell5:
 bash <(wget -qO- https://raw.githubusercontent.com/fscarmen/sing-box/main/sing-box.sh)
 ```
 
-> 如果输入安装命令后提示curl: command not found，那是因为服务器系统没有自带curl命令，安装一下curl。
+> 如果输入安装命令后提示curl: command not found，那是因为服务器系统没有自带wget命令，安装一下wget。
 
-> CentOS系统安装curl命令：yum install -y curl   
+> CentOS系统安装curl命令：yum install -y wget
 
-> Debian/Ubuntu系统安装curl命令：apt-get install -y curl
+> Debian/Ubuntu系统安装curl命令：apt-get install -y wget
 
 > 安装完成后，输入 sb 可进入管理页面。
 
@@ -288,29 +288,5 @@ windows系统打开v2rayN软件，在软件的底部，选择“自动配置系�
 
 ***
 
-**常见问题参考解决方法**：
-
-**1、账号无法使用，可能原因：vps防火墙端口没有放开或者本地电脑防火墙、杀毒软件阻挡代理软件。**
-
-关闭vps防火墙即可开放所有端口，本地电脑防火墙和杀毒软件手动关闭即可。
-
-查看防火墙状态命令：firewall-cmd --state  
-
-停止firewall命令：systemctl stop firewalld.service
-
-禁止firewall开机启动命令：systemctl disable firewalld.service
-
-
-**2、搭建的账号之前能用，突然不能用了，怎么解决？**
-
-如果ip不能ping通，xshell不能直接连接vps服务器，说明ip被墙了，需要开新服务器换ip。
-
-如果ip能ping，xshell能直接连接vps服务器，说明ip没有被墙，多半是端口被封了，优先换端口。
-
-如果ip和端口都没问题，可以尝试来更换传输协议，比如Websocket、TCP、mKCP等，测试哪种协议最适合自己的网络环境。
-
-域名。按照提示操作安装，全程回车即可。搭建好后默认有4个节点，1个vless-reality-vision节点，1个vmess-ws节点，1个Hysteria-2节点，1个Tuic-v5节点。
-
-***
 
 有问题可以发邮件至海外邮箱rebeccalane27@gmail.com
