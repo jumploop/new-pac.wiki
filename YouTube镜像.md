@@ -13,15 +13,15 @@
 
 **📺 视频推荐**
 
-- [纪录片《江油事件》](https://d3lyuoy0et8oax.cloudfront.net/jiangyou/)
+- [纪录片《江油事件》](https://d2wggdlzzog9k5.cloudfront.net/jiangyou/)
 
-- [1989六四事件:广场备忘录-BBC News 中文](https://d3lyuoy0et8oax.cloudfront.net/gc/)
+- [1989六四事件:广场备忘录-BBC News 中文](https://d2wggdlzzog9k5.cloudfront.net/gc/)
 
-- [天安门自焚事件真相《伪火》](https://d3lyuoy0et8oax.cloudfront.net/wh/)
+- [天安门自焚事件真相《伪火》](https://d2wggdlzzog9k5.cloudfront.net/wh/)
 
-- [关于台湾的5大真相](https://d3lyuoy0et8oax.cloudfront.net/tw/)
+- [关于台湾的5大真相](https://d2wggdlzzog9k5.cloudfront.net/tw/)
 
-- [《九评》历史真相系列纪录片](https://d3lyuoy0et8oax.cloudfront.net/9ping/)
+- [《九评》历史真相系列纪录片](https://d2wggdlzzog9k5.cloudfront.net/9ping/)
 
 
 ***
