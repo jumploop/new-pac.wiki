@@ -1,4 +1,4 @@
-**2025年8月31日更新。**
+**2025年9月5日更新。**
 
 ***
 
@@ -41,8 +41,6 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v0.jpg)
 
 依次点击Account——Make a payment——Alipay(支付宝)
-
-**vultr改版了，最新开通服务器步骤如图**：
 
 **vultr改版了，最新开通服务器步骤如图**：
 
@@ -152,19 +150,21 @@ xshell5:
 
 连接成功后，会出现如上图所示，之后就可以复制粘贴代码部署了。
 
-**Ubuntu 16+ / Debian 8+ 系统 一键部署sing-box管理脚本**
+**一键部署sing-box管理脚本**
 
-安装命令：
+安装依赖:
+
+```bash
+apt update && apt -y install curl wget nginx  tar socat jq git openssl uuid-runtime build-essential zlib1g-dev libssl-dev libevent-dev dnsutils cron
+```
+
+**安装依赖有点慢，耐心等待自动安装完成。**
+
+安装脚本:
 
 ```bash
 bash <(wget -qO- https://raw.githubusercontent.com/fscarmen/sing-box/main/sing-box.sh)
 ```
-
-> 如果输入安装命令后提示wget: command not found，那是因为服务器系统没有自带wget命令，安装一下wget。
-
-> CentOS系统安装wget命令：yum install -y wget
-
-> Debian/Ubuntu系统安装curl命令：apt-get install -y wget
 
 > 安装完成后，输入 sb 可进入管理页面。
 
@@ -179,7 +179,7 @@ bash <(wget -qO- https://raw.githubusercontent.com/fscarmen/sing-box/main/sing-b
 
 输入2，选择中文
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-v2ray2-2.png)
 
 输入1，安装
 
