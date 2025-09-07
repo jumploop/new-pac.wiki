@@ -32,7 +32,7 @@
 
 **📺 神韵视频推荐**：
 
-- [2025神韵晚会预告片](https://www.shenyuncreations.com/zh-CN/video/_video_a51cc67b9f23439380f4866d3887fcb3/Shen-Yun-2025-Official-Trailer)
+- [2026神韵晚会预告片](https://www.shenyuncreations.com/zh-CN/video/_video_67f730a0899c4920875572a35e7158f6/Shen-Yun-2026-Official-Trailer)
 - [神韵晚会观众反馈(2024)](https://www.shenyuncreations.com/zh-CN/video/_video_6315b8f544de40ee95975bfff2e2d966/Shen-Yun-Audience-Reviews-2024?pid=up-next)
 - [关于神韵的五个事实](https://www.shenyuncreations.com/zh-CN/video/_video_6383b459b549440897914760fe302331/5-Things-About-Shen-Yun-You-Probably-Didnt-Know?pid=up-next)
 - [如何炼就神韵制作部](https://www.shenyuncreations.com/zh-CN/video/_video_a81c6d107bc242299e1779afb3f2ae9e/What-Does-It-Take-to-be-a-Shen-Yun-Production-Member?pid=p_QN0mwWlwQQWV&view=)
@@ -43,7 +43,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年9月2日23点30分，ipv6节点已恢复
+**更新时间：** 北京时间2025年9月7日20点30分
 
 ⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 IPv6 网络翻墙并未受阻。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
