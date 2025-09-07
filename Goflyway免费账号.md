@@ -32,7 +32,7 @@
 
 **📺 神韵视频推荐**
 
-- [2025神韵晚会预告片](https://www.shenyuncreations.com/zh-CN/video/_video_a51cc67b9f23439380f4866d3887fcb3/Shen-Yun-2025-Official-Trailer)
+- [2026神韵晚会预告片](https://www.shenyuncreations.com/zh-CN/video/_video_67f730a0899c4920875572a35e7158f6/Shen-Yun-2026-Official-Trailer)
 - [神韵晚会观众反馈(2024)](https://www.shenyuncreations.com/zh-CN/video/_video_6315b8f544de40ee95975bfff2e2d966/Shen-Yun-Audience-Reviews-2024?pid=up-next)
 - [关于神韵的五个事实](https://www.shenyuncreations.com/zh-CN/video/_video_6383b459b549440897914760fe302331/5-Things-About-Shen-Yun-You-Probably-Didnt-Know?pid=up-next)
 - [如何炼就神韵制作部](https://www.shenyuncreations.com/zh-CN/video/_video_a81c6d107bc242299e1779afb3f2ae9e/What-Does-It-Take-to-be-a-Shen-Yun-Production-Member?pid=p_QN0mwWlwQQWV&view=)
