@@ -1,4 +1,4 @@
-**2025年9月7日更新。**
+**2025年9月19日更新。**
 
 **YouTube(油管)下载特点**：
 - 利用在线视频转换网站来解析YouTube(油管)视频地址，从而实现下载YouTube(油管)视频的目的
@@ -39,6 +39,18 @@
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ytb2.png)
 
 ***
+
+### 🌍 翻墙后推荐网站
+
+🔍 **搜索类**：[Google](https://www.google.com)  
+📰 **新闻类**：[动态网](http://dongtaiwang.com) | [大纪元](https://www.epochtimes.com/gb) | [阿波罗新闻网](https://www.aboluowang.com) | [禁书网](https://www.bannedbook.org/bbook.php)  
+📺 **视频类**：[YouTube](https://www.youtube.com) | [干净世界](https://www.ganjing.com/zh-CN) | [新唐人电视台](https://www.ntdtv.com)  
+🌐 **社交类**：[X(推特)](https://x.com/)   
+📻 **广播电台类**：[希望之声](https://www.soundofhope.org)  
+🎨 **文化艺术类**：[神韵](https://zh-cn.shenyun.org/what-is-shen-yun) | [神韵作品](https://www.shenyuncreations.com/zh-CN)  
+📚 **百科类**：[维基百科](https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5)  
+🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/ ) | [Gemini](https://gemini.google.com/app ) 
+
 
 **▶️ YouTube频道推荐**
 
