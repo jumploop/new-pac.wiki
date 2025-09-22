@@ -43,14 +43,14 @@ powershell -Command "Start-Process cmd -Verb RunAs -ArgumentList '/k','D:\Chrome
 
 适用于Win7、Win8、Win10、Win11系统。
 
-- **2025年8月23日更新**：更新xray工具至最新版，优化浏览器。
+- **2025年9月23日更新**：更新xray、shadowquic工具至最新版，优化软件解决闪退问题。
 
 <details>
     <summary>历史更新 history（点击展开或收起）</summary>
     <br>
+    > 2025年8月23日更新：更新xray工具至最新版，优化浏览器。<br>
     > 2025年8月1日更新：增加新工具shadowquic，更新xray工具至最新版，优化浏览器。<br>
     > 2025年6月26日更新：更新xray工具至最新版，优化浏览器。<br>
-    > 2025年5月29日更新：更新xray工具，更新使用说明文档。<br>
     > ......<br>
 </details>
 
@@ -64,18 +64,18 @@ powershell -Command "Start-Process cmd -Verb RunAs -ArgumentList '/k','D:\Chrome
 
 ---
 
-  - 压缩包名称：Supermium126_AllNew_2025.8.23.7z
-  - 文件大小：206.51M  
-  - SHA512：f36f1e394b8c1b515db51756563c541c76d7198227706a62ee1d07ec8b144ac10bf7049b7ed26bdb3b656a7f80b86a6d88d914af9bbbb28f7b9f619cb19da867
+  - 压缩包名称：Supermium126_AllNew_2025.9.23.7z
+  - 文件大小：195.62M  
+  - SHA512：2d0a6c0308823ecbc317d2e604c49c1a0650ae96db354c5d1b32194286636c9dc60a3259a77a61419ae68bd8f9183889336d2659a6adbde7309aa70bb106a26d
   
 **提醒**：如被谷歌浏览器拦截，请访问 `chrome://downloads/` 找到文件并点击“保留文件”。软件本身无问题，可能因集合多款工具被误报。
 
 ---
 
 **下载链接**：
-- [国外云盘1下载](https://download.979862.xyz/Supermium126_AllNew_2025.8.23.7z)
-- [国外云盘2下载](https://download.840899.xyz/Supermium126_AllNew_2025.8.23.7z) 
-- [国外云盘3下载](https://download.186408.xyz/Supermium126_AllNew_2025.8.23.7z) 
+- [国外云盘1下载](https://download.979862.xyz/Supermium126_AllNew_2025.9.23.7z)
+- [国外云盘2下载](https://download.840899.xyz/Supermium126_AllNew_2025.9.23.7z) 
+- [国外云盘3下载](https://download.186408.xyz/Supermium126_AllNew_2025.9.23.7z) 
 
 ---
 
