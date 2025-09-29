@@ -1,4 +1,4 @@
-**北京时间2025年9月26日23点30分更新。**
+**北京时间2025年9月29日11点30分更新。**
 
 | **备用网址**                                                                  | **说明**                            |
 |---------------------------------------------------------------------------|-------------------------------------|
@@ -13,15 +13,15 @@
 
 **📺 视频推荐**
 
-- [纪录片《江油事件》](https://d1kz0nzc9vdz9z.cloudfront.net/jiangyou/)
+- [纪录片《江油事件》](https://d2wbaqrge30gmn.cloudfront.net/jiangyou/)
 
-- [1989六四事件:广场备忘录-BBC News 中文](https://d1kz0nzc9vdz9z.cloudfront.net/gc/)
+- [1989六四事件:广场备忘录-BBC News 中文](https://d2wbaqrge30gmn.cloudfront.net/gc/)
 
-- [天安门自焚事件真相《伪火》](https://d1kz0nzc9vdz9z.cloudfront.net/wh/)
+- [天安门自焚事件真相《伪火》](https://d2wbaqrge30gmn.cloudfront.net/wh/)
 
-- [关于台湾的5大真相](https://d1kz0nzc9vdz9z.cloudfront.net/tw/)
+- [关于台湾的5大真相](https://d2wbaqrge30gmn.cloudfront.net/tw/)
 
-- [《九评》历史真相系列纪录片](https://d1kz0nzc9vdz9z.cloudfront.net/9ping/)
+- [《九评》历史真相系列纪录片](https://d2wbaqrge30gmn.cloudfront.net/9ping/)
 
 
 ***
