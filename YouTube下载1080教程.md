@@ -1,4 +1,4 @@
-**2025年9月30日更新。**
+**2025年10月1日更新。**
 
 **YouTube(油管)下载特点**：
 - 利用在线视频转换网站来解析YouTube(油管)视频地址，从而实现下载YouTube(油管)视频的目的
@@ -47,7 +47,7 @@
 📻 **广播电台类**：[希望之声](https://www.soundofhope.org)  
 🎨 **文化艺术类**：[神韵](https://zh-cn.shenyun.org/what-is-shen-yun) | [神韵作品](https://www.shenyuncreations.com/zh-CN)  
 📚 **百科类**：[维基百科](https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5)  
-🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/ ) | [Gemini](https://gemini.google.com/app ) 
+🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/ ) | [Gemini](https://gemini.google.com/app ) | [Copilot](https://copilot.microsoft.com/)
 
 
 **▶️ YouTube频道推荐**

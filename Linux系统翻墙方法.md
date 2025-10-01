@@ -1,4 +1,4 @@
-**2025年9月19日更新。**
+**2025年10月1日更新。**
 
 ***
 
@@ -440,7 +440,7 @@ author:         Van Jacobson <vanj@google.com>
 📻 **广播电台类**：[希望之声](https://www.soundofhope.org)  
 🎨 **文化艺术类**：[神韵](https://zh-cn.shenyun.org/what-is-shen-yun) | [神韵作品](https://www.shenyuncreations.com/zh-CN)  
 📚 **百科类**：[维基百科](https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5)  
-🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/ ) | [Gemini](https://gemini.google.com/app ) 
+🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/ ) | [Gemini](https://gemini.google.com/app ) | [Copilot](https://copilot.microsoft.com/)
 
 
 **▶️ YouTube频道推荐**
