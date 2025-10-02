@@ -58,20 +58,31 @@
 
 ⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 **IPv6 网络翻墙并未受阻**。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络，**翻墙软件也会逐步适配 IPv6**。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
-**北京时间 2025 年 9 月 25 日**：
-- 更新Chrome 140 集合版，更新xray、singbox、hysteria2、naiveproxy、mieru、shadowquic工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
-- 更新Chrome 135 集合版，更新xray、singbox、hysteria2、naiveproxy、mieru工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
-- 更新Chrome 109 集合版，更新xray、shadowquic工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
-- 更新Chrome 140 Quick版，优化软件解决闪退问题，带空格目录也能启动。
-- 更新Chrome 135 Quick版，优化软件解决闪退问题，带空格目录也能启动。
-- 更新Chrome 109 Quick版，优化软件解决闪退问题，带空格目录也能启动。
-- 更新 Supermium 126 集合版，更新xray、shadowquic工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
-- 更新 Firefox 140 高内核集合版，更新火狐内核到 Firefox 142，更新xray、shadowquic工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
+**北京时间 2025 年 10 月 3 日**：
+- 更新Chrome 141 集合版，更新浏览器内核到Chrome 141，更新clash.meta、naiveproxy工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
+- 更新Chrome 135 集合版，更新clash.meta、naiveproxy工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
+- 更新Chrome 109 集合版，更新clash.meta工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
+- 更新Chrome 141 Quick版，更新浏览器内核到Chrome 141，更新 Quick 工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
+- 更新Chrome 135 Quick版，更新 Quick 工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
+- 更新Chrome 109 Quick版，更新 Quick 工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
+- 更新 Supermium 126 集合版，更新clash.meta工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
+- 更新 Firefox 142 高内核集合版，更新clash.meta工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
 
 ---
 
 <details>
     <summary>历史更新 history（点击即可展开或收起）</summary>
+
+    - 北京时间 2025 年 9 月 25 日：
+        - 更新Chrome 140 集合版，更新xray、singbox、hysteria2、naiveproxy、mieru、shadowquic工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
+        - 更新Chrome 135 集合版，更新xray、singbox、hysteria2、naiveproxy、mieru工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
+        - 更新Chrome 109 集合版，更新xray、shadowquic工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
+        - 更新Chrome 140 Quick版，优化软件解决闪退问题，带空格目录也能启动。
+        - 更新Chrome 135 Quick版，优化软件解决闪退问题，带空格目录也能启动。
+        - 更新Chrome 109 Quick版，优化软件解决闪退问题，带空格目录也能启动。
+        - 更新 Supermium 126 集合版，更新xray、shadowquic工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
+        - 更新 Firefox 142 高内核集合版，更新火狐内核到 Firefox 142，更新xray、shadowquic工具至最新版，优化软件解决闪退问题，带空格目录也能启动。
+
 
     - 北京时间 2025 年 9 月 5 日：
         - 更新Chrome 140 集合版，更新浏览器内核到Chrome 140，优化浏览器。
@@ -87,10 +98,6 @@
         - 更新 Supermium 126 集合版，更新xray工具至最新版，优化浏览器。
         - 更新 Firefox 140 高内核集合版，更新xray工具至最新版，优化浏览器。
 
-    - 北京时间 2025 年 8 月 7 日：
-        - 更新Chrome 139 集合版，更新浏览器内核到Chrome 139。
-        - 更新Chrome 139 Quick版，更新浏览器内核到Chrome 139。
-
     - ......
 
 </details>
@@ -102,9 +109,9 @@
 
 | 网址                                                                 | 说明                          |
 |----------------------------------------------------------------------|-------------------------------|
-| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年9月25日更新            |
-| [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年9月25日更新  |
-| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年9月25日更新  |
+| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年10月3日更新            |
+| [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年10月3日更新  |
+| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年10月3日更新  |
 | [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B) | 2025年8月27日更新  |
 | [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年10月3日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2025年8月21日更新              |
