@@ -47,7 +47,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年10月9日17点30分
+**更新时间：** 北京时间2025年10月9日23点30分
 
 ⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 IPv6 网络翻墙并未受阻。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
@@ -76,8 +76,8 @@
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | 212.129.5.242|
-| Port（端口）       | 34510|
-| UUID（用户ID）     | 1760348a-b1be-4d31-99b1-fa6598ccce84 |
+| Port（端口）       | 22008|
+| UUID（用户ID）     | 77a33d77-7af9-4c33-9556-d6711becca04 |
 | flow（流控）       | xtls-rprx-vision                  |
 | encryption（加密方式）| none                           |
 | network（传输协议） | tcp                               |
@@ -85,15 +85,15 @@
 | TLS（传输层安全）   | reality                           |
 | SNI (serverName)   | www.yahoo.com              |
 | Fingerprint （指纹）| chrome                            |
-| Public key （公钥） | o_Arms0URCfznCID2NVVqVkySfzLMyZY0sZYJufboCQ|
-| Shortld            | acd258443f77253f |
+| Public key （公钥） | ClovDy_kQp8oKZon2yXsgeexetp8Rs8PT_i0xkv8KFc|
+| Shortld            | c963a01d64521776|
 
 
 
 **节点1（vless）一键导入链接**
 
 ```bash
-vless://1760348a-b1be-4d31-99b1-fa6598ccce84@212.129.5.242:34510?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.yahoo.com&fp=chrome&pbk=o_Arms0URCfznCID2NVVqVkySfzLMyZY0sZYJufboCQ&sid=acd258443f77253f&type=tcp&headerType=none#VLESS%E8%8A%82%E7%82%B91
+vless://77a33d77-7af9-4c33-9556-d6711becca04@212.129.5.242:22008?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.yahoo.com&fp=chrome&pbk=ClovDy_kQp8oKZon2yXsgeexetp8Rs8PT_i0xkv8KFc&sid=c963a01d64521776&type=tcp&headerType=none#VLESS%E8%8A%82%E7%82%B91
 ```
 
 **🚀 节点2（vmess）**
@@ -103,8 +103,8 @@ vless://1760348a-b1be-4d31-99b1-fa6598ccce84@212.129.5.242:34510?encryption=none
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | 2001:bc8:32d7:30b::201|
-| Port（端口）       | 40011|
-| UUID（用户ID）     | bd7c5633-70df-4d6d-b104-a3e9580498f7 |
+| Port（端口）       | 33200|
+| UUID（用户ID）     | 82dc5319-662c-4ca5-8e82-69744d2300c1 |
 | alterid（额外ID）     | 0                 |
 | security（加密方式）| auto                           |
 | network（传输协议） | ws                               |
@@ -117,7 +117,7 @@ vless://1760348a-b1be-4d31-99b1-fa6598ccce84@212.129.5.242:34510?encryption=none
 **节点2（vmess）一键导入链接**
 
 ```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MiIsDQogICJhZGQiOiAiMjAwMTpiYzg6MzJkNzozMGI6OjIwMSIsDQogICJwb3J0IjogIjQwMDExIiwNCiAgImlkIjogImJkN2M1NjMzLTcwZGYtNGQ2ZC1iMTA0LWEzZTk1ODA0OThmNyIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAid3d3LmJpbmcuY29tIiwNCiAgInBhdGgiOiAiL2dpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
+vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MiIsDQogICJhZGQiOiAiMjAwMTpiYzg6MzJkNzozMGI6OjIwMSIsDQogICJwb3J0IjogIjMzMjAwIiwNCiAgImlkIjogIjgyZGM1MzE5LTY2MmMtNGNhNS04ZTgyLTY5NzQ0ZDIzMDBjMSIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAid3d3LmJpbmcuY29tIiwNCiAgInBhdGgiOiAiL2dpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
 ```
 
 **🚀 节点3（hysteria2）**
@@ -125,7 +125,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MiIsDQogICJhZGQiOiAiMjAw
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
 | Address（地址）    | 2001:bc8:32d7:30b::3|
-| Port（端口）       | 11223|
+| Port（端口）       | 44300|
 | Password（密码）     | dongtaiwang.com |
 | TLS（传输层安全）   | tls                           |
 | SNI (serverName)   | apple.com               |
@@ -136,7 +136,7 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MiIsDQogICJhZGQiOiAiMjAw
 **节点3（hysteria2）一键导入链接**
 
 ```bash
-hysteria2://dongtaiwang.com@[2001:bc8:32d7:30b::3]:11223?sni=apple.com&alpn=h3&insecure=1#Hysteria2%E8%8A%82%E7%82%B93
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:30b::3]:44300?sni=apple.com&alpn=h3&insecure=1#Hysteria2%E8%8A%82%E7%82%B93
 ```
 
 **如果想搭建自己的v2ray节点，参考[自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) （共18个节点） 。也可以考虑[付费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA) ,2020年开始已稳定运行4年。**
