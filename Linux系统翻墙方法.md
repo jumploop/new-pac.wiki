@@ -1,4 +1,4 @@
-**2025年10月1日更新。**
+**2025年10月9日更新。**
 
 ***
 
@@ -436,11 +436,12 @@ author:         Van Jacobson <vanj@google.com>
 🔍 **搜索类**：[Google](https://www.google.com)  
 📰 **新闻类**：[动态网](http://dongtaiwang.com) | [大纪元](https://www.epochtimes.com/gb) | [阿波罗新闻网](https://www.aboluowang.com) | [禁书网](https://www.bannedbook.org/bbook.php)  
 📺 **视频类**：[YouTube](https://www.youtube.com) | [干净世界](https://www.ganjing.com/zh-CN) | [新唐人电视台](https://www.ntdtv.com)  
-🌐 **社交类**：[X(推特)](https://x.com/)   
+🌐 **社交类**：[X(推特)](https://x.com/)  
 📻 **广播电台类**：[希望之声](https://www.soundofhope.org)  
 🎨 **文化艺术类**：[神韵](https://zh-cn.shenyun.org/what-is-shen-yun) | [神韵作品](https://www.shenyuncreations.com/zh-CN)  
 📚 **百科类**：[维基百科](https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5)  
-🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/ ) | [Gemini](https://gemini.google.com/app ) | [Copilot](https://copilot.microsoft.com/)
+🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/) | [Gemini](https://gemini.google.com/app) | [Copilot](https://copilot.microsoft.com/)  
+🛒 **商城类**：[果粉商店](https://haha.idid8.me) — 全球热门AI与数字服务一站式购买/充值平台（ChatGPT / Grok / Midjourney / Apple ID / Telegram）
 
 
 **▶️ YouTube频道推荐**
