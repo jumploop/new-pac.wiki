@@ -1,4 +1,4 @@
-**2024年7月3日更新。以下方法为账号信息手动填写，现在客户端很多都支持从剪贴板导入链接，复制粘贴一键导入链接即可。**
+**2025年10月15日更新。以下方法为账号信息手动填写，现在客户端很多都支持从剪贴板导入链接，复制粘贴一键导入链接即可。**
 
 [点我获取更多免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 
 
@@ -23,21 +23,32 @@ windows v2rayN 客户端：[github最新版下载](https://github.com/2dust/v2ra
 
 **2、Mac系统的图文使用方法**
 
-使用[v2rayU（第三方开发）](https://github.com/yanue/V2rayU/releases)
+Mac客户端 Hiddify 2.5.7客户端 文件名称：Hiddify-MacOS.dmg
 
-Mac客户端 v2rayU 客户端：[github最新版下载](https://github.com/yanue/V2rayU/releases) [github镜像下载](https://dgithub.xyz/yanue/V2rayU/releases)
+[下载地址1](https://d2.freessr2.xyz/Hiddify-MacOS.dmg)
+[下载地址2](https://d.dtku35.xyz/Hiddify-MacOS.dmg)
+[下载地址3](https://free.zhujicn2.net/Hiddify-MacOS.dmg)
+[github最新版下载](https://github.com/hiddify/hiddify-app/releases)
 
-正常安装程序,点击应用程序中的 V2RayU 图标:勾选 pac 模式、点击服务器设置
+[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/v2rayu1.png)
+MAC安装：
 
-如图配置:
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-002.jpg)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/v2rayu2.png)
+MAC启动：
 
-确定如图状态就是已经开启, 即可开始畅游墙外的世界
+⚠️【必读】如提示：无法打开“Hiddify”，看下图解决方案【按1、2、3、4 红字顺序操作】。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/v2rayu3.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-001.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-003.jpg)
+
+安装好后，点击+新的配置文件，找到v2ray节点的一键导入链接，复制链接，点击“剪贴板添加”。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-004.jpg)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-005.jpg)
 
 **3、iOS系统的图文使用方法**
 

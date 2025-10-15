@@ -1,4 +1,4 @@
-**2025年10月9日更新。**
+**2025年10月15日更新。**
 
 ***
 
@@ -99,27 +99,8 @@ SSR客户端填写好SSR账号后，将浏览器代理设置成http 127.0.0.1和
 
 ***
 
-**三、Mac v2ray免费翻墙软件**
 
-使用Mac客户端[v2rayU（第三方开发）](https://github.com/yanue/V2rayU/releases)  
-
-Mac客户端 v2rayU 3.8.0客户端 文件名称：V2rayU-64.dmg
-
-[下载地址1](https://d2.freessr2.xyz/V2rayU-64.dmg)
-[下载地址2](https://d.dtku35.xyz/V2rayU-64.dmg)
-[下载地址3](https://free.zhujicn2.net/V2rayU-64.dmg)
-[github最新版下载](https://github.com/yanue/V2rayU/releases)
-
-[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
-
-使用方法参考[v2ray各平台图文使用教程](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%90%84%E5%B9%B3%E5%8F%B0%E5%9B%BE%E6%96%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
-
-> 注意：如果下载的软件Mac电脑打不开，这是权限问题，请参考第一种和第二种方法的解决办法。
-
-
-***
-
-**四、高速机场(付费)**
+**三、高速机场(付费)**
 
 [w1.v2free.cyou](https://w1.v2free.cyou/auth/register?code=UsUP)是海外人士运营的高速翻墙服务，2020年开始已稳定运行4年。支持Windows/MAC/iOS/安卓/Linux/路由器等各平台高速翻墙：解锁大多数流媒体（Netflix、TVB、HKTV、ViuTV等），1080P高清视频、4K高清视频秒开，超低延迟。任意套餐的高速节点都支持访问openAI ChatGPT。
 
@@ -134,7 +115,7 @@ Mac客户端 v2rayU 3.8.0客户端 文件名称：V2rayU-64.dmg
 
 ***
 
-**五、Mac 神盾VPN(付费)**
+**四、Mac 神盾VPN(付费)**
 
 免费试用，有限速。
 
