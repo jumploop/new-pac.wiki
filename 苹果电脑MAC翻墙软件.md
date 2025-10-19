@@ -1,4 +1,4 @@
-**2025年10月15日更新。**
+**2025年10月19日更新。**
 
 ***
 
@@ -119,9 +119,7 @@ SSR客户端填写好SSR账号后，将浏览器代理设置成http 127.0.0.1和
 
 免费试用，有限速。
 
-下载: 目前可用下方这个Mac测试版。先安装TestFlight，TestFlight下载地址：https://apps.apple.com/us/app/testflight/id899247664 
-
-再安装这个Mac测试版：https://testflight.apple.com/join/dvNhQgfX
+Mac版：https://apps.apple.com/app/tipas-vpn/id6749783838
 
 有两个网站可以购买服务：
 
