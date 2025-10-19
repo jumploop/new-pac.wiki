@@ -11,7 +11,6 @@
 📚 **百科类**：[维基百科](https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5)  
 🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/) | [Gemini](https://gemini.google.com/app) | [Copilot](https://copilot.microsoft.com/)   | [DeepAI](https://deepai.org/)
 
-🛒 **商城类**：[果粉商店](https://shop.guofen.org) — 全球热门AI与数字服务一站式购买/充值平台（ChatGPT / Grok / Midjourney / Apple ID / Telegram）
 
 ***
 
