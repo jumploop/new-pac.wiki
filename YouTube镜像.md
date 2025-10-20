@@ -68,7 +68,7 @@
 
 **🔗 常用镜像与导航**
 
-- [干净世界镜像](https://s3.us-west-2.amazonaws.com/zhifan2/gj.html)  
+- [干净世界镜像](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/gj.html)  
 
 - [网站导航](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ytb.html)  
 
