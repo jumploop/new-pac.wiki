@@ -97,7 +97,7 @@ vless://77a33d77-7af9-4c33-9556-d6711becca04@212.129.5.242:33009?encryption=none
 
 **🚀 节点2（vmess）**
 
-使用ipv6节点，本地网络需要开启ipv6网络，参考[IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)
+使用IPv6节点，本地网络需要开启IPv6支持。手机的电话卡流量通常自带IPv6网络，且手机可以通过热点功能将IPv6网络共享给电脑。这样，电脑也能连接到IPv6网络。如果希望电脑自动启用宽带的IPv6网络，请参考相关的[IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
@@ -120,6 +120,8 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5MiIsDQogICJhZGQiOiAiMjAw
 ```
 
 **🚀 节点3（hysteria2）**
+
+使用IPv6节点，本地网络需要开启IPv6支持。手机的电话卡流量通常自带IPv6网络，且手机可以通过热点功能将IPv6网络共享给电脑。这样，电脑也能连接到IPv6网络。如果希望电脑自动启用宽带的IPv6网络，请参考相关的[IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
