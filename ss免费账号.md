@@ -115,7 +115,7 @@ VPS推荐：
 
 [Vultr](https://www.vultr.com/?ref=7048874) （vps最低2.5美元/月，vultr全球32个服务器位置可选，包括洛杉矶、韩国、新加坡、日本、德国、荷兰等。支持支付宝和paypal付款。）
 
-<a href="https://www.vultr.com/?ref=7048874"><img src="https://www.vultr.com/media/banners/banner_728x90.png" width="728" height="90"></a>
+<a href="https://www.vultr.com/?ref=7048874"><img src="https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/vultr_728x90.png" width="728" height="90"></a>
 
 
 ***
