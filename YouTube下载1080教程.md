@@ -1,4 +1,4 @@
-**2025年10月16日更新。**
+**2025年10月27日更新。**
 
 **YouTube(油管)下载特点**：
 - 利用在线视频转换网站来解析YouTube(油管)视频地址，从而实现下载YouTube(油管)视频的目的
@@ -14,15 +14,13 @@
 
 网站2：https://yt1d.com/zh-tw （视频质量最高设置为1080p）
 
-网站3：https://www.y2mate.com/en858/download-youtube （视频质量最高设置为1080p）
+网站3：https://en.loader.to/1/1080p-video-downloader.html  （视频质量最高设置为1440p）
 
-网站4：https://9convert.com/zh-tw425 （视频质量最高设置为1080p）
+网站4：https://ssyoutube.online/en1/  （视频质量最高设置为4k）
 
-网站5：https://en.loader.to/1/1080p-video-downloader.html  （视频质量最高设置为1440p）
+网站5：https://v1.yt1s.biz/youtube-to-mp4/  （视频质量最高设置为1080p）
 
-网站6：https://ssyoutube.online/en1/  （视频质量最高设置为4k）
-
-网站7：https://v1.yt1s.biz/youtube-to-mp4/  （视频质量最高设置为1080p）
+网站6：https://youtube4kdownloader.com  （视频质量最高设置为4k）
 
 ***
 
