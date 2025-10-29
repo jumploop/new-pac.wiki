@@ -80,6 +80,11 @@
 ssr://c3NyLjc2Mjk4OC54eXo6MzMzMzY6YXV0aF9jaGFpbl9hOmNoYWNoYTIwLWlldGY6dGxzMS4yX3RpY2tldF9hdXRoOlpHOXVaM1JoYVhkaGJtY3VZMjl0Lz9vYmZzcGFyYW09JnJlbWFya3M9VTFOUzZJcUM1NEs1
 ```
 
+```bash
+ssr://MjAwMTpiYzg6MTIwMzoxMDY6OjMwMTo2MDA2NjphdXRoX2NoYWluX2E6Y2hhY2hhMjAtaWV0Zjp0bHMxLjJfdGlja2V0X2F1dGg6Wkc5dVozUmhhWGRoYm1jdVkyOXQvP29iZnNwYXJhbT0mcmVtYXJrcz1VMU5TNklxQzU0SzVMV2x3ZGpZ
+```
+
+
 **🚀 SS节点**
 
 使用IPv6节点，本地网络需要开启IPv6支持。手机的电话卡流量通常自带IPv6网络，且手机可以通过热点功能将IPv6网络共享给电脑。这样，电脑也能连接到IPv6网络。如果希望电脑自动启用宽带的IPv6网络，请参考相关的[IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
