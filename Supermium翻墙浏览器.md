@@ -25,7 +25,7 @@ Supermium支持Win7、Win8及更高系统。
 
 适用于Win7、Win8、Win10、Win11系统。
 
-- **2025年10月28日更新**：更新clash.meta、xray、singbox工具至最新版，增加网页/视频广告屏蔽功能，更新使用说明文档。
+- **2025年10月29日更新**：更新clash.meta、xray、singbox工具至最新版，更新使用说明文档。
 
 <details>
     <summary>历史更新 history（点击展开或收起）</summary>
@@ -46,18 +46,18 @@ Supermium支持Win7、Win8及更高系统。
 
 ---
 
-  - 压缩包名称：Supermium126_AllNew_2025.10.28.7z
-  - 文件大小：211.47M  
-  - SHA512：96447845bd15ef3c419e0cd5d17fbee9cd19a8ac2d7db9b0a510ccf3f1f1112a6ba8ed2de6ec0a2ad96481cb24cdcbb77d5e4a6e9f48ba3da70f1d07808e6607
+  - 压缩包名称：Supermium126_AllNew_2025.10.29.7z
+  - 文件大小：203.83M  
+  - SHA512：7f585814602d7ce60080c61314330a02c120f13cc9adbcd9dfaa72de467f38a7957d36b13590dc97a807a8dffff3b794c03c416ef2fc21e5beec0c7003b45233
   
 **提醒**：如被谷歌浏览器拦截，请访问 `chrome://downloads/` 找到文件并点击“保留文件”。软件本身无问题，可能因集合多款工具被误报。
 
 ---
 
 **下载链接**：
-- [国外云盘1下载](https://download.979862.xyz/Supermium126_AllNew_2025.10.28.7z)
-- [国外云盘2下载](https://download.840899.xyz/Supermium126_AllNew_2025.10.28.7z) 
-- [国外云盘3下载](https://download.186408.xyz/Supermium126_AllNew_2025.10.28.7z) 
+- [国外云盘1下载](https://download.979862.xyz/Supermium126_AllNew_2025.10.29.7z)
+- [国外云盘2下载](https://download.840899.xyz/Supermium126_AllNew_2025.10.29.7z) 
+- [国外云盘3下载](https://download.186408.xyz/Supermium126_AllNew_2025.10.29.7z) 
 
 ---
 
