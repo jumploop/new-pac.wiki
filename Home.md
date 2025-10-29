@@ -15,7 +15,7 @@
 
 **▶️ YouTube频道推荐**
 
-[文昭谈古论今](https://www.youtube.com/@wenzhaoofficial/videos) | [时事金扫描](https://www.youtube.com/@jinsaomiao/videos)  | [新唐人电视台](https://www.youtube.com/@NTDCHINESE/videos)  | [天亮论政](https://www.youtube.com/@TianliangZhang/streams)   | [方菲时间](https://www.youtube.com/@fangfeitime/videos)     |   [Leonard](https://www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)   |   [人民报](https://www.youtube.com/@renminbao1/videos)  | [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://www.youtube.com/@xbxynfun/videos) | [樵夫侃侃](https://www.youtube.com/@qfchat/videos) | [晨曦晓屋](https://www.youtube.com/@chenxixiaowu/videos)
+[文昭谈古论今](https://www.youtube.com/@wenzhaoofficial/videos) | [时事金扫描](https://www.youtube.com/@jinsaomiao/videos)  | [新唐人电视台](https://www.youtube.com/@NTDCHINESE/videos)  | [天亮论政](https://www.youtube.com/@TianliangZhang/streams)   | [方菲时间](https://www.youtube.com/@fangfeitime/videos)     |   [Leonard](https://www.youtube.com/channel/UC1mx_wcSHtfpLk5N_zY0TRg/videos)   |   [人民报](https://www.youtube.com/@renminbao1/videos)  | [文昭思绪飞扬](https://www.youtube.com/channel/UCTu_hTaVf3DJMpMIyOAq2Ew/videos)  | [信不信由你](https://www.youtube.com/@xbxynfun/videos) | [晨曦晓屋](https://www.youtube.com/@chenxixiaowu/videos)
 
 **📺 视频推荐**
 
@@ -133,7 +133,7 @@
 | [一键搭建科学上网工具ProxySU](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU) | 2025年8月22日更新             |
 | [自由门和无界](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E7%94%B1%E9%97%A8%E5%92%8C%E6%97%A0%E7%95%8C) | 2025年8月20日更新             |
 | [Github镜像](https://github.com/Alvin9999/new-pac/wiki/github%E9%95%9C%E5%83%8F) | 2024年9月13日更新           |
-| [翻墙后看什么](https://github.com/Alvin9999/new-pac/wiki/%E7%BF%BB%E5%A2%99%E5%90%8E%E7%9C%8B%E4%BB%80%E4%B9%88) | 2025年10月16日更新           |
+| [翻墙后看什么](https://github.com/Alvin9999/new-pac/wiki/%E7%BF%BB%E5%A2%99%E5%90%8E%E7%9C%8B%E4%BB%80%E4%B9%88) | 2025年10月29日更新           |
 
 
 ***
