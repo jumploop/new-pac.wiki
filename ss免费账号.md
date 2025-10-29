@@ -45,7 +45,10 @@
 
 ***
 
-**更新时间：** 北京时间2025年10月29日19点30分通知，请更换为[免费v2ray节点](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+**更新时间：** 北京时间2025年10月29日19点30分
+
+⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 IPv6 网络翻墙并未受阻。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
+
 
 **节点单用户限速：** 1000kb/s
 
@@ -63,11 +66,13 @@
 
 **🚀 SSR节点**
 
-**⚠️注意：** SSR协议是比较老的一种协议，为了更稳定、更安全的翻墙，建议更换为[免费v2ray节点](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)，v2ray节点一直在更新协议，相比较更好。v2ray节点页面有不同类型的节点，比如reality、hysteria2节点，速度更快，抗封锁性更强。
+使用IPv6节点，本地网络需要开启IPv6支持。手机的电话卡流量通常自带IPv6网络，且手机可以通过热点功能将IPv6网络共享给电脑。这样，电脑也能连接到IPv6网络。如果希望电脑自动启用宽带的IPv6网络，请参考相关的[IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
 | 节点  | 地址                      | 端口 | 密码             | 加密方式 | 协议          | 混淆                     |
 |-------|---------------------------|------|------------------|----------|---------------|--------------------------|
 | ipv4 节点 | ssr.762988.xyz          | 33336| dongtaiwang.com  | chacha20-ietf     | auth_chain_a  | tls1.2_ticket_auth                    |
+| ipv6 节点 | 2001:bc8:1203:106::301   | 60066| dongtaiwang.com  | chacha20-ietf     | auth_chain_a  | tls1.2_ticket_auth                    |
+
 
 **SSR节点链接**
 
@@ -77,12 +82,11 @@ ssr://c3NyLjc2Mjk4OC54eXo6MzMzMzY6YXV0aF9jaGFpbl9hOmNoYWNoYTIwLWlldGY6dGxzMS4yX3
 
 **🚀 SS节点**
 
-**⚠️注意：** SS协议是比较老的一种协议，为了更稳定、更安全的翻墙，建议更换为[免费v2ray节点](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)，v2ray节点一直在更新协议，相比较更好。v2ray节点页面有不同类型的节点，比如reality、hysteria2节点，速度更快，抗封锁性更强。
+使用IPv6节点，本地网络需要开启IPv6支持。手机的电话卡流量通常自带IPv6网络，且手机可以通过热点功能将IPv6网络共享给电脑。这样，电脑也能连接到IPv6网络。如果希望电脑自动启用宽带的IPv6网络，请参考相关的[IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
 | 节点  | 地址         | 端口  | 密码             | 加密方式        |
 |-------|--------------|-------|------------------|-----------------|
 | ipv6 节点  | 2001:bc8:1203:106::300| 33333| dongtaiwang.com  | aes-256-gcm     |
-
 
 
 **SS链接**
