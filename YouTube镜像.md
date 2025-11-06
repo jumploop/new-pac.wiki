@@ -1,8 +1,8 @@
-**北京时间2025年10月10日0点30分更新。**
+**北京时间2025年11月6日22点30分更新。**
 
 | **备用网址**                                                                  | **说明**                            |
 |---------------------------------------------------------------------------|-------------------------------------|
-| [https://dgithub.xyz/Alvin9999/new-pac/wiki/YouTube镜像](https://dgithub.xyz/Alvin9999/new-pac/wiki/YouTube镜像) | 国内访问GitHub镜像，建议保存        |
+| [https://bgithub.xyz/Alvin9999/new-pac/wiki/YouTube镜像](https://bgithub.xyz/Alvin9999/new-pac/wiki/YouTube镜像) | 国内访问GitHub镜像，建议保存        |
 | [https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像](https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像) | 国内访问GitLab，建议保存           |
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html](s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html)                               |Free Air  |                          
                   

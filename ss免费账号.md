@@ -60,7 +60,7 @@
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
-| [https://dgithub.xyz/Alvin9999/new-pac/wiki/ss免费账号](https://dgithub.xyz/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) | 国内访问GitHub镜像，建议保存 |
+| [https://bgithub.xyz/Alvin9999/new-pac/wiki/ss免费账号](https://bgithub.xyz/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) | 国内访问GitHub镜像，建议保存 |
 | [https://gitlab.com/zhifan999/fq/-/wikis/ss免费账号](https://gitlab.com/zhifan999/fq/-/wikis/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) | 国内访问GitLab，建议保存 |
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ss.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ss.html) |Free Air  |
 
