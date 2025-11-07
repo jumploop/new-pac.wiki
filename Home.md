@@ -47,7 +47,8 @@
 | 网址                                             | 说明                          |
 |--------------------------------------------------|-------------------------------|              
 | [https://2github.com/Alvin9999/new-pac/wiki](https://2github.com/Alvin9999/new-pac/wiki) | GitHub镜像，仅限大陆地区访问 |  
-| [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | 国内访问GitLab，建议保存                      |  
+| [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | 国内访问GitLab，建议保存                      | 
+| [https://jj5.xyz](https://jj5.xyz)         | Free Air，仅限IPV6网络访问|     
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html)         | Free Air，建议保存|    
 
 
