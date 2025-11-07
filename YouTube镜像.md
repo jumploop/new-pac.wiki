@@ -2,7 +2,7 @@
 
 | **备用网址**                                                                  | **说明**                            |
 |---------------------------------------------------------------------------|-------------------------------------|
-| [https://bgithub.xyz/Alvin9999/new-pac/wiki/YouTube镜像](https://bgithub.xyz/Alvin9999/new-pac/wiki/YouTube镜像) | 国内访问GitHub镜像，建议保存        |
+| [https://2github.com/Alvin9999/new-pac/wiki/YouTube镜像](https://2github.com/Alvin9999/new-pac/wiki/YouTube镜像) | GitHub镜像，仅限大陆地区访问        |
 | [https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像](https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像) | 国内访问GitLab，建议保存           |
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html](s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html)                               |Free Air  |                          
                   

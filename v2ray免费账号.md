@@ -59,7 +59,7 @@
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
-| [https://bgithub.xyz/Alvin9999/new-pac/wiki/v2ray免费账号](https://bgithub.xyz/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) | 国内访问GitHub镜像，建议保存 |
+| [https://2github.com/Alvin9999/new-pac/wiki/v2ray免费账号](https://2github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) | GitHub镜像，仅限大陆地区访问 |
 | [https://gitlab.com/zhifan999/fq/-/wikis/v2ray免费账号](https://gitlab.com/zhifan999/fq/-/wikis/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) | 国内访问GitLab，建议保存 |
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/v2ray.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/v2ray.html) | Free Air|
 
