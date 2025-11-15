@@ -11,7 +11,7 @@
 
 **⚠️ 注意**：所有软件均采用 加密方式，但为了确保翻墙的 稳定性和安全性，建议 卸载国产杀毒软件，或 至少在翻墙时禁用，如：🚫 360安全卫士、360杀毒软件、腾讯管家、金山卫士 等，它们可能干扰软件运行，甚至影响网络速度，并与防火墙有密切关联。 推荐使用 国外安全软件，不会干扰电脑运行，比如：[Avast](https://www.avast.com/zh-cn/index#pc)、[Simplewall](https://github.com/henrypp/simplewall/releases)。
 
-**✅ 选择指南**：集合版(clash.meta、Xray、hysteria、singbox、naiveproxy、hysteria2、juicity、mieru、ShadowQuic)、Quick版。国内网络环境和地区不同，封锁强度会有所差异，使用效果也会有所不同。建议依次尝试，找到最适合自己网络环境的软件！
+**✅ 选择指南**：集合版(clash.meta、Xray、hysteria、singbox、naiveproxy、hysteria2、juicity、mieru)、Quick版。国内网络环境和地区不同，封锁强度会有所差异，使用效果也会有所不同。建议依次尝试，找到最适合自己网络环境的软件！
 
 **▶️ YouTube频道推荐**
 
