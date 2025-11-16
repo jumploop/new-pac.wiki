@@ -80,10 +80,8 @@
 | Address（地址）    | 212.129.2.4|
 | Port（端口）       | 33550|
 | UUID（用户ID）     | 3096e584-f1c9-4841-98a2-3a7bb06d0665 |
-| flow（流控）       | 不填                  |
 | encryption（加密方式）| none                           |
 | network（传输协议） | xhttp                               |
-| headerType（伪装类型）| none                           |
 | TLS（传输层安全）   | reality                           |
 | path（路径）   | /github.com/Alvin9999                           |
 | SNI (serverName)   | tidal.com              |
