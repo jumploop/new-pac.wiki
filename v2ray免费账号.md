@@ -73,7 +73,7 @@
 
 **🚀 节点1（vless）**
 
-（使用xhttp-reality节点，需支持vless-xhttp-reality协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用最新版v2rayNG，Mac使用Hiddify，苹果手机使用[Streisand或V2box或shadowrocket](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)，Linux使用Linux hiddify）
+（使用xhttp-reality节点，需支持vless-xhttp-reality协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用最新版v2rayNG，苹果手机使用[Streisand或V2box或shadowrocket](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)）
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
@@ -122,6 +122,8 @@ vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5Mi1pcHY2IiwNCiAgImFkZCI6
 ```
 
 **🚀 节点3（hysteria2）**
+
+（使用hysteria2节点，需支持hysteria2协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用最新版v2rayNG，苹果手机使用[Streisand或V2box或shadowrocket](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)，Mac使用Hiddify，Linux使用Linux hiddify）
 
 
 | 节点参数               | 参数值                              |
