@@ -48,7 +48,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年11月16日22点30分更新节点1和节点3
+**更新时间：** 北京时间2025年11月19日23点30分更新节点2
 
 ⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 IPv6 网络翻墙并未受阻。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
@@ -103,9 +103,9 @@ vless://3096e584-f1c9-4841-98a2-3a7bb06d0665@212.129.2.4:33550?encryption=none&s
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
-| Address（地址）    | 2001:bc8:1203:209::50|
-| Port（端口）       | 23008|
-| UUID（用户ID）     | e994b804-345c-4e8b-a827-7e005694d146 |
+| Address（地址）    | 2001:bc8:32d7:13a::2|
+| Port（端口）       | 55009|
+| UUID（用户ID）     | 093e2946-aa16-492a-a139-4c6038ad3e1c |
 | alterid（额外ID）     | 0                 |
 | security（加密方式）| auto                           |
 | network（传输协议） | ws                               |
@@ -118,7 +118,7 @@ vless://3096e584-f1c9-4841-98a2-3a7bb06d0665@212.129.2.4:33550?encryption=none&s
 **节点2（vmess）一键导入链接**
 
 ```bash
-vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5Mi1pcHY2IiwNCiAgImFkZCI6ICIyMDAxOmJjODoxMjAzOjIwOTo6NTAiLA0KICAicG9ydCI6ICIyMzAwOCIsDQogICJpZCI6ICJlOTk0YjgwNC0zNDVjLTRlOGItYTgyNy03ZTAwNTY5NGQxNDYiLA0KICAiYWlkIjogIjAiLA0KICAic2N5IjogImF1dG8iLA0KICAibmV0IjogIndzIiwNCiAgInR5cGUiOiAibm9uZSIsDQogICJob3N0IjogInd3dy5iaW5nLmNvbSIsDQogICJwYXRoIjogIi9naXRodWIuY29tL0FsdmluOTk5OSIsDQogICJ0bHMiOiAiIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIg0KfQ==
+ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5Mi1pcHY2IiwNCiAgImFkZCI6ICIyMDAxOmJjODozMmQ3OjEzYTo6MiIsDQogICJwb3J0IjogIjU1MDA5IiwNCiAgImlkIjogIjA5M2UyOTQ2LWFhMTYtNDkyYS1hMTM5LTRjNjAzOGFkM2UxYyIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAid3d3LmJpbmcuY29tIiwNCiAgInBhdGgiOiAiL2dpdGh1Yi5jb20vQWx2aW45OTk5IiwNCiAgInRscyI6ICIiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiDQp9
 ```
 
 **🚀 节点3（hysteria2）**
