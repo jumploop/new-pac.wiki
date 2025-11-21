@@ -140,7 +140,7 @@
 | [一键搭建科学上网工具ProxySU](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU) | 2025年8月22日更新             |
 | [自由门和无界](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E7%94%B1%E9%97%A8%E5%92%8C%E6%97%A0%E7%95%8C) | 2025年8月20日更新             |
 | [Github镜像](https://github.com/Alvin9999/new-pac/wiki/github%E9%95%9C%E5%83%8F) | 2024年9月13日更新           |
-| [翻墙后看什么](https://github.com/Alvin9999/new-pac/wiki/%E7%BF%BB%E5%A2%99%E5%90%8E%E7%9C%8B%E4%BB%80%E4%B9%88) | 2025年10月29日更新           |
+| [翻墙后看什么](https://github.com/Alvin9999/new-pac/wiki/%E7%BF%BB%E5%A2%99%E5%90%8E%E7%9C%8B%E4%BB%80%E4%B9%88) | 2025年11月22日更新           |
 
 
 ***
