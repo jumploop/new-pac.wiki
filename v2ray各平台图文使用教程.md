@@ -1,10 +1,10 @@
-**2025年10月15日更新。以下方法为账号信息手动填写，现在客户端很多都支持从剪贴板导入链接，复制粘贴一键导入链接即可。**
+**2025年11月23日更新。以下方法为账号信息手动填写，现在客户端很多都支持从剪贴板导入链接，复制粘贴一键导入链接即可。**
 
 [点我获取更多免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 
 
 **1、windows系统的[v2rayN](https://github.com/2dust/v2rayN/releases/latest) 图文使用方法**
 
-windows v2rayN 客户端：[github最新版下载](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) [github镜像下载](https://dgithub.xyz/2dust/v2rayN/releases/latest) (下载带core的文件)
+windows v2rayN 客户端：[github最新版下载](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) [github镜像下载](https://jgithub.xyz/2dust/v2rayN/releases/latest) (下载带core的文件)
 
 第一步按照地址下载v2ray客户端，然后解压缩后打开应用：
 
@@ -23,32 +23,23 @@ windows v2rayN 客户端：[github最新版下载](https://github.com/2dust/v2ra
 
 **2、Mac系统的图文使用方法**
 
-Mac客户端 Hiddify 2.5.7客户端 文件名称：Hiddify-MacOS.dmg
+Mac客户端 Clash Verge Rev v2.4.3 
 
-[下载地址1](https://d2.freessr2.xyz/Hiddify-MacOS.dmg)
-[下载地址2](https://d.dtku35.xyz/Hiddify-MacOS.dmg)
-[下载地址3](https://free.zhujicn2.net/Hiddify-MacOS.dmg)
-[github最新版下载](https://github.com/hiddify/hiddify-app/releases)
+  **Apple M芯片-Clash.Verge_2.4.3_aarch64.dmg**
+  - [国外云盘1下载](https://download.979862.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
+  - [国外云盘2下载](https://download.840899.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
+  - [国外云盘3下载](https://download.186408.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
+  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_aarch64.dmg) 
+
+
+  **Intel芯片-Clash.Verge_2.4.3_x64.dmg**
+  - [国外云盘1下载](https://download.979862.xyz/Clash.Verge_2.4.3_x64.dmg) 
+  - [国外云盘2下载](https://download.840899.xyz/Clash.Verge_2.4.3_x64.dmg) 
+  - [国外云盘3下载](https://download.186408.xyz/Clash.Verge_2.4.3_x64.dmg) 
+  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_x64.dmg) 
 
 [点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
-MAC安装：
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-002.jpg)
-
-MAC启动：
-
-⚠️【必读】如提示：无法打开“Hiddify”，看下图解决方案【按1、2、3、4 红字顺序操作】。
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-001.png)
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-003.jpg)
-
-安装好后，点击+新的配置文件，找到v2ray节点的一键导入链接，复制链接，点击“剪贴板添加”。
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-004.jpg)
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-005.jpg)
 
 **3、iOS系统的图文使用方法**
 
@@ -56,7 +47,7 @@ iOS：[没有美区AppleID的翻墙教程](https://github.com/Alvin9999/new-pac/
 
 **4、安卓系统的图文使用方法**
 
-安卓v2rayNG 客户端：[github最新版下载](https://github.com/2dust/v2rayNG/releases) [github镜像下载](https://dgithub.xyz/2dust/v2rayNG/releases)
+安卓v2rayNG 客户端：[github最新版下载](https://github.com/2dust/v2rayNG/releases) [github镜像下载](https://jgithub.xyz/2dust/v2rayNG/releases)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/az1.png)
 
