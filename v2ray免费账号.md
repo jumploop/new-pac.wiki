@@ -123,7 +123,7 @@ ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5Mi1pcHY2IiwNCiAgImFkZCI6ICIyMDAx
 
 **🚀 节点3（hysteria2）**
 
-（使用hysteria2节点，需支持hysteria2协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用最新版v2rayNG，苹果手机使用[Streisand或V2box或shadowrocket](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)，Mac使用Hiddify，Linux使用Linux hiddify）
+（使用hysteria2节点，需支持hysteria2协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用最新版v2rayNG，苹果手机使用[Streisand或V2box或shadowrocket](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)，Mac/Linux使用Clash Verge Rev）
 
 
 | 节点参数               | 参数值                              |
@@ -175,8 +175,7 @@ VPS推荐：
 | --- | --- | --- | --- |
 | Windows | v2rayN | [GitHub 最新版](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayN/releases/latest) |
 | macOS | Clash Verge Rev | [GitHub 最新版](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [GitHub 镜像](https://jgithub.xyz/clash-verge-rev/clash-verge-rev/releases) |
-| Linux | Hiddify | [GitHub 最新版](https://github.com/hiddify/hiddify-next/releases) | [GitHub 镜像](https://jgithub.xyz/hiddify/hiddify-next/releases) |
-| Linux | Qv2ray | [GitHub 最新版](https://github.com/lhy0403/Qv2ray/releases) | [GitHub 镜像](https://jgithub.xyz/lhy0403/Qv2ray/releases) |
+| Linux | Clash Verge Rev | [GitHub 最新版](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [GitHub 镜像](https://jgithub.xyz/clash-verge-rev/clash-verge-rev/releases) |
 | Android | v2rayNG | [GitHub 最新版](https://github.com/2dust/v2rayNG/releases) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayNG/releases) |
 
 iOS：[没有美区AppleID的翻墙教程](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
