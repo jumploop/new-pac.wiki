@@ -48,7 +48,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年11月23日12点30分更新
+**更新时间：** 北京时间2025年11月24日11点30分更新
 
 ⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 IPv6 网络翻墙并未受阻。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
@@ -123,7 +123,7 @@ ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlZNRVNT6IqC54K5Mi1pcHY2IiwNCiAgImFkZCI6ICIyMDAx
 
 **🚀 节点3（hysteria2）**
 
-（使用hysteria2节点，需支持hysteria2协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用最新版v2rayNG，苹果手机使用[Streisand或V2box或shadowrocket](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)，Mac/Linux使用Clash Verge Rev）
+（使用hysteria2节点，需支持hysteria2协议的客户端，windows使用最新版v2rayN客户端，安卓手机使用最新版v2rayNG，苹果手机使用[Streisand或V2box或shadowrocket](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)，Mac使用v2rayN-mac客户端，Linux使用v2rayN-linux客户端）
 
 
 | 节点参数               | 参数值                              |
@@ -174,8 +174,8 @@ VPS推荐：
 | 平台 | 客户端 | 最新版下载 | 镜像下载 |
 | --- | --- | --- | --- |
 | Windows | v2rayN | [GitHub 最新版](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayN/releases/latest) |
-| macOS | Clash Verge Rev | [GitHub 最新版](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [GitHub 镜像](https://jgithub.xyz/clash-verge-rev/clash-verge-rev/releases) |
-| Linux | Clash Verge Rev | [GitHub 最新版](https://github.com/clash-verge-rev/clash-verge-rev/releases) | [GitHub 镜像](https://jgithub.xyz/clash-verge-rev/clash-verge-rev/releases) |
+| macOS | v2rayN-mac  | [GitHub 最新版](https://github.com/2dust/v2rayN/releases/latest) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayN/releases/latest) |
+| Linux | v2rayN-linux | [GitHub 最新版](https://github.com/2dust/v2rayN/releases/latest) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayN/releases/latest) |
 | Android | v2rayNG | [GitHub 最新版](https://github.com/2dust/v2rayNG/releases) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayNG/releases) |
 
 iOS：[没有美区AppleID的翻墙教程](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 

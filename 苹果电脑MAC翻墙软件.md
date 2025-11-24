@@ -1,30 +1,56 @@
-**2025年11月23日更新。**
+**2025年11月24日更新。**
 
 ***
 
-**一、Mac Clash Verge Rev免费翻墙软件**
+**一、Mac v2rayN免费翻墙软件**
 
-Mac客户端 Clash Verge Rev v2.4.3 
+Mac客户端 v2rayN 7.15.7
 
-  **Apple M芯片-Clash.Verge_2.4.3_aarch64.dmg**
-  - [国外云盘1下载](https://download.979862.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
-  - [国外云盘2下载](https://download.840899.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
-  - [国外云盘3下载](https://download.186408.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_aarch64.dmg) 
+**Apple M芯片-v2rayN-macos-arm64.dm**
 
+- [国外云盘下载](https://download.840899.xyz/v2rayN-macos-arm64.dmg)
+- [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-macos-arm64.dmg)
 
-  **Intel芯片-Clash.Verge_2.4.3_x64.dmg**
-  - [国外云盘1下载](https://download.979862.xyz/Clash.Verge_2.4.3_x64.dmg) 
-  - [国外云盘2下载](https://download.840899.xyz/Clash.Verge_2.4.3_x64.dmg) 
-  - [国外云盘3下载](https://download.186408.xyz/Clash.Verge_2.4.3_x64.dmg) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_x64.dmg) 
+**Intel芯片-v2rayN-macos-64.dmg**
+
+- [国外云盘下载](https://download.840899.xyz/v2rayN-macos-64.dmg)
+- [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-macos-64.dmg)
+
+[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+
+**二、Mac Hiddify免费翻墙软件**
+
+Mac客户端 Hiddify 2.5.7 文件名称：Hiddify-MacOS.dmg
+
+- [国外云盘下载](https://download.840899.xyz/Hiddify-MacOS.dmg)  
+- [Github下载](https://github.com/hiddify/hiddify-app/releases)
+
+[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+
+MAC安装：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-002.jpg)
+
+MAC启动：
+
+⚠️【必读】如提示：无法打开“Hiddify”，看下图解决方案【按1、2、3、4 红字顺序操作】。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-001.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-003.jpg)
+
+安装好后，点击+新的配置文件，找到v2ray节点的一键导入链接，复制链接，点击“剪贴板添加”。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-004.jpg)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-005.jpg)
 
 [点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
 
 ***
 
-**二、Mac ss/ssr免费翻墙软件**
+**三、Mac ss/ssr免费翻墙软件**
 
 [全平台SS/SSR客户端下载汇总](http://www.mediafire.com/folder/sfqz8bmodqdx5/shadowsocks相关客户端)
 
@@ -91,7 +117,7 @@ SSR客户端填写好SSR账号后，将浏览器代理设置成http 127.0.0.1和
 ***
 
 
-**三、高速机场(付费)**
+**四、高速机场(付费)**
 
 [w1.v2free.cyou](https://w1.v2free.cyou/auth/register?code=UsUP)是海外人士运营的高速翻墙服务，2020年开始已稳定运行4年。支持Windows/MAC/iOS/安卓/Linux/路由器等各平台高速翻墙：解锁大多数流媒体（Netflix、TVB、HKTV、ViuTV等），1080P高清视频、4K高清视频秒开，超低延迟。任意套餐的高速节点都支持访问openAI ChatGPT。
 
@@ -106,7 +132,7 @@ SSR客户端填写好SSR账号后，将浏览器代理设置成http 127.0.0.1和
 
 ***
 
-**四、Mac 神盾VPN(付费)**
+**五、Mac 神盾VPN(付费)**
 
 免费试用，有限速。
 
