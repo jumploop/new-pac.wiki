@@ -6,7 +6,7 @@
 
 windows v2rayN 客户端：[Github最新版下载](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) [Github镜像下载](https://jgithub.xyz/2dust/v2rayN/releases/latest) (下载带core的文件)
 
-第一步，按照地址下载v2ray客户端，然后解压缩后打开应用：
+第一步，按照地址下载v2rayN客户端，然后解压缩后打开应用：
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202500.png)
 
@@ -28,6 +28,13 @@ windows v2rayN 客户端：[Github最新版下载](https://github.com/2dust/v2ra
 
 如果路由选择“绕过大陆”，那么国内没有被封的网址就没有被代理。如果路由选择“全局”，那么所有的网址都会被代理。
 
+**快速检测节点是否有效**
+
+选中所有节点，选择“测试真链接”，如果延迟结果是“-1”，那么该节点不可用，反之节点可用。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202505.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202506.png)
 
 **2、Mac系统的图文使用方法**
 
