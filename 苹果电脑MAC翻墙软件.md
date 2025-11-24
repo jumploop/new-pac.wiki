@@ -29,8 +29,6 @@ Mac客户端 Hiddify 2.5.7 文件名称：Hiddify-MacOS.dmg
 - [国外云盘下载](https://download.840899.xyz/Hiddify-MacOS.dmg)  
 - [Github下载](https://github.com/hiddify/hiddify-app/releases)
 
-[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
-
 MAC安装：
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-002.jpg)

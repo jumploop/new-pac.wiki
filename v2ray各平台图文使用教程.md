@@ -2,9 +2,9 @@
 
 [点我获取更多免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 
 
-**1、windows系统的[v2rayN](https://github.com/2dust/v2rayN/releases/latest) 图文使用方法**
+**一、Windows免费翻墙软件**
 
-windows v2rayN 客户端：[Github最新版下载](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) [Github镜像下载](https://jgithub.xyz/2dust/v2rayN/releases/latest) (下载带core的文件)
+Windows v2rayN 客户端：[Github最新版下载](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) [Github镜像下载](https://jgithub.xyz/2dust/v2rayN/releases/latest) (下载带core的文件)
 
 第一步，按照地址下载v2rayN客户端，然后解压缩后打开应用：
 
@@ -36,9 +36,9 @@ windows v2rayN 客户端：[Github最新版下载](https://github.com/2dust/v2ra
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202506.png)
 
-**2、Mac系统的图文使用方法**
+**二、Mac免费翻墙软件**
 
-Mac客户端 v2rayN 7.15.7
+Mac客户端1 v2rayN 7.15.7
 
 **Apple M芯片-v2rayN-macos-arm64.dmg**
 
@@ -57,7 +57,7 @@ Mac客户端 v2rayN 7.15.7
 
 ***
 
-Mac客户端 Hiddify 2.5.7 文件名称：Hiddify-MacOS.dmg
+Mac客户端2 Hiddify 2.5.7 文件名称：Hiddify-MacOS.dmg
 
 - [国外云盘下载](https://download.840899.xyz/Hiddify-MacOS.dmg)  
 - [Github下载](https://github.com/hiddify/hiddify-app/releases)
@@ -83,25 +83,78 @@ MAC启动：
 
 [点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
+**三：Linux免费翻墙软件**
 
-**3、iOS系统的图文使用方法**
+Linux客户端1：[v2rayN v7.15](https://github.com/2dust/v2rayN/releases/tag/7.15.7)
+
+DEB包(Debian系) 使用 apt ./路径 安装
+
+  **64位-v2rayN-linux-64.deb**
+  - [国外云盘下载](https://download.840899.xyz/v2rayN-linux-64.deb) 
+  - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-linux-64.deb) 
+
+  **Arm64-v2rayN-linux-arm64.deb**
+  - [国外云盘下载](https://download.840899.xyz/v2rayN-linux-arm64.deb) 
+  - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-linux-arm64.deb)
+
+
+RPM包(Redhat系) 使用 dnf ./路径 安装
+
+  **Rhel-v2rayN-linux-rhel-arm64.rpm**
+  - [国外云盘下载](https://download.840899.xyz/v2rayN-linux-rhel-arm64.rpm) 
+  - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-linux-rhel-arm64.rpm)
+
+***
+
+Linux客户端2：Hiddify-Linux-x64.AppImage v2.05
+
+- [国外云盘下载](https://download.840899.xyz/Hiddify-Linux-x64.AppImage)
+- [Github下载](https://github.com/hiddify/hiddify-next/releases) 
+
+首先，下载软件Hiddify-Linux-x64.AppImage。从压缩模式中提取下载的文件，然后使用以下命令检查它是否有权执行。
+
+假设下载的文件位于主文件夹中的下载中，因此运行以下命令。
+
+ls -la ~/Downloads/hiddify-linux-x64.AppImage
+
+如果输出如下：
+
+rwxr-xr-x 1 user user 26272960 Sep 30 07:55 ~/Downloads/hiddify-linux-x64.AppImage
+
+这意味着它具有 x 或可执行权限，可以运行它。否则，需要在终端中运行命令来添加执行权限。
+
+第一次运行它时可以单击Language更改语言为中文，点击开始会进入配置界面。
+
+点击“+新的配置文件”，打开以下免费账号的网址，找到ss或者v2ray节点的一键导入链接，复制链接，点击“剪贴板添加”。
+
+[免费SS/SSR账号获取地址](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+
+[免费v2ray账号获取地址](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+
+
+***
+
+**四、iOS免费翻墙软件**
 
 iOS：[没有美区AppleID的翻墙教程](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
 
-**4、安卓系统的图文使用方法**
 
-安卓v2rayNG 客户端：[github最新版下载](https://github.com/2dust/v2rayNG/releases) [github镜像下载](https://jgithub.xyz/2dust/v2rayNG/releases)
+***
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/az1.png)
+**五、安卓免费翻墙软件**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/az2.png)
+安卓v2rayNG 客户端：[Github最新版下载](https://github.com/2dust/v2rayNG/releases) [Github镜像下载](https://jgithub.xyz/2dust/v2rayNG/releases)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/az3.png)
+点击软件主界面右上角的 ➕ 号按钮即可出现添加配置文件选项，如下图 V2rayNG 主界面所示，可以从剪贴板导入或扫描二维码或手动输入节点信息。复制节点一键导入链接后，选择从剪贴板导入。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/az4.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayng202502.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/az5.png)
+点击软件主界面右小角的 V 字图标启动代理，首次配置会提示是否创建代理，即软件界面中的网络链接请求，点击确定启动，如下图所示。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/v2ray/az6.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayng202503.png)
 
-注: 1、最下端的测试结果不完全正确，即便失败也可以在浏览器里试一试。2、不成功可以考虑重启手机(靠飞行模式"重启"无效)。3、如果选绕过大陆和局域网不行，可以切换模式为全局模式
+启动成功后，主界面右下角的软件图标会变色代表启动成功。
+
+***
+
+有问题可以发邮件至海外邮箱rebeccalane27@gmail.com
