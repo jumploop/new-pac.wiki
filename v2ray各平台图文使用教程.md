@@ -1,4 +1,4 @@
-**2025年11月23日更新。以下方法为账号信息手动填写，现在客户端很多都支持从剪贴板导入链接，复制粘贴一键导入链接即可。**
+**2025年11月24日更新。以下方法为账号信息手动填写，现在客户端很多都支持从剪贴板导入链接，复制粘贴一键导入链接即可。**
 
 [点我获取更多免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 
 
@@ -23,20 +23,17 @@ windows v2rayN 客户端：[github最新版下载](https://github.com/2dust/v2ra
 
 **2、Mac系统的图文使用方法**
 
-Mac客户端 Clash Verge Rev v2.4.3 
+Mac客户端 v2rayN 7.15.7
 
-  **Apple M芯片-Clash.Verge_2.4.3_aarch64.dmg**
-  - [国外云盘1下载](https://download.979862.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
-  - [国外云盘2下载](https://download.840899.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
-  - [国外云盘3下载](https://download.186408.xyz/Clash.Verge_2.4.3_aarch64.dmg) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_aarch64.dmg) 
+**Apple M芯片-v2rayN-macos-arm64.dmg**
 
+- [国外云盘下载](https://download.840899.xyz/v2rayN-macos-arm64.dmg)
+- [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-macos-arm64.dmg)
 
-  **Intel芯片-Clash.Verge_2.4.3_x64.dmg**
-  - [国外云盘1下载](https://download.979862.xyz/Clash.Verge_2.4.3_x64.dmg) 
-  - [国外云盘2下载](https://download.840899.xyz/Clash.Verge_2.4.3_x64.dmg) 
-  - [国外云盘3下载](https://download.186408.xyz/Clash.Verge_2.4.3_x64.dmg) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_x64.dmg) 
+**Intel芯片-v2rayN-macos-64.dmg**
+
+- [国外云盘下载](https://download.840899.xyz/v2rayN-macos-64.dmg)
+- [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-macos-64.dmg)
 
 [点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 

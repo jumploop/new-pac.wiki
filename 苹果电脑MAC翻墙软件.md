@@ -6,7 +6,7 @@
 
 Mac客户端 v2rayN 7.15.7
 
-**Apple M芯片-v2rayN-macos-arm64.dm**
+**Apple M芯片-v2rayN-macos-arm64.dmg**
 
 - [国外云盘下载](https://download.840899.xyz/v2rayN-macos-arm64.dmg)
 - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-macos-arm64.dmg)

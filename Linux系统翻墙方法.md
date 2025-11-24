@@ -1,38 +1,27 @@
-**2025年11月23日更新。**
+**2025年11月24日更新。**
 
 ***
 
-**一：Linux Clash Verge Rev免费翻墙软件**
+**一：Linux v2rayN免费翻墙软件**
 
-[Clash Verge Rev v2.4.3](https://github.com/clash-verge-rev/clash-verge-rev/releases/tag/v2.4.3)
+[v2rayN v7.15](https://github.com/2dust/v2rayN/releases/tag/7.15.7)
 
 DEB包(Debian系) 使用 apt ./路径 安装
 
-  **64位-Clash.Verge_2.4.3_amd64.deb**
-  - [国外云盘下载](https://download.840899.xyz/Clash.Verge_2.4.3_amd64.deb) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_amd64.deb) 
+  **64位-v2rayN-linux-64.deb**
+  - [国外云盘下载](https://download.840899.xyz/v2rayN-linux-64.deb) 
+  - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-linux-64.deb) 
 
-  **ARM64-Clash.Verge_2.4.3_arm64.deb**
-  - [国外云盘下载](https://download.840899.xyz/Clash.Verge_2.4.3_arm64.deb) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_arm64.deb)
+  **Arm64-v2rayN-linux-arm64.deb**
+  - [国外云盘下载](https://download.840899.xyz/v2rayN-linux-arm64.deb) 
+  - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-linux-arm64.deb)
 
-  **ARMv7-Clash.Verge_2.4.3_armhf.deb**
-  - [国外云盘下载](https://download.840899.xyz/Clash.Verge_2.4.3_armhf.deb) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge_2.4.3_armhf.deb)
 
 RPM包(Redhat系) 使用 dnf ./路径 安装
 
-  **64位-Clash.Verge-2.4.3-1.x86_64.rpm**
-  - [国外云盘下载](https://download.840899.xyz/Clash.Verge-2.4.3-1.x86_64.rpm) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge-2.4.3-1.x86_64.rpm) 
-
-  **ARM64-Clash.Verge-2.4.3-1.aarch64.rpm**
-  - [国外云盘下载](https://download.840899.xyz/Clash.Verge-2.4.3-1.aarch64.rpm) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge-2.4.3-1.aarch64.rpm)
-
-  **ARMv7-Clash.Verge-2.4.3-1.armhfp.rpm**
-  - [国外云盘下载](https://download.840899.xyz/Clash.Verge-2.4.3-1.armhfp.rpm) 
-  - [Github下载](https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.4.3/Clash.Verge-2.4.3-1.armhfp.rpm)
+  **Rhel-v2rayN-linux-rhel-arm64.rpm**
+  - [国外云盘下载](https://download.840899.xyz/v2rayN-linux-rhel-arm64.rpm) 
+  - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-linux-rhel-arm64.rpm)
 
 [免费SS/SSR账号获取地址](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
