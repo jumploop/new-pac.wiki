@@ -54,6 +54,33 @@ Mac客户端 v2rayN 7.15.7
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202508.png)
 
+
+***
+
+Mac客户端 Hiddify 2.5.7 文件名称：Hiddify-MacOS.dmg
+
+- [国外云盘下载](https://download.840899.xyz/Hiddify-MacOS.dmg)  
+- [Github下载](https://github.com/hiddify/hiddify-app/releases)
+
+MAC安装：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-002.jpg)
+
+MAC启动：
+
+⚠️【必读】如提示：无法打开“Hiddify”，看下图解决方案【按1、2、3、4 红字顺序操作】。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-001.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-003.jpg)
+
+安装好后，点击+新的配置文件，找到v2ray节点的一键导入链接，复制链接，点击“剪贴板添加”。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-004.jpg)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-005.jpg)
+
+
 [点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
 
