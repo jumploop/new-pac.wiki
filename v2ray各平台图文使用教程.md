@@ -1,4 +1,4 @@
-**2025年11月24日更新。以下方法为账号信息手动填写，现在客户端很多都支持从剪贴板导入链接，复制粘贴一键导入链接即可。**
+**2025年11月24日更新。**
 
 [点我获取更多免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) 
 
@@ -8,17 +8,21 @@ windows v2rayN 客户端：[github最新版下载](https://github.com/2dust/v2ra
 
 第一步按照地址下载v2ray客户端，然后解压缩后打开应用：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/ss/v2ray2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202500.png)
 
-第二步在任务栏中找到蓝色V图标，单击打开客户端界面，然后在服务器下拉中找到添加Vmess服务器选项
+第二步在任务栏中找到蓝色V图标，单击打开客户端界面，点击配置项
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/ss/v2ray3.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202501.png)
 
-第三步，按照分享的账号信息逐一填写后，选择确定
+复制节点一键导入链接后，选择“从剪贴板导入分享链接”即可把节点导入到软件中，可以批量导入。或者也可以通过扫描二维码或者手动填写节点信息。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/ss/v2ray4.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202502.png)
 
-第四步，在任务栏中右键蓝色V图标，选择开启HTTP代理，接着在HTTP代理模式中选择开启代理并自动保存配置全局或者PAC模式即可开始畅游墙外的世界了。
+第三步，在任务栏中右键v2rayN图标，选择“自动配置系统代理”，之后就可以通过浏览器翻墙了。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202503.png)
+
+如果路由选择“绕过大陆”，那么国内没有被封的网址就没有被代理。如果路由选择“全局”，那么所有的网址都会被代理。
 
 
 **2、Mac系统的图文使用方法**
