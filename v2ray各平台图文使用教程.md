@@ -4,21 +4,25 @@
 
 **1、windows系统的[v2rayN](https://github.com/2dust/v2rayN/releases/latest) 图文使用方法**
 
-windows v2rayN 客户端：[github最新版下载](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) [github镜像下载](https://jgithub.xyz/2dust/v2rayN/releases/latest) (下载带core的文件)
+windows v2rayN 客户端：[Github最新版下载](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) [Github镜像下载](https://jgithub.xyz/2dust/v2rayN/releases/latest) (下载带core的文件)
 
-第一步按照地址下载v2ray客户端，然后解压缩后打开应用：
+第一步，按照地址下载v2ray客户端，然后解压缩后打开应用：
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202500.png)
 
-第二步在任务栏中找到蓝色V图标，单击打开客户端界面，点击配置项
+第二步，在任务栏中找到蓝色V图标，单击打开客户端界面，点击配置项
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202501.png)
 
 复制节点一键导入链接后，选择“从剪贴板导入分享链接”即可把节点导入到软件中，可以批量导入。或者也可以通过扫描二维码或者手动填写节点信息。
 
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202504.png)
+
+第三步，鼠标选中想用的节点，右键选择设置为活动服务器或者按回车，启用该节点。软件每次只能启用1个节点。
+
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202502.png)
 
-第三步，在任务栏中右键v2rayN图标，选择“自动配置系统代理”，之后就可以通过浏览器翻墙了。
+第四步，在任务栏中右键v2rayN图标，选择“自动配置系统代理”，之后就可以通过浏览器翻墙了。
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202503.png)
 
