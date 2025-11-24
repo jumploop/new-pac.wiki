@@ -16,6 +16,50 @@ Mac客户端 v2rayN 7.15.7
 - [国外云盘下载](https://download.840899.xyz/v2rayN-macos-64.dmg)
 - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-macos-64.dmg)
 
+**如果软件无法安装，出现以下提示**：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202507.png)
+
+这个问题通常是因为 Gatekeeper（macOS 的安全机制）认为下载的应用程序来源不明或未经过签名认证。因此，当你尝试打开一个未被认证的应用时，macOS 会显示“损坏并且无法打开”的错误消息。
+
+🛠 解决方法：
+
+你可以通过以下步骤绕过这个错误并正常运行 v2rayN：
+
+1. 打开“系统偏好设置”
+
+点击屏幕左上角的 Apple 菜单，选择 系统偏好设置，然后选择 安全与隐私。
+
+2. 允许从任何来源打开应用程序
+
+在 安全性与隐私 面板中，点击底部的 锁形图标，输入密码进行修改。
+
+找到 允许从以下位置下载的应用程序 选项，选择 App Store 和被认证的开发者 之外的选项，如果没有这个选项，尝试通过终端命令启用：
+
+sudo spctl --master-disable
+
+3. 右键点击打开
+
+你也可以通过右键点击该应用程序（v2rayN），选择 打开，然后在弹出的对话框中选择 打开，这样会绕过 Gatekeeper 的保护，允许你运行此应用程序。
+
+4. 重新安装并确保下载完整
+
+如果仍然无法运行，建议你从官方 GitHub 页面重新下载 v2rayN，确保文件下载完整。
+
+5. 终端命令强制运行
+
+如果 v2rayN 仍然无法打开，可以使用以下命令强制启动：
+
+sudo xattr -d com.apple.quarantine /path/to/v2rayN
+
+
+将 /path/to/v2rayN 替换为应用程序的实际路径，执行后再尝试打开。
+
+🔧 总结：
+
+这个问题通常是由于 macOS 的安全设置导致的，你可以通过调整安全设置、手动允许打开或者使用终端命令来绕过这些限制。
+
+
 [点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
 **二、Mac Hiddify免费翻墙软件**
