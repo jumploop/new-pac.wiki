@@ -1,4 +1,4 @@
-**2025年11月24日更新。**
+**2025年11月25日更新。**
 
 ***
 
@@ -52,47 +52,51 @@ MAC启动：
 
 ***
 
-**三、Mac ss/ssr免费翻墙软件**
+**三、Mac SSR免费翻墙软件**
 
 [全平台SS/SSR客户端下载汇总](http://www.mediafire.com/folder/sfqz8bmodqdx5/shadowsocks相关客户端)
 
-[点我获取最新免费ss或ssr账号](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+[点我获取最新免费SSR账号](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
 具体步骤：
 
-STEP1，下载用于MAC OS X的SHADOWSOCKSX软件 
-
 **SSR客户端下载地址：** 
 
-[下载地址1](https://d2.freessr2.xyz/ShadowsocksX-NG-R8.dmg)
-[下载地址2](https://d.dtku35.xyz/ShadowsocksX-NG-R8.dmg)
-[下载地址3](https://free.zhujicn2.net/ShadowsocksX-NG-R8.dmg)
-[github最新版下载](https://github.com/shadowsocksr-backup/ShadowsocksX-NG/releases/download/1.4.2-R8-subscribe-alpha-3/ShadowsocksX-NG-R8.dmg) 
+ ShadowsocksX-NG-R8.dmg
+
+- [国外云盘下载](https://download.840899.xyz/ShadowsocksX-NG-R8.dmg)
+- [Github最新版下载](https://github.com/shadowsocksr-backup/ShadowsocksX-NG/releases/download/1.4.2-R8-subscribe-alpha-3/ShadowsocksX-NG-R8.dmg) 
 
 
 ***
 
-以SS客户端为例：
+以SSR客户端ShadowsocksX-NG-R8.dmg为例：
 
-STEP2，打开下载的DMG文件，将程序图标拖到右边的APPLICATIONS，安装完成
+打开下载的DMG文件，双击打开或者右键打开。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/MAC1.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202501.png)
 
-STEP3，进入LAUNCHPAD，打开SHADOWSOCKSX,右上方出现程序图标，点击图标–“服务器”–“打开服务器设定”
+右上方出现程序图标，点击图标“服务器”–“打开服务器设定”。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/MAC2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202502.png)
 
-STEP4，根据帐号信息，填写服务器地址（IP或者域名），端口，加密方式和密码，点确定
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202503.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/MAC3.png)
+点击 + 进入服务器界面。
 
-STEP5，选择刚刚配置好的服务器，点“打开SHADOWSOCKS”，DONE!
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202504.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/MAC4.png)
+手动填写服务器信息，包括服务器ip、端口、加密方式、密码、协议和混淆，每一个参数都要填写正确，错1个都会用不了。然后点击OK。
 
-上面是使用SS客户端填写SS账号的方法，如果账号是SSR账号，使用SSR客户端时把协议和混淆填写好就可以了。
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202505.png)
 
-SSR客户端填写好SSR账号后，将浏览器代理设置成http 127.0.0.1和1080就可以用浏览器翻墙了。
+代理模式选择全局代理Global Mode
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202508.png)
+
+最后选择启用软件。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202509.png)
 
 **注意：如果SSR Mac版软件下载后打不开，怎么办？这是软件权限问题，按照以下步骤操作即可解决：**
 
