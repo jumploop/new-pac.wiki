@@ -16,7 +16,7 @@ Mac客户端 v2rayN 7.15.7
 - [国外云盘下载](https://download.840899.xyz/v2rayN-macos-64.dmg)
 - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-macos-64.dmg)
 
-**注意：由于安装包没有签名，会提示应用已损坏；安装后需要运行**：xattr -cr /Applications/v2rayN.app
+**注意：由于安装包没有签名，会提示应用已损坏；安装后需要运行**：xattr -cr /Applications/v2rayN.app 或者sudo xattr -d com.apple.quarantine /Applications/v2rayN.app
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202508.png)
 
