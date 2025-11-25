@@ -27,6 +27,24 @@
 
 ***
 
+🚀 **Mac 解决“软件已损坏，无法打开”问题（强制运行）**
+
+如果打开某些未签名软件时，提示：
+
+- “xxx 已损坏，无法打开”
+- “无法验证开发者”
+- “已被隔离”
+
+这是 macOS 自动给软件加上了隔离标记（Quarantine）。
+
+可以使用以下方法强制运行。
+
+- 方法：xattr -cr /Applications/你的App.app
+- 示例：xattr -cr /Applications/v2rayN.app
+
+***
+
+
 **一、Mac v2rayN免费翻墙软件**
 
 Mac客户端 v2rayN 7.15.7
@@ -41,7 +59,7 @@ Mac客户端 v2rayN 7.15.7
 - [国外云盘下载](https://download.840899.xyz/v2rayN-macos-64.dmg)
 - [Github下载](https://github.com/2dust/v2rayN/releases/download/7.15.7/v2rayN-macos-64.dmg)
 
-**注意：由于安装包没有签名，会提示应用已损坏；安装后需要运行**：xattr -cr /Applications/v2rayN.app 或者sudo xattr -d com.apple.quarantine /Applications/v2rayN.app
+**注意：由于安装包没有签名，会提示应用已损坏；安装后需要运行**：xattr -cr /Applications/v2rayN.app 
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202508.png)
 
