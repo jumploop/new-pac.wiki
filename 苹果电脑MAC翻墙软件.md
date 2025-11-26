@@ -80,7 +80,7 @@ v2rayN-macos-arm64.dmg或 v2rayN-macos-64.dmg
 
 在设置中找到v2rayN 路径：设置Settings – General – About – System Report，点开 System Report: 
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202504.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202512.jpg)
 
 在 System Report 的左边找到Software，点开其中 Applications，右边往下滑找到 v2rayN 客户端，点开，复制它的位置 Location: /Applications/v2rayN.app：
 
