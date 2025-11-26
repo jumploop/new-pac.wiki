@@ -1,4 +1,4 @@
-**2025年11月25日更新。**
+**2025年11月26日更新。**
 
 ***
 
@@ -62,6 +62,56 @@ Mac客户端 v2rayN 7.15.7
 **注意：由于安装包没有签名，会提示应用已损坏；安装后需要运行**：xattr -cr /Applications/v2rayN.app 
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202508.png)
+
+**安装教程如下**：
+
+根据自己Mac的芯片类型，选择下载Mac v2rayN 客户端下载文件：
+v2rayN-macos-arm64.dmg或 v2rayN-macos-64.dmg
+
+双击打开下载文件后，v2rayN Installer 窗口弹出。将v2rayN图标拖到Applications图标：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202501.jpg)
+
+如果屏幕弹出窗口：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202502.jpg)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202503.jpg)
+
+在设置中找到v2rayN 路径：设置Settings – General – About – System Report，点开 System Report: 
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202504.jpg)
+
+在 System Report 的左边找到Software，点开其中 Applications，右边往下滑找到 v2rayN 客户端，点开，复制它的位置 Location: /Applications/v2rayN.app：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202505.jpg)
+
+到应用夹Applications box搜索TERMINAL，找到后点开，输入强制启动命令：
+xattr -cr / Applications/v2rayN.app, 回车后输入本电脑密码（输入密码时屏幕不显示任何东西），回车：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202506.jpg)
+
+到应用夹Applications 里找到v2rayN图标，双击打开，参考此网站Mac 启用第三方 APP 打开权限（允许“任何来源”），在“设置” -“私隐和安全性” - “安全性”中，选择“仍要打开“，然后打开v2rayN客户端。
+
+从节点网站一键复制相应节点，黏贴到v2rayN 左上角 “配置” Configurations 中的 Import Share Links from clipboard (Ctrl+V)。可黏贴导入多个节点:
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202507.jpg)
+
+在v2rayN 屏幕下方代理 Proxy选项中选 “Set system proxy”，在其隔壁右边V3选项中选 “V3-全局 (Global)”:
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202508.jpg)
+
+右击已导入节点选择 “Set as active Configuration (Enter)”（或直接回车），选择后被选节点显示红色 “Active”图示，屏幕右上角v2rayN 图标变红色，此时应已连上：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202509.jpg)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202510.jpg)
+
+如选用VLESS 节点，双击将其打开，将 Fingerprint 的浏览器改为 MacOS 的浏览器Safari 后，点击 Confirm:
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202511.jpg)
+
+此时外网应连接上。
 
 [点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
