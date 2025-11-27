@@ -173,7 +173,7 @@ VPS推荐：
 
 | 平台 | 客户端 | 最新版下载 | 镜像下载 |
 | --- | --- | --- | --- |
-| Windows | v2rayN | [GitHub 最新版](https://github.com/2dust/v2rayN/releases/latest) (下载带core的文件) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayN/releases/latest) |
+| Windows | v2rayN | [GitHub 最新版](https://github.com/2dust/v2rayN/releases/latest) (下载带SelfContained的文件) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayN/releases/latest) |
 | macOS | v2rayN-mac  | [GitHub 最新版](https://github.com/2dust/v2rayN/releases/latest) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayN/releases/latest) |
 | macOS | hiddify-mac  | [GitHub 最新版](https://github.com/hiddify/hiddify-app/releases) | [GitHub 镜像](https://jgithub.xyz/hiddify/hiddify-app/releases) |
 | Linux | v2rayN-linux | [GitHub 最新版](https://github.com/2dust/v2rayN/releases/latest) | [GitHub 镜像](https://jgithub.xyz/2dust/v2rayN/releases/latest) |
