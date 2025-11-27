@@ -98,10 +98,6 @@ xattr -cr / Applications/v2rayN.app, 回车后输入本电脑密码（输入密�
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202510.jpg)
 
-如选用VLESS 节点，双击将其打开，将 Fingerprint 的浏览器改为 MacOS 的浏览器Safari 后，点击 Confirm:
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202511.jpg)
-
 此时外网应连接上。
 
 ***
