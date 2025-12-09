@@ -64,7 +64,7 @@
 **北京时间 2025 年 12 月 9 日公告**：
 - 封锁有加重的趋势，IPV6网络比IPV4网络更抗封锁，电脑和路由器网络还没有开启IPV6的朋友，建议尽快开启。
 - 部分工具的ip访问YouTube视频时，如果出现“请登录，以便我们确认你不是聊天机器人”，解决方法是登录账号，如果没有账号就换不同的ip，或者其它工具，需要自己尝试，推测是由于YouTube的验证机制更新了。软件也会尝试通过更新ip或其它方法来解决目前的问题。
-- [翻墙浏览器首页外观投票](https://app.opinionx.co/5c84c442-8c0a-4471-a9bc-f84c96601d24) 
+- [翻墙浏览器首页风格投票](https://app.opinionx.co/5c84c442-8c0a-4471-a9bc-f84c96601d24) 
 
 **北京时间 2025 年 12 月 4 日**：
 - 更新Chrome 143 集合版，更新浏览器内核到Chrome 143，更新clash.meta、xray、singbox、hysteria2、mieru工具至最新版。
@@ -130,7 +130,7 @@
 | [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年12月4日更新  |
 | [火狐翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年12月4日更新  |
 | [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B) | 2025年10月26日更新  |
-| [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年12月9日更新            |
+| [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年12月10日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2025年8月21日更新              |
 | [安卓手机版](https://github.com/Alvin9999/new-pac/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2025年11月8日更新            |
 | [Mac翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年11月26日更新             |
