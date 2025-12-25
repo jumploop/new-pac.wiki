@@ -28,11 +28,11 @@
 
 复制视频URL地址，粘贴到转换栏里
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ytb1.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb1.png)
 
 选择视频清晰度点击download下载
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ytb2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb2.png)
 
 ***
 

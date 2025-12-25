@@ -61,7 +61,7 @@ Mac客户端 v2rayN 7.15.7
 
 **注意：由于安装包没有签名，会提示应用已损坏；安装后需要运行**：xattr -cr /Applications/v2rayN.app 
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2rayn202508.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/v2rayn202508.png)
 
 **安装教程如下**：
 
@@ -70,46 +70,46 @@ v2rayN-macos-arm64.dmg或 v2rayN-macos-64.dmg
 
 双击打开下载文件后，v2rayN Installer 窗口弹出。将v2rayN图标拖到Applications图标：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202501.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202501.jpg)
 
 如果屏幕弹出窗口：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202502.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202502.jpg)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202503.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202503.jpg)
 
 在设置中找到v2rayN 路径：设置Settings – General – About – System Report，点开 System Report: 
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202512.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202512.jpg)
 
 在 System Report 的左边找到Software，点开其中 Applications，右边往下滑找到 v2rayN 客户端，点开，复制它的位置 Location: /Applications/v2rayN.app：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202505.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202505.jpg)
 
 到应用夹Applications box搜索TERMINAL，找到后点开，输入强制启动命令：
 xattr -cr / Applications/v2rayN.app, 回车后输入本电脑密码（输入密码时屏幕不显示任何东西），回车：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202506.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202506.jpg)
 
 到应用夹Applications 里找到v2rayN图标，双击打开，参考此网站Mac 启用第三方 APP 打开权限（允许“任何来源”），在“设置” -“私隐和安全性” - “安全性”中，选择“仍要打开“，然后打开v2rayN客户端。
 
 从节点网站一键复制相应节点，黏贴到v2rayN 左上角 “配置” Configurations 中的 Import Share Links from clipboard (Ctrl+V)。可黏贴导入多个节点:
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202507.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202507.jpg)
 
 在v2rayN 屏幕下方代理 Proxy选项中选 “Set system proxy”，在其隔壁右边V3选项中选 “V3-全局 (Global)”:
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202508.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202508.jpg)
 
 右击已导入节点选择 “Set as active Configuration (Enter)”（或直接回车），选择后被选节点显示红色 “Active”图示，屏幕右上角v2rayN 图标变红色，此时应已连上：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202509.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202509.jpg)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/macv2rayn202510.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/macv2rayn202510.jpg)
 
 此时外网应连接上。
 
-[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+[点我获取免费v2ray账号](https://github.com/Alvin9999-newpac/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
 **二、Mac Hiddify免费翻墙软件**
 
@@ -120,23 +120,23 @@ Mac客户端 Hiddify 2.5.7 文件名称：Hiddify-MacOS.dmg
 
 MAC安装：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-002.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac-002.jpg)
 
 MAC启动：
 
 ⚠️【必读】如提示：无法打开“Hiddify”，看下图解决方案【按1、2、3、4 红字顺序操作】。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-001.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac-001.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-003.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac-003.jpg)
 
 安装好后，点击+新的配置文件，找到v2ray节点的一键导入链接，复制链接，点击“剪贴板添加”。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-004.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac-004.jpg)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac-005.jpg)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac-005.jpg)
 
-[点我获取免费v2ray账号](https://github.com/Alvin9999/new-pac/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+[点我获取免费v2ray账号](https://github.com/Alvin9999-newpac/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
 
 ***
@@ -145,7 +145,7 @@ MAC启动：
 
 [全平台SS/SSR客户端下载汇总](http://www.mediafire.com/folder/sfqz8bmodqdx5/shadowsocks相关客户端)
 
-[点我获取最新免费SSR账号](https://github.com/Alvin9999/new-pac/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
+[点我获取最新免费SSR账号](https://github.com/Alvin9999-newpac/fanqiang/wiki/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
 具体步骤：
 
@@ -163,29 +163,29 @@ MAC启动：
 
 打开下载的DMG文件，双击打开或者右键打开。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202501.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/ssr202501.png)
 
 右上方出现程序图标，点击图标“服务器”–“打开服务器设定”。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202502.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/ssr202502.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202503.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/ssr202503.png)
 
 点击 + 进入服务器界面。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202504.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/ssr202504.png)
 
 手动填写服务器信息，包括服务器ip、端口、加密方式、密码、协议和混淆，每一个参数都要填写正确，错1个都会用不了。然后点击OK。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202505.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/ssr202505.png)
 
 代理模式选择全局代理Global Mode
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202508.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/ssr202508.png)
 
 最后选择启用软件。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssr202509.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/ssr202509.png)
 
 
 ***
@@ -199,7 +199,7 @@ MAC启动：
 
 试用套餐5元（5天）、月付套餐A 20元、月付套餐B 39元、月付套餐C 58元、年付套餐A 168元、年付套餐A2 218元等，[套餐购买](https://w1.v2free.cyou/auth/register?code=UsUP)
 
-详细介绍及购买方法：https://github.com/Alvin9999/new-pac/wiki/V2free%E6%9C%BA%E5%9C%BA
+详细介绍及购买方法：https://github.com/Alvin9999-newpac/fanqiang/wiki/V2free%E6%9C%BA%E5%9C%BA
 
 有问题也可以问在线客服。
 
@@ -234,37 +234,37 @@ https://tipasvpn.com/faq
 
 第一步：如图点击“前往”，再点击"应用程序"。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac1.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac1.png)
 
 第二步：如图双击dmg文件打开，将Tipas拖拽到“应用程序”窗口里面。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac2.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac2.png)
 
 第三步：右键单击“应用程序”中的Tipas，选择“打开”，系统弹出“Tipas是从互联网下载的App。您確定要打开它吗？”。点击“打开”。
 
 第四步：如图点击“打开安全性偏好设置"。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac3.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac3.png)
 
 第五步：如图点击。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac4.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac4.png)
 
 第六步：如图点击。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac5.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac5.png)
 
 第七步：如图点击。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac6.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac6.png)
 
 第八步：如图点击。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac7.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac7.png)
 
 第九步：如图。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/mac8.png)
+![](https://github.com/Alvin9999-newpac/pac2/raw/main/softimag/mac8.png)
 
 第十步：
 

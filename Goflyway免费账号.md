@@ -54,10 +54,11 @@
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
-| [https://2github.com/Alvin9999/new-pac/wiki/Goflyway免费账号](https://2github.com/Alvin9999/new-pac/wiki/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) | GitHub镜像，仅限大陆地区访问 |
-| [https://gitlab.com/zhifan999/fq/-/wikis/Goflyway免费账号](https://gitlab.com/zhifan999/fq/-/wikis/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7) | 国内访问GitLab，建议保存 |
-| [https://jj5.xyz/Goflyway免费账号](https://jj5.xyz/Goflyway免费账号)         | Free Air，仅限IPV6网络访问|    
-| [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/goflyway.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/goflyway.html) |Free Air |
+| [https://alvin9999.com/Goflyway免费账号](https://alvin9999.com/Goflyway免费账号) |Free Air官网，长久地址，建议保存，如果被墙请翻墙打开|  
+| [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/goflyway.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/goflyway.html)         | Free Air，建议保存|    
+| [https://jj5.xyz/Goflyway免费账号](https://jj5.xyz/Goflyway免费账号)         | Free Air，仅限IPV6网络访问|     
+| [https://gitlab.com/zhifan999/fq/-/wikis/Goflyway免费账号](https://gitlab.com/zhifan999/fq/-/wikis/Goflyway免费账号)         | GitLab 网站，建议保存                      | 
+| [https://2github.com/Alvin9999-newpac/fanqiang/wiki/Goflyway免费账号](https://2github.com/Alvin9999-newpac/fanqiang/wiki/Goflyway免费账号) | GitHub镜像，仅限大陆地区访问 |  
 
 
 ***
@@ -80,9 +81,7 @@
 
 Goflyway Windows图形界面客户端 [下载地址](https://d2.freessr2.xyz/Goflyway.7z)  操作方法和ss/ssr客户端类似。下载后解压出来，打开Goflyway文件夹里面的GoflywayTools.exe客户端，填写**上面最新的goflyway账号信息**后，点击“启动”按钮，浏览器代理设置成http 127.0.0.1 8100即可。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/goflyway/gy1.png)
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/goflyway/goflyway-001.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/goflyway-001.jpg)
 
 **目前只有Windows图形界面的客户端，其它电脑系统，比如Mac、Linux要使用命令行来使用。**
 
@@ -112,7 +111,7 @@ Mac：cloudflare 里面 SSL/TLS 菜单里面 选上 Flexible，不要关闭成of
 
 打开 Goflyway 安卓客户端后，可以看到一个默认的账号，因为 Goflyway 安卓客户端是基于 Shadowsocks 安卓客户端修改而来的，所以此处的默认账户实际上是 Shadowsocks 安卓客户端自带的 SS 账号，你只要删除或者修改该默认账户。
 
-![](https://raw.githubusercontent.com/Alvin9999/pac2/master/goan2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/goflyway-002.jpg)
 
 加密方式不能改，路由选项只能设置为：全局。但是"分应用"VPN 还是能用的，可以指定哪些应用走代理。
 
@@ -124,21 +123,20 @@ Mac：cloudflare 里面 SSL/TLS 菜单里面 选上 Flexible，不要关闭成of
 
 | 教程名称 | 教程名称 |
 |----------|----------|
-| [自建 Shadowsocks/SSR 服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | [自建 Hysteria 服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAhysteria%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) |
-| [自建 V2Ray 服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | [自建 Trojan 服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) |
-| [一键搭建多个协议节点教程](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E5%A4%9A%E4%B8%AA%E5%8D%8F%E8%AE%AE%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B) | [一键搭建科学上网工具 ProxySU 教程](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU) |
-| [VPS 解锁 ChatGPT、Netflix 等教程](https://github.com/Alvin9999/new-pac/wiki/vps%E8%A7%A3%E9%94%81ChatGPT%E3%80%81Netflix%E7%AD%89%E7%BD%91%E7%AB%99%E6%95%99%E7%A8%8B) | |
+| [自建 Shadowsocks/SSR 服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | [自建 Hysteria 服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAhysteria%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) |
+| [自建 V2Ray 服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | [自建 Trojan 服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) |
+| [一键搭建多个协议节点教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E5%A4%9A%E4%B8%AA%E5%8D%8F%E8%AE%AE%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B) | [一键搭建科学上网工具 ProxySU 教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU) |
+| [VPS 解锁 ChatGPT、Netflix 等教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/vps%E8%A7%A3%E9%94%81ChatGPT%E3%80%81Netflix%E7%AD%89%E7%BD%91%E7%AB%99%E6%95%99%E7%A8%8B) | |
 
 
 VPS推荐：
 
 [Vultr](https://www.vultr.com/?ref=7048874) （vps最低2.5美元/月，vultr全球32个服务器位置可选，包括洛杉矶、韩国、新加坡、日本、德国、荷兰等。支持支付宝和paypal付款。）
 
-<a href="https://www.vultr.com/?ref=7048874"><img src="https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/vultr_728x90.png" width="728" height="90"></a>
-
+<a href="https://www.vultr.com/?ref=7048874"><img src="https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr_728x90.png" width="728" height="90"></a>
 ***
 
-[其它翻墙方法](https://github.com/Alvin9999/new-pac/wiki/)
+[其它翻墙方法](https://github.com/Alvin9999-newpac/fanqiang/wiki/)
 
 ***
 

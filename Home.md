@@ -5,7 +5,7 @@
 
 谷歌翻墙浏览器高内核版、Supermium翻墙浏览器和火狐翻墙浏览器是永久免费翻墙软件。免安装，无需设置，解压后使用，一键启动。稳定、流畅、高速、不限流量，长期更新。除了windows系统使用的软件以外，还有Mac、Linux、iOS、安卓系统使用的免费翻墙软件以及直翻网址。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/%E5%9B%BE%E6%A0%87.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/logo.jpg)
 
 **🔹介绍**：Clash.Meta、Xray、Hysteria、Singbox、Naiveproxy、Hysteria2、Juicity、Mieru、ShadowQuic、Quick 等翻墙工具适用于 Windows 操作系统（Win7、Win8、Win10、Win11）。软件采用 7z 压缩格式，如遇解压失败，请使用 [7z 解压软件](https://sparanoid.com/lab/7z/) 进行解压。
 
@@ -48,19 +48,23 @@
 
 | 网址                                             | 说明                          |
 |--------------------------------------------------|-------------------------------|              
-| [https://2github.com/Alvin9999/new-pac/wiki](https://2github.com/Alvin9999/new-pac/wiki) | GitHub镜像，仅限大陆地区访问 |  
-| [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | 国内访问GitLab，建议保存                      | 
-| [https://jj5.xyz](https://jj5.xyz)         | Free Air，仅限IPV6网络访问|     
+| [https://alvin9999.com](https://alvin9999.com) |Free Air官网，长久地址，建议保存，如果被墙请翻墙打开|  
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html)         | Free Air，建议保存|    
-
+| [https://jj5.xyz](https://jj5.xyz)         | Free Air，仅限IPV6网络访问|     
+| [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | GitLab 网站，建议保存                      | 
+| [https://2github.com/Alvin9999-newpac/fanqiang/wiki](https://2github.com/Alvin9999-newpac/fanqiang/wiki) | GitHub镜像，仅限大陆地区访问 |  
 
 ***
 
 
 **🔔 近期重要更新提醒**
 
-⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 **IPv6 网络翻墙并未受阻**。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络，**翻墙软件也会逐步适配 IPv6**。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
+⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 **IPv6 网络翻墙并未受阻**。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络，**翻墙软件也会逐步适配 IPv6**。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
+
+**北京时间 2025 年 12 月 24 日**：
+- 很遗憾，Alvin999 GitHub账号已被屏蔽，申诉未果。现已启用新的GitHub账号[Alvin9999-newpac](https://github.com/Alvin9999-newpac/fanqiang/wiki)。请多收藏一些备用网站，以备不时之需。为了确保顺利访问，建议大家多收藏一些备用网站，以防万一。
+- 大多数图片已恢复，如果还有影响使用的图片请告知。
 
 **北京时间 2025 年 12 月 12 日**：
 - 更新Chrome 143 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
@@ -123,33 +127,33 @@
 
 | 网址                                                                 | 说明                          |
 |----------------------------------------------------------------------|-------------------------------|
-| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年12月12日更新            |
-| [Supermium翻墙浏览器](https://github.com/Alvin9999/new-pac/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年12月12日更新  |
-| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999/new-pac/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年12月12日更新  |
-| [IPv6开启与配置教程](https://github.com/Alvin9999/new-pac/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B) | 2025年10月26日更新  |
-| [iOS翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年12月16日更新            |
-| [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2025年8月21日更新              |
-| [安卓手机版](https://github.com/Alvin9999/new-pac/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2025年11月8日更新            |
-| [Mac翻墙软件](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年11月26日更新             |
-| [Linux系统翻墙软件](https://github.com/Alvin9999/new-pac/wiki/Linux%E7%B3%BB%E7%BB%9F%E7%BF%BB%E5%A2%99%E6%96%B9%E6%B3%95) | 2025年11月24日更新             |
-| [虚拟机搭建教程](https://github.com/Alvin9999/new-pac/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B) | 2025年9月6日更新             |
-| [直翻通道](https://github.com/Alvin9999/new-pac/wiki/%E7%9B%B4%E7%BF%BB%E9%80%9A%E9%81%93) | 2025年11月8日更新            |
-| [谷歌镜像](https://github.com/Alvin9999/new-pac/wiki/%E8%B0%B7%E6%AD%8C%E9%95%9C%E5%83%8F) | 2025年11月6日更新            |
-| [YouTube镜像](https://github.com/Alvin9999/new-pac/wiki/YouTube%E9%95%9C%E5%83%8F) | 2025年11月8日更新            |
-| [平板电脑翻墙方法](https://github.com/Alvin9999/new-pac/wiki/%E5%B9%B3%E6%9D%BF%E7%94%B5%E8%84%91%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2023年11月6日更新             |
-| [YouTube下载1080教程](https://github.com/Alvin9999/new-pac/wiki/YouTube%E4%B8%8B%E8%BD%BD1080%E6%95%99%E7%A8%8B) | 2025年11月8日更新             |
-| [自建ss/ssr服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年9月1日更新             |
-| [自建hysteria服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAhysteria%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年11月24日更新             |
-| [自建v2ray服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年11月24日更新             |
-| [一键搭建多个协议节点教程](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E5%A4%9A%E4%B8%AA%E5%8D%8F%E8%AE%AE%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B) | 2025年11月24日更新            |
-| [vps解锁ChatGPT、Netflix等网站教程](https://github.com/Alvin9999/new-pac/wiki/vps%E8%A7%A3%E9%94%81ChatGPT%E3%80%81Netflix%E7%AD%89%E7%BD%91%E7%AB%99%E6%95%99%E7%A8%8B) | 2025年11月24日更新             |
-| [自建trojan服务器教程](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年11月24日更新             |
-| [一键搭建科学上网工具ProxySU](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU) | 2025年8月22日更新             |
-| [自由门和无界](https://github.com/Alvin9999/new-pac/wiki/%E8%87%AA%E7%94%B1%E9%97%A8%E5%92%8C%E6%97%A0%E7%95%8C) | 2025年12月6日更新             |
-| [Github镜像](https://github.com/Alvin9999/new-pac/wiki/github%E9%95%9C%E5%83%8F) | 2024年9月13日更新           |
-| [翻墙后看什么](https://github.com/Alvin9999/new-pac/wiki/%E7%BF%BB%E5%A2%99%E5%90%8E%E7%9C%8B%E4%BB%80%E4%B9%88) | 2025年11月22日更新           |
+| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年12月12日更新            |
+| [Supermium翻墙浏览器](https://github.com/Alvin9999-newpac/fanqiang/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年12月12日更新  |
+| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年12月12日更新  |
+| [IPv6开启与配置教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B) | 2025年10月26日更新  |
+| [iOS翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年12月25日更新            |
+| [iOS注册美区Apple ID教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2025年8月21日更新              |
+| [安卓手机版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2025年11月8日更新            |
+| [Mac翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年11月26日更新             |
+| [Linux系统翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/Linux%E7%B3%BB%E7%BB%9F%E7%BF%BB%E5%A2%99%E6%96%B9%E6%B3%95) | 2025年11月24日更新             |
+| [虚拟机搭建教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B) | 2025年9月6日更新             |
+| [直翻通道](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%9B%B4%E7%BF%BB%E9%80%9A%E9%81%93) | 2025年12月19日更新            |
+| [谷歌镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%B0%B7%E6%AD%8C%E9%95%9C%E5%83%8F) | 2025年11月6日更新            |
+| [YouTube镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E9%95%9C%E5%83%8F) | 2025年11月8日更新            |
+| [平板电脑翻墙方法](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E5%B9%B3%E6%9D%BF%E7%94%B5%E8%84%91%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2023年11月6日更新             |
+| [YouTube下载1080教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E4%B8%8B%E8%BD%BD1080%E6%95%99%E7%A8%8B) | 2025年11月8日更新             |
+| [自建ss/ssr服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年12月21日更新             |
+| [自建hysteria服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAhysteria%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年12月21日更新             |
+| [自建v2ray服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年12月21日更新             |
+| [一键搭建多个协议节点教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E5%A4%9A%E4%B8%AA%E5%8D%8F%E8%AE%AE%E8%8A%82%E7%82%B9%E6%95%99%E7%A8%8B) | 2025年12月21日更新            |
+| [vps解锁ChatGPT、Netflix等网站教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/vps%E8%A7%A3%E9%94%81ChatGPT%E3%80%81Netflix%E7%AD%89%E7%BD%91%E7%AB%99%E6%95%99%E7%A8%8B) | 2025年12月21日更新             |
+| [自建trojan服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年12月21日更新             |
+| [一键搭建科学上网工具ProxySU](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU) | 2025年8月22日更新             |
+| [自由门和无界](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E7%94%B1%E9%97%A8%E5%92%8C%E6%97%A0%E7%95%8C) | 2025年12月6日更新             |
+| [Github镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/github%E9%95%9C%E5%83%8F) | 2024年9月13日更新           |
+| [翻墙后看什么](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%BF%BB%E5%A2%99%E5%90%8E%E7%9C%8B%E4%BB%80%E4%B9%88) | 2025年11月22日更新           |
 
 
 ***
 
-有问题可以[发帖](https://github.com/Alvin9999/new-pac/issues)反馈，或者发邮件到海外邮箱rebeccalane27@gmail.com进行反馈。
+有问题可以[发帖](https://github.com/Alvin9999-newpac/fanqiang/issues)反馈，或者发邮件到海外邮箱rebeccalane27@gmail.com进行反馈。

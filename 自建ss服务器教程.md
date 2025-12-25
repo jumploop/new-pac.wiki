@@ -1,4 +1,4 @@
-**2025年9月1日更新。**
+**2025年12月21日更新。**
 
 ***
 
@@ -19,7 +19,7 @@ VPS服务器需要选择国外的，首选国际知名的vultr，速度不错、
 
 vultr注册地址：https://www.vultr.com/?ref=7048874 （vps最低2.5美元/月，vultr全球32个服务器位置可选，包括洛杉矶、韩国、新加坡、日本、德国、荷兰等。支持支付宝和paypal付款。） 
 
-<a href="https://www.vultr.com/?ref=7048874"><img src="https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/vultr_728x90.png" width="728" height="90"></a>
+<a href="https://www.vultr.com/?ref=7048874"><img src="https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr_728x90.png" width="728" height="90"></a>
 
 虽然是英文界面，但是现在的浏览器都有网页翻译功能，鼠标点击右键，选择网页翻译即可翻译成中文。
 
@@ -33,61 +33,61 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 **账号充值如图**：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v0.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v0.jpg)
 
 依次点击Account——Make a payment——Alipay(支付宝)
 
 **vultr改版了，最新开通服务器步骤如图**：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v1.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v1.jpg)
 
 点击网页右上角的Deploy图标
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2.jpg)
 
 在下拉菜单中，点击Deploy New Server
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025vultr-1.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-1.png)
 
 服务器类型选择Shared CPU，选择服务器位置。不同的服务器位置速度会有所不同。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025vultr-2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-2.png)
 
 选择服务器套餐。有的服务器的最低价格会不同，一般纽约等位置的价格最低，有3.5美元/月的，可根据自己的需求来选择。推荐洛杉矶服务器，延迟较低且比较稳定。注意：2.5美元/月的套餐只提供ipv6，没有ipv4。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025vultr-3.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-3.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025vultr-4.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-4.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025vultr-5.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-5.png)
 
 关闭自动备份Auto Backups，这个是收费的，每月1美元。点击它就可以省1美元，在右侧的I understand the risk前面选择勾，然后点击Disable Auto Backups即可关闭自动备份。接下来进行下一步，点击“Configure”
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025vultr-6.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-6.png)
 
 点击图中的系统名字，会弹出具体系统版本，推荐Debian 11
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025vultr-7.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-7.png)
 
 选择ipv4，不要选择ipv6，当同时选择ipv4和ipv6时，ipv4会被禁用。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025vultr-8.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-8.png)
 
 最后点击“Deploy”开始部署，等3～5分钟就差不多了。
 
 **完成购买后，找到系统的密码记下来，部署服务器时需要用到。vps系统的密码获取方法如下图：**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v9.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v9.jpg)
 
 点击Products——Compute就可以看到购买的服务器列表
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v10.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v10.jpg)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v11.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v11.jpg)
 
 在服务器的最右边，点击三个点，再点击Server Details就可以看到该服务器的详细信息。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v12.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v12.jpg)
 
 服务器ip和系统密码可以看到并能复制。
 
@@ -95,9 +95,9 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 删除服务器时，先开新的服务器后再删除旧服务器，这样可以保证新服务器的ip与旧ip不同。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/ss/de2.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/ss/de2.PNG)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/ss/de5.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/ss/de5.png)
 
 
 ***
@@ -115,7 +115,7 @@ xshell5:
 
 如果你是Mac苹果电脑操作系统，更简单，无需下载xshell，系统可以直接连接VPS。直接打开Terminal终端，输入：ssh root@43.45.43.21（将45.45.43.21换成你的IP），之后输入你的密码就可以登录了（输入密码的时候屏幕上不会有显示）
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/Mac.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/Mac.png)
 
 如果不能用Mac自带的终端连接的话，直接网上搜“Mac连接SSH的软件”，有很多，然后通过软件来连接vps服务器就行，具体操作方式参考windows xshell。Mac成功连接vps后剩下的操作和windows一样。
 
@@ -125,23 +125,23 @@ xshell5:
 
 下载windows xshell软件并安装后，打开软件
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/xshell11.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/xshell11.png)
 
 选择文件，新建
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/xshell12.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/xshell12.png)
 
 随便取个名字，然后把你的服务器ip填上
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/xshell13.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/xshell13.png)
 
 连接国外ip即服务器时，软件会先后提醒你输入用户名和密码，用户名默认都是root，密码是你购买的服务器系统的密码。
 
 **如果xshell连不上服务器，没有弹出让你输入用户名和密码的输入框，表明你开到的ip是一个被墙的ip，遇到这种情况，重新开新的服务器，直到能用xshell连上为止，耐心点哦！如果同一个地区开了多台服务器还是不行的话，可以换其它地区。**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/xshell14.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/xshell14.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/ss/xshell2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/ss/xshell2.png)
 
 连接成功后，会出现如上图所示，之后就可以复制粘贴代码部署了。
 
@@ -160,12 +160,12 @@ xshell5:
 
 **支持 Debian 9-13、Ubuntu 18.04-25.04 等高版本 Linux 系统，推荐 Debian/Ubuntu 系统。**
 
-**SSR 脚本（新），支持 Debian 9-13、Ubuntu 18.04-25.04 等高版本 Linux 系统，安装完成后，快捷管理命令：bash ssr-plus.sh  脚本地址：[Alvin9999/SSR-Plus](https://github.com/Alvin9999/SSR-Plus) 如果使用新脚本，请先把旧脚本卸载了。**
+**SSR 脚本（新），支持 Debian 9-13、Ubuntu 18.04-25.04 等高版本 Linux 系统，安装完成后，快捷管理命令：bash ssr-plus.sh  脚本地址：[Alvin9999-newpac-newpac/SSR-Plus](https://github.com/Alvin9999-newpac-newpac/SSR-Plus) 如果使用新脚本，请先把旧脚本卸载了。**
 
 ***
 
 ```bash
-wget -O ssr-plus.sh https://raw.githubusercontent.com/Alvin9999/SSR-Plus/main/ssr-plus.sh && chmod +x ssr-plus.sh && bash ssr-plus.sh
+wget -O ssr-plus.sh https://raw.githubusercontent.com/Alvin9999-newpac-newpac/SSR-Plus/main/ssr-plus.sh && chmod +x ssr-plus.sh && bash ssr-plus.sh
 ```
 ***
 
@@ -193,23 +193,23 @@ wget -N --no-check-certificate https://raw.githubusercontent.com/ToyoDAdoubiBack
 
 复制上面的**SSR脚本代码**到VPS服务器里，复制代码用鼠标右键的复制（整个代码一起复制，而不是分段哦！），然后在vps里面右键粘贴进去，因为ctrl+c和ctrl+v无效。接着按回车键，脚本会自动安装，以后只需要运行这个快捷命令就可以出现下图的界面进行设置，快捷管理命令为：bash ssr-plus.sh
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ssr1.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-ssr1.png)
 
 输入数字 1 安装SSR。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ssr2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-ssr2.png)
 
 端口、密码、加密方式、协议、混淆，全部回车，或者自己输入或选择想要的。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ssr3.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-ssr3.png)
 
 搭建好后，会生成SSR账号信息以及SSR链接。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ssr4.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-ssr4.png)
 
 Debian/Ubuntu系统，可以输入数字 8 来启动BBR + TCP Fast Open加速，这样就不用单独部署 BBR 加速脚本。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ssr5.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-ssr5.png)
 
 输入数字 9 可以更新脚本。
 
@@ -218,15 +218,15 @@ Debian/Ubuntu系统，可以输入数字 8 来启动BBR + TCP Fast Open加速，
 
 **高阶篇**
 
-当封锁特别厉害的时候，常规的SS/SSR配置可能已经无法满足需求，这个时候SSR节点我们可以搭建SSR+TLS+Caddy，搭建需要购买域名，可以参考这个[域名购买及设置教程](https://github.com/Alvin9999/new-pac/wiki/%E5%9F%9F%E5%90%8D%E8%B4%AD%E4%B9%B0%E6%95%99%E7%A8%8B) （有免费域名） 。如果搭建SS节点，推荐SS+插件，比如v2ray插件模式下的SS+Websocket，这个配置不用域名就可以搭建。
+当封锁特别厉害的时候，常规的SS/SSR配置可能已经无法满足需求，这个时候SSR节点我们可以搭建SSR+TLS+Caddy，搭建需要购买域名，可以参考这个[域名购买及设置教程](https://github.com/Alvin9999-newpac-newpac/fanqiang/wiki/%E5%9F%9F%E5%90%8D%E8%B4%AD%E4%B9%B0%E6%95%99%E7%A8%8B) （有免费域名） 。如果搭建SS节点，推荐SS+插件，比如v2ray插件模式下的SS+Websocket，这个配置不用域名就可以搭建。
 
-用一键搭建工具ProxySU来搭建即可，傻瓜式，很方便，[一键搭建工具ProxySU使用教程](https://github.com/Alvin9999/new-pac/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU)
+用一键搭建工具ProxySU来搭建即可，傻瓜式，很方便，[一键搭建工具ProxySU使用教程](https://github.com/Alvin9999-newpac-newpac/fanqiang/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU)
 
 示意图:
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/ssimage/ssrtls.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/ssimage/ssrtls.PNG)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/ssimage/ss-plugin2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/ssimage/ss-plugin2.png)
 
 
 ***
@@ -252,7 +252,7 @@ chmod +x tcp.sh
 
 安装完成后，脚本管理命令为：./tcp.sh
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-bbr-1.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-bbr-1.png)
 
 如果服务器系统是 **Debian** 或 **Ubuntu**，可不用安装内核，直接输入 **数字 4** 启动 **BBR 原版加速**。  
 
@@ -264,11 +264,11 @@ chmod +x tcp.sh
 
 以安装**BBR 原版加速**为例，输入加速脚本，选择数字4
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-bbr-1.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-bbr-1.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-bbr-2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-bbr-2.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-bbr-3.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-bbr-3.png)
 
 输入./tcp.sh查看最终是否启动成功。
 
@@ -276,7 +276,7 @@ chmod +x tcp.sh
 
 **注意：如果在安装内核环节出现这样一张图，注意选择NO**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/vultr/newbbr6.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/vultr/newbbr6.jpg)
 
 
 ***
@@ -295,17 +295,17 @@ Linux 客户端：[下载地址](https://d2.freessr2.xyz/Shadowsocks-Qt5-x86_64-
 
 安卓SSR 客户端：[github最新版下载](https://github.com/shadowsocksr-backup/shadowsocksr-android/releases) [github镜像下载](https://dgithub.xyz/shadowsocksr-backup/shadowsocksr-android/releases)
 
-iOS：[没有美区AppleID的翻墙教程](https://github.com/Alvin9999/new-pac/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)  [iOS注册美区Apple ID教程](https://github.com/Alvin9999/new-pac/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
+iOS：[没有美区AppleID的翻墙教程](https://github.com/Alvin9999-newpac-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6)  [iOS注册美区Apple ID教程](https://github.com/Alvin9999-newpac-newpac/fanqiang/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) 
 
 ***
 
 **有了账号后，打开SSR客户端，填上信息，这里以windows版的SSR客户端为例子**：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/PAC/demo/42.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/13.png)
 
 在对应的位置，填上服务器ip、服务器端口、密码、加密方式、协议和混淆。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/ssrdl001.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ssrdl001.jpg)
 
 启动SSR客户端后，右键SSR客户端图标，选择第一个“系统代理模式”，里面有3个子选项，选择"全局模式“，之后就可以用浏览器翻墙。
 

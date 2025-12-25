@@ -9,11 +9,11 @@
 
 试用套餐5元（5天）、月付套餐A 20元、月付套餐B 39元、月付套餐C 58元、年付套餐A 168元、年付套餐A2 218元等，[套餐购买](https://w1.v2free.cyou/auth/register?code=UsUP)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2free010.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2free010.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2free011.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2free011.png)
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/v2free012.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2free012.png)
 
 
 ***
@@ -22,16 +22,14 @@
 
 **先充值，然后购买相应的套餐，获取节点信息，复制节点或者订阅节点地址即可。**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/3.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2free4.png)
 
-**打开商店——充值进行充值，充值方式：微信、支付宝、paypal和数字货币。**
+**点击“充值余额”进行充值，充值方式：微信、支付宝、paypal和数字货币。**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/v2ray-003.PNG)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2free1.png)
 
 **购买相应的套餐后，打开“用户中心”，在“快速使用”这里可以复制订阅链接以及所有节点信息，也可以在节点列表获取单个节点信息。**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/start.png)
-
-![](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/v2fee/8.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2free2.png)
 
 有任何问题都可以发工单进行咨询或者问在线客服。

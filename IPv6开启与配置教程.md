@@ -33,20 +33,20 @@
 ### 1. 路由器IPv4上网方式为“宽带拨号上网”，IPv6选“宽带拨号上网”
 - 若路由器的上网方式为IPv4宽带拨号，且拨号成功后能正常上网，路由器的上网设置界面，如下图： 
 
-![tplink图1](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/tplink-1.png)
+![tplink图1](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/tplink-1.png)
 
 - 在“路由器管理界面→路由设置→IPv6设置”中，将IPv6功能开启，WAN口连接类型选择宽带拨号上网，并勾选“复用IPv4拨号链路”，然后点击“连接”，如下图：
 
-![tplink图2](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/tplink-2.png)
+![tplink图2](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/tplink-2.png)
 
 ### 2. 路由器IPv4上网方式为“自动获得IP地址”，IPv6选“桥模式”
 - 若路由器的上网方式为自动获得IP地址，且获取IP地址后能正常上网，路由器的上网设置界面，如下图：
 
-![tplink图3](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/tplink-3.png)
+![tplink图3](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/tplink-3.png)
 
 - 则在“路由器管理界面→路由设置→IPv6设置”中，将IPv6功能开启，WAN口连接类型选择“桥模式”，点击“保存”，如下图：
 
-![tplink图4](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/tplink-4.png)
+![tplink图4](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/tplink-4.png)
 
 资料来源：https://smb.tp-link.com.cn/service/detail_article_4739.html
 
@@ -56,9 +56,9 @@
 
 ## 二、Windows 7/8/10/11 IPv6 配置
 
-![Windows开启ipv6图1](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ipv6-1.png)
+![Windows开启ipv6图1](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-ipv6-1.png)
 
-![Windows开启ipv6图2](https://cdn.jsdelivr.net/gh/Alvin9999/pac2/softimag/2025-ipv6-2.png)
+![Windows开启ipv6图2](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025-ipv6-2.png)
 
 1. 打开 **控制面板 → 网络和共享中心 → 更改适配器设置**  
 2. 右键当前网络连接 → **属性**  
