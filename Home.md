@@ -48,9 +48,9 @@
 
 | 网址                                             | 说明                          |
 |--------------------------------------------------|-------------------------------|              
-| [https://alvin9999.com](https://alvin9999.com) |Free Air官网，长久地址，建议保存，如果被墙请翻墙打开|  
-| [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html)         | Free Air，建议保存|    
-| [https://jj5.xyz](https://jj5.xyz)         | Free Air，仅限IPV6网络访问|     
+| [https://alvin9999.com](https://alvin9999.com) |Free Air官网，独立站点，长久地址，建议保存，如果被墙请翻墙打开|  
+| [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html)         | Free Air镜像，建议保存|    
+| [https://jj5.xyz](https://jj5.xyz)         | Free Air镜像，仅限IPV6网络访问|     
 | [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | GitLab 网站，建议保存                      | 
 | [https://2github.com/Alvin9999-newpac/fanqiang/wiki](https://2github.com/Alvin9999-newpac/fanqiang/wiki) | GitHub镜像，仅限大陆地区访问 |  
 
@@ -62,24 +62,36 @@
 ⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 **IPv6 网络翻墙并未受阻**。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络，**翻墙软件也会逐步适配 IPv6**。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
 
-**北京时间 2025 年 12 月 24 日**：
-- 很遗憾，Alvin999 GitHub账号已被屏蔽，申诉未果。现已启用新的GitHub账号[Alvin9999-newpac](https://github.com/Alvin9999-newpac/fanqiang/wiki)。请多收藏一些备用网站，以备不时之需。为了确保顺利访问，建议大家多收藏一些备用网站，以防万一。
-- 大多数图片已恢复，如果还有影响使用的图片请告知。
+**北京时间 2025 年 12 月 27 日**：
+- 更新Chrome 143 集合版，更新Chrome 143集合版，更新ip更新地址、失效地址和使用说明文档，更新clash.meta、sing-box工具至最新版。
+- 更新Chrome 135 集合版，更新Chrome 143集合版，更新ip更新地址、失效地址和使用说明文档，更新clash.meta、sing-box工具至最新版。
+- 更新Chrome 109 集合版，更新Chrome 143集合版，更新ip更新地址、失效地址和使用说明文档，更新clash.meta、sing-box工具至最新版。
+- 更新Chrome 143 Quick版，更新ip更新地址、失效地址和使用说明文档，更新Quick工具至最新版。
+- 更新Chrome 135 Quick版，更新ip更新地址、失效地址和使用说明文档，更新Quick工具至最新版。
+- 更新Chrome 109 Quick版，更新ip更新地址、失效地址和使用说明文档，更新Quick工具至最新版。
+- 更新 Supermium 126 集合版，更新ip更新地址、失效地址和使用说明文档，更新clash.meta、sing-box工具至最新版。
+- 更新 Firefox 142 高内核集合版，更新ip更新地址、失效地址和使用说明文档，更新clash.meta、sing-box工具至最新版。
 
-**北京时间 2025 年 12 月 12 日**：
-- 更新Chrome 143 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
-- 更新Chrome 135 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
-- 更新Chrome 109 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
-- 更新Chrome 143 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
-- 更新Chrome 135 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
-- 更新Chrome 109 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
-- 更新 Supermium 126 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
-- 更新 Firefox 142 高内核集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
+**北京时间 2025 年 12 月 27 日**：
+- Alvin999 GitHub账号已被屏蔽，其它网站不受影响。请多收藏一些备用网站，以备不时之需。
+
 
 ---
 
 <details>
     <summary>历史更新 history（点击即可展开或收起）</summary>
+
+    - 北京时间 2025 年 12 月 12 日：
+        - 更新Chrome 143 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
+        - 更新Chrome 135 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
+        - 更新Chrome 109 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
+        - 更新Chrome 143 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
+        - 更新Chrome 135 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
+        - 更新Chrome 109 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
+        - 更新 Supermium 126 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
+        - 更新 Firefox 142 高内核集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
+
+
 
     - 北京时间 2025 年 12 月 4 日：
         - 更新Chrome 141 集合版，更新clash.meta、xray、singbox、hysteria2、mieru工具至最新版，更新使用说明文档。
@@ -106,15 +118,7 @@
         - 更新 Supermium 126 集合版，更新clash.meta、xray、singbox工具至最新版，更新使用说明文档。
         - 更新 Firefox 142 高内核集合版，更新clash.meta、xray、singbox工具至最新版，更新使用说明文档。
 
-    - 北京时间 2025 年 10 月 3 日：
-        - 更新Chrome 141 集合版，更新浏览器内核到Chrome 141，更新clash.meta、naiveproxy工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
-        - 更新Chrome 135 集合版，更新clash.meta、naiveproxy工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
-        - 更新Chrome 109 集合版，更新clash.meta工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
-        - 更新Chrome 141 Quick版，更新浏览器内核到Chrome 141，更新 Quick 工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
-        - 更新Chrome 135 Quick版，更新 Quick 工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
-        - 更新Chrome 109 Quick版，更新 Quick 工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
-        - 更新 Supermium 126 集合版，更新clash.meta工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
-        - 更新 Firefox 142 高内核集合版，更新clash.meta工具至最新版，优化软件，提高系统兼容性，增加 WebRTC Leak Shield 插件，提高安全性。
+
 
     - ......
 
@@ -127,9 +131,9 @@
 
 | 网址                                                                 | 说明                          |
 |----------------------------------------------------------------------|-------------------------------|
-| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年12月12日更新            |
-| [Supermium翻墙浏览器](https://github.com/Alvin9999-newpac/fanqiang/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年12月12日更新  |
-| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年12月12日更新  |
+| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2025年12月27日更新            |
+| [Supermium翻墙浏览器](https://github.com/Alvin9999-newpac/fanqiang/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2025年12月27日更新  |
+| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2025年12月27日更新  |
 | [IPv6开启与配置教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B) | 2025年10月26日更新  |
 | [iOS翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年12月25日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2025年8月21日更新              |
