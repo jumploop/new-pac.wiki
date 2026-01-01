@@ -46,7 +46,7 @@
 
 ***
 
-**更新时间：** 北京时间2025年12月14日12点30分
+**更新时间：** 北京时间2026年1月1日8点30分更新备用网址
 
 **节点单用户限速：** 1000kb/s
 
@@ -58,7 +58,7 @@
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/goflyway.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/goflyway.html)         | Free Air镜像，建议保存|    
 | [https://jj5.xyz/Goflyway免费账号](https://jj5.xyz/Goflyway免费账号)         | Free Air镜像，仅限IPV6网络访问|     
 | [https://gitlab.com/zhifan999/fq/-/wikis/Goflyway免费账号](https://gitlab.com/zhifan999/fq/-/wikis/Goflyway免费账号)         | GitLab 网站，建议保存                      | 
-| [https://2github.com/Alvin9999-newpac/fanqiang/wiki/Goflyway免费账号](https://2github.com/Alvin9999-newpac/fanqiang/wiki/Goflyway免费账号) | GitHub镜像，仅限大陆地区访问 |  
+| [https://3github.com/Alvin9999-newpac/fanqiang/wiki/Goflyway免费账号](https://3github.com/Alvin9999-newpac/fanqiang/wiki/Goflyway免费账号) | GitHub镜像，仅限大陆地区访问 |  
 
 
 ***

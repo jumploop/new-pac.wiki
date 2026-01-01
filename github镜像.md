@@ -1,10 +1,8 @@
-**2024年9月13日更新。仅限大陆地区访问。github镜像网站可正常显示图片以及下载内容。**
+**2026年1月1日更新。仅限大陆地区访问。GitHub镜像网站可正常显示图片以及下载内容。**
 
 ***
 
-github镜像网站1：https://2git.xyz
-
-github镜像网站2：https://lgithub.xyz
+GitHub镜像网站：https://3github.com
 
 ***
 
