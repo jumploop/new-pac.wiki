@@ -18,10 +18,6 @@
 
 - [纪录片《江油事件》](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
-- [EVP灵界追凶成真，于朦胧三退后登临仙界](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
-
-- [于朦胧托梦，EVP灵界低语，跨海死亡威胁！修行者灵界所见，黑龙吐黑气笼罩中国](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
-
 - [1989六四事件:广场备忘录-BBC News 中文](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
 
 - [天安门自焚事件真相《伪火》](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
