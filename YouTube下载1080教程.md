@@ -1,4 +1,4 @@
-**2025年11月8日更新。**
+**2026年1月19日更新。**
 
 **YouTube(油管)下载特点**：
 - 利用在线视频转换网站来解析YouTube(油管)视频地址，从而实现下载YouTube(油管)视频的目的
@@ -10,29 +10,37 @@
 
 翻墙打开视频转换网站：
 
-网站1：https://yt5s.biz/zh-cn （视频质量最高设置为2K）
+网站1：https://www.clipto.com/zh-TW/media-downloader/youtube-downloader?via=ytb  （视频质量最高设置为4k）
 
-网站2：https://yt1d.com/zh-tw （视频质量最高设置为1080p）
+网站2：https://v1.yt1s.biz/youtube-to-mp4/  （视频质量最高设置为1080p）
 
 网站3：https://en.loader.to/1/1080p-video-downloader.html  （视频质量最高设置为1440p）
 
 网站4：https://ssyoutube.online/en1/  （视频质量最高设置为4k）
 
-网站5：https://v1.yt1s.biz/youtube-to-mp4/  （视频质量最高设置为1080p）
-
-网站6：https://youtube4kdownloader.com  （视频质量最高设置为4k）
+网站5：https://youtube4kdownloader.com  （视频质量最高设置为4k）
 
 ***
 
-图文教程如下：
+**图文教程**
 
-复制视频URL地址，粘贴到转换栏里
+以https://www.clipto.com/zh-TW/media-downloader/youtube-downloader?via=ytb 为例
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb1.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download1.png)
 
-选择视频清晰度点击download下载
+在输入框粘贴想下载的youtube视频的地址
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download2.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download3.png)
+
+选择视频清晰度
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download4.png)
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/ytb-download5.png)
+
+点击下载，刚开始可能需要等待一会才会有速度
 
 ***
 
