@@ -2,12 +2,12 @@
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
+| [https://3github.com/Alvin9999-newpac/fanqiang/wiki/YouTube镜像](https://3github.com/Alvin9999-newpac/fanqiang/wiki/YouTube镜像) | GitHub镜像，仅限大陆地区访问 |                            
+| [https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像](https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像)         | GitLab 网站，建议保存                      |           
 | [https://alvin9999.com/YouTube镜像](https://alvin9999.com/YouTube镜像) |Free Air官网，独立站点，长久地址，建议保存，如果被墙请翻墙打开|  
 | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/youtube.html)         | Free Air镜像，建议保存|    
 | [https://jj5.xyz/YouTube镜像](https://jj5.xyz/YouTube镜像)         | Free Air镜像，仅限IPV6网络访问|     
-| [https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像](https://gitlab.com/zhifan999/fq/-/wikis/YouTube镜像)         | GitLab 网站，建议保存                      | 
-| [https://3github.com/Alvin9999-newpac/fanqiang/wiki/YouTube镜像](https://3github.com/Alvin9999-newpac/fanqiang/wiki/YouTube镜像) | GitHub镜像，仅限大陆地区访问 |                            
-                     
+     
                   
 
 
