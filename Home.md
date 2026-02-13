@@ -49,7 +49,7 @@
 | [https://3github.com/Alvin9999-newpac/fanqiang/wiki](https://3github.com/Alvin9999-newpac/fanqiang/wiki) | GitHub镜像，仅限大陆地区访问 |  
 | [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | GitLab 网站，建议保存                      | 
 | [https://alvin9999.com](https://alvin9999.com) |Free Air官网，独立站点，长久地址，建议保存，如果被墙请翻墙打开|  
-| [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/wiki.html)         | Free Air镜像，建议保存|    
+| [https://s3.dualstack.us-east-1.amazonaws.com/zhifan/wiki.html](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/wiki.html)         | Free Air镜像，建议保存|    
 | [https://jj5.xyz](https://jj5.xyz)         | Free Air镜像，仅限IPV6网络访问|     
 
 ***
@@ -59,6 +59,7 @@
 
 ⚠️通知：2025年8月20日凌晨 00:34–01:48（UTC+8），大陆网络发生突发性大规模异常，境外ipv4 443 端口（HTTPS 加密访问）流量在此期间一度被全面屏蔽。虽然持续时间仅一小时左右，但不少人推测这可能是长城防火墙（GFW）升级后的深夜测试演练。根据网络社区反馈，当时极端情况下 **IPv6 网络翻墙并未受阻**。考虑到未来类似大规模封锁或将成为常态，因此有必要提前做好准备：学习如何开启并使用 IPv6 网络，**翻墙软件也会逐步适配 IPv6**。 参考Windows 7/8/10/11、Linux、macOS，以及路由器的 [IPv6开启与配置教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
 
+### 祝大家新春快乐！
 
 **北京时间 2026 年 1 月 20 日**：
 - 更新Chrome 144 集合版，更新浏览器内核到Chrome 144，更新clash.meta、xray、sing-box、hysteria2、naiveproxy、mieru、shadowquic工具至最新版，优化浏览器。
@@ -141,9 +142,9 @@
 | [Mac翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年11月26日更新             |
 | [Linux系统翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/Linux%E7%B3%BB%E7%BB%9F%E7%BF%BB%E5%A2%99%E6%96%B9%E6%B3%95) | 2025年11月24日更新             |
 | [虚拟机搭建教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B) | 2025年9月6日更新             |
-| [直翻通道](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%9B%B4%E7%BF%BB%E9%80%9A%E9%81%93) | 2026年1月29日更新            |
-| [谷歌镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%B0%B7%E6%AD%8C%E9%95%9C%E5%83%8F) | 2026年1月1日更新            |
-| [YouTube镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E9%95%9C%E5%83%8F) | 2026年1月1日更新             |
+| [直翻通道](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%9B%B4%E7%BF%BB%E9%80%9A%E9%81%93) | 2026年2月13日更新            |
+| [谷歌镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%B0%B7%E6%AD%8C%E9%95%9C%E5%83%8F) | 2026年2月13日更新            |
+| [YouTube镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E9%95%9C%E5%83%8F) | 2026年2月13日更新             |
 | [平板电脑翻墙方法](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E5%B9%B3%E6%9D%BF%E7%94%B5%E8%84%91%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2023年11月6日更新             |
 | [YouTube下载1080教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E4%B8%8B%E8%BD%BD1080%E6%95%99%E7%A8%8B) | 2026年1月19日更新             |
 | [自建ss/ssr服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年12月21日更新             |
