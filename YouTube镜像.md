@@ -1,4 +1,4 @@
-**北京时间2026年1月1日08点30分更新。** 
+**北京时间2026年2月13日10点30分更新。** 
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
@@ -16,15 +16,15 @@
 
 **📺 视频推荐**
 
-- [纪录片《江油事件》](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
+- [纪录片《江油事件》](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [1989六四事件:广场备忘录-BBC News 中文](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
+- [1989六四事件:广场备忘录-BBC News 中文](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [天安门自焚事件真相《伪火》](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
+- [天安门自焚事件真相《伪火》](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [关于台湾的5大真相](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
+- [关于台湾的5大真相](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
-- [《九评》历史真相系列纪录片](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/zx.html)
+- [《九评》历史真相系列纪录片](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
 
 ***
@@ -65,15 +65,15 @@
 
 除了YouTube网站，也推荐干净世界网站，以上大多数自媒体在干净世界都有开设频道。干净世界（GanJing World）是一个整合主流媒体及自媒体的新兴综合平台，总部位于美国纽约。平台内容遵循四项原则：无暴力、无色情、无犯罪、无毒品，且重视数据安全。
 
-[干净世界镜像](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/gj.html)  
+[干净世界镜像](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/gj.html)  
 
 ***
 
 **🔗 常用镜像与导航**
 
-- [干净世界镜像](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/gj.html)  
+- [干净世界镜像](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/gj.html)  
 
-- [网站导航](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ytb.html)  
+- [网站导航](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/ytb.html)  
 
 ***
 
