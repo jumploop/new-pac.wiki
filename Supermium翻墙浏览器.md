@@ -25,15 +25,16 @@ Supermium支持Win7、Win8及更高系统。
 
 适用于Win7、Win8、Win10、Win11系统。
 
-- **2026年1月20日更新**：更新clash.meta、xray、sing-box工具至最新版，优化浏览器。
+- **2026年2月22日更新**：更新clash.meta、xray、sing-box工具至最新版，优化软件，解决个别系统打开出现闪退问题。
 
 <details>
     <summary>历史更新 history（点击展开或收起）</summary>
     <br>
+    > 2026年1月20日更新：更新clash.meta、xray、sing-box工具至最新版，优化浏览器。
+<br>
     > 2025年12月27日更新：更新ip更新地址、失效地址和使用说明文档，更新clash.meta、sing-box工具至最新版。
 <br>
     > 2025年12月12日更新：解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。<br>
-    > 2025年12月4日更新：更新clash.meta、xray、singbox工具至最新版。<br>
     > ......<br>
 </details>
 
@@ -47,18 +48,18 @@ Supermium支持Win7、Win8及更高系统。
 
 ---
 
-  - 压缩包名称：Supermium126_AllNew_2026.1.20.7z
-  - 文件大小：205.09M  
-  - SHA512：13559e4a9e81d90211210d351578cee37536b6976782172182515b7cd38f3f6afea91dd8cc747916c0030af0ad3cb317468360b9199dced64b8b88c9ccd09bcd
+  - 压缩包名称：Supermium126_AllNew_2026.2.22.7z
+  - 文件大小：192.19M  
+  - SHA512：d389d624dc4b44825c7f818aefce7e3aebfaee1ab9bcd36dc16d21357fd93d5c4b139ece31409a33945d131518dcefe5fd892c4a68f4b3eaee61b738fd6b47a7
   
 **提醒**：如被谷歌浏览器拦截，请访问 `chrome://downloads/` 找到文件并点击“保留文件”。软件本身无问题，可能因集合多款工具被误报。
 
 ---
 
 **下载链接**：
-- [国外云盘1下载](https://download.979862.xyz/Supermium126_AllNew_2026.1.20.7z)
-- [国外云盘2下载](https://download.840899.xyz/Supermium126_AllNew_2026.1.20.7z) 
-- [国外云盘3下载](https://download.186408.xyz/Supermium126_AllNew_2026.1.20.7z) 
+- [国外云盘1下载](https://download.979862.xyz/Supermium126_AllNew_2026.2.22.7z)
+- [国外云盘2下载](https://download.840899.xyz/Supermium126_AllNew_2026.2.22.7z) 
+- [国外云盘3下载](https://download.186408.xyz/Supermium126_AllNew_2026.2.22.7z) 
 
 ---
 
