@@ -25,7 +25,8 @@ Supermium支持Win7、Win8及更高系统。
 
 适用于Win7、Win8、Win10、Win11系统。
 
-- **2026年2月25日更新**：更新clash.meta、xray、sing-box工具至最新版，优化软件，解决个别系统打开出现闪退问题。
+- **2026年2月27日**：增加备用版本，如果新版闪退可尝试备用版本。
+- **2026年2月25日**：更新clash.meta、xray、sing-box工具至最新版，优化软件，解决个别系统打开出现闪退问题。
 
 <details>
     <summary>历史更新 history（点击展开或收起）</summary>
@@ -60,6 +61,7 @@ Supermium支持Win7、Win8及更高系统。
 - [国外云盘1下载](https://download.979862.xyz/Supermium126_AllNew_2026.2.25.7z)
 - [国外云盘2下载](https://download.840899.xyz/Supermium126_AllNew_2026.2.25.7z) 
 - [国外云盘3下载](https://download.186408.xyz/Supermium126_AllNew_2026.2.25.7z) 
+- 如果2月25日的版本闪退，可以使用备用版本[备用版本](https://download.186408.xyz/Supermium126_AllNew_2026.2.22.7z) 
 
 ---
 
