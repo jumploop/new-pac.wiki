@@ -73,7 +73,7 @@
 
 - [干净世界镜像](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/gj.html)  
 
-- [网站导航](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/ytb.html)  
+- [YouTube/网站导航](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/ytb.html)  
 
 ***
 
