@@ -133,7 +133,7 @@
 | [虚拟机搭建教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B) | 2025年9月6日更新             |
 | [直翻通道](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%9B%B4%E7%BF%BB%E9%80%9A%E9%81%93) | 2026年2月13日更新            |
 | [谷歌镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%B0%B7%E6%AD%8C%E9%95%9C%E5%83%8F) | 2026年2月13日更新            |
-| [YouTube镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E9%95%9C%E5%83%8F) | 2026年2月13日更新             |
+| [YouTube镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E9%95%9C%E5%83%8F) | 2026年3月2日更新             |
 | [平板电脑翻墙方法](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E5%B9%B3%E6%9D%BF%E7%94%B5%E8%84%91%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2023年11月6日更新             |
 | [YouTube下载1080教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E4%B8%8B%E8%BD%BD1080%E6%95%99%E7%A8%8B) | 2026年1月19日更新             |
 | [自建ss/ssr服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年12月21日更新             |

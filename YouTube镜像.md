@@ -1,4 +1,4 @@
-**北京时间2026年2月13日10点30分更新。** 
+**北京时间2026年3月2日更新，优化服务器，增加地址。** 
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
@@ -74,6 +74,8 @@
 - [干净世界镜像](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/gj.html)  
 
 - [YouTube/网站导航](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/ytb.html)  
+
+- [YouTube/网站导航2](https://fan.921742.xyz)  
 
 ***
 
