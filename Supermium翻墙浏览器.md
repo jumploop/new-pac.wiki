@@ -42,7 +42,7 @@ Supermium支持Win7、Win8及更高系统。
 
 **注意**：使用clash.meta、Xray、hysteria工具需安装最新版.NET Framework，[下载链接](https://dotnet.microsoft.com/zh-cn/download/dotnet-framework/net48)。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/super727-2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/superminium0304.png)
 
 **使用方法**：下载后解压，按文件夹内的《使用说明（必看）》操作。如遇问题，请根据说明更新IP。
 
