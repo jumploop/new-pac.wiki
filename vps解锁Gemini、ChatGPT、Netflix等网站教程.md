@@ -1,12 +1,22 @@
-**2025年12月21日更新。**
+**2026年3月5日更新。**
 
 ***
 
-如果你的vps搭建翻墙工具后不能访问[Netflix](https://www.netflix.com)、[ChatGPT](https://chatgpt.com)等网站，比如出现Netflix无法访问页面：
+如果你的vps搭建翻墙工具后不能访问[Gemini](https://gemini.google.com/app)、[ChatGPT](https://chatgpt.com)、[Netflix](https://www.netflix.com)等网站，比如出现Gemini提示错误或Netflix无法访问页面：
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/gemini0.png)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/netflix1.png)
 
 （如果访问YouTube出现需要登录账号才能观看视频，也可以用此方法来解决）
+
+解锁后，访问Gemini
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/gemini1.png)
+
+测试服务器为[vultr](https://www.vultr.com/?ref=7048874)洛杉矶服务器
+
+一般来说，需要原生ip才能正常访问这些受限制的网站，但原生ip的vps比较难找，且比较贵，因此我们可以借助Cloud­flare WARP来实现原生ip的功能。如果不想搭建vps，那么也可以考虑这个原生ip [V2free机场](https://github.com/Alvin9999-newpac/fanqiang/wiki/V2free%E6%9C%BA%E5%9C%BA)。
 
 ***
 
