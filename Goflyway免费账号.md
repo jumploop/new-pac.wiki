@@ -43,7 +43,7 @@
 
 ***
 
-**更新时间：** 北京时间2026年2月17日7点30分
+**更新时间：** 北京时间2026年3月15日20点30分
 
 **⚠️注意：** 禁止使用BT下载电影、滥发垃圾邮件、DDOS攻击！BT下载电影会导致服务器被投诉版权而被封！如果不能看到最新的账号信息，请清理浏览器缓存。
 
@@ -75,7 +75,7 @@
 
 **一、电脑版**
 
-Goflyway Windows图形界面客户端 [下载地址](https://d2.freessr2.xyz/Goflyway.7z)  操作方法和ss/ssr客户端类似。下载后解压出来，打开Goflyway文件夹里面的GoflywayTools.exe客户端，填写**上面最新的goflyway账号信息**后，点击“启动”按钮，浏览器代理设置成http 127.0.0.1 8100即可。
+Goflyway Windows图形界面客户端 [下载地址](https://download.979862.xyz/Goflyway.7z)  操作方法和ss/ssr客户端类似。下载后解压出来，打开Goflyway文件夹里面的GoflywayTools.exe客户端，填写**上面最新的goflyway账号信息**后，点击“启动”按钮，浏览器代理设置成http 127.0.0.1 8100即可。
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/goflyway-001.jpg)
 
