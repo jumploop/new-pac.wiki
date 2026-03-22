@@ -57,23 +57,34 @@
 
 **🔔 近期重要更新提醒**
 
-**北京时间 2026 年 3 月 1 日**：
-- 更新Chrome 145 集合版，更新浏览器内核到Chrome 145，更新clash.meta、xray、sing-box、mieru、shadowquic工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
-- 更新Chrome 135 集合版，更新clash.meta、xray、sing-box、mieru、shadowquic工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
-- 更新Chrome 109 集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
-- 更新Chrome 145 Quick版，更新浏览器内核到Chrome 145，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
-- 更新Chrome 135 Quick版，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
-- 更新Chrome 109 Quick版，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
-- 更新 Supermium 126 集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
-- 更新 Firefox 142 高内核集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
+**北京时间 2026 年 3 月 22 日**：
+- 更新Chrome 146 集合版，更新浏览器内核到Chrome 146，更新clash.meta、sing-box、mieru工具至最新版。
+- 更新Chrome 135 集合版，更新clash.meta、sing-box、mieru工具至最新版。
+- 更新Chrome 109 集合版，更新clash.meta、sing-box工具至最新版。
+- 更新Chrome 146 Quick版，更新浏览器内核到Chrome 146，更新quick工具至最新版。
+- 更新Chrome 135 Quick版，更新quick工具至最新版。
+- 更新Chrome 109 Quick版，更新quick工具至最新版。
+- 更新 Supermium 126 集合版，更新clash.meta、sing-box工具至最新版。
+- 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box工具至最新版。
 - Alvin999 GitHub账号已被屏蔽，其它网站不受影响。请多收藏一些备用网站，以备不时之需。
-
 
 
 ---
 
 <details>
     <summary>历史更新 history（点击即可展开或收起）</summary>
+
+    - 北京时间 2026 年 3 月 1日：
+        - 更新Chrome 145 集合版，更新浏览器内核到Chrome 145，更新clash.meta、xray、sing-box、mieru、shadowquic工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
+        - 更新Chrome 135 集合版，更新clash.meta、xray、sing-box、mieru、shadowquic工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
+        - 更新Chrome 109 集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
+        - 更新Chrome 145 Quick版，更新浏览器内核到Chrome 145，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
+        - 更新Chrome 135 Quick版，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
+        - 更新Chrome 109 Quick版，更新quick工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题。
+        - 更新 Supermium 126 集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
+        - 更新 Firefox 142 高内核集合版，更新clash.meta、xray、sing-box工具至最新版，增加CMD备用命令，解决个别系统打开出现闪退问题，更新部分YouTube频道失效网址。
+
+
 
     - 北京时间 2026 年 1 月 20 日：
         - 更新Chrome 144 集合版，更新浏览器内核到Chrome 144，更新clash.meta、xray、sing-box、hysteria2、naiveproxy、mieru、shadowquic工具至最新版，优化浏览器。
@@ -96,16 +107,6 @@
         - 更新 Supermium 126 集合版，更新ip更新地址、失效地址和使用说明文档，更新clash.meta、sing-box工具至最新版。
         - 更新 Firefox 142 高内核集合版，更新ip更新地址、失效地址和使用说明文档，更新clash.meta、sing-box工具至最新版。
 
-
-    - 北京时间 2025 年 12 月 12 日：
-        - 更新Chrome 143 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
-        - 更新Chrome 135 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
-        - 更新Chrome 109 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
-        - 更新Chrome 143 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
-        - 更新Chrome 135 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
-        - 更新Chrome 109 Quick版，解决个别系统打开软件出现闪退问题，优化浏览器。
-        - 更新 Supermium 126 集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
-        - 更新 Firefox 142 高内核集合版，解决个别系统打开软件出现闪退问题，优化浏览器，更新xray工具至最新版。
 
 
 
