@@ -22,6 +22,10 @@
 
 - [天安门自焚事件真相《伪火》](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
+- [江泽民留下的黑金帝国！闷声30年发了多大财？](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+
+- [中国第一家族邓小平的后人有多富？](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+
 - [关于台湾的5大真相](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
 - [《九评》历史真相系列纪录片](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
