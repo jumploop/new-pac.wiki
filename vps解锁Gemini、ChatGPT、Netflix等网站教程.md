@@ -1,4 +1,4 @@
-**2026年3月5日更新。**
+**2026年4月16日更新。**
 
 ***
 
@@ -40,27 +40,34 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 **账号充值如图**：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v0.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-12.PNG)
 
-依次点击Account——Make a payment——Alipay(支付宝)
+依次点击Dashboard——Personal Org——Make a payment
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-11.PNG)
+
+充值方式可以选择 Alipay(支付宝) 或者其它。
+
 
 **vultr改版了，最新开通服务器步骤如图**：
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v1.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-1.PNG)
 
-点击网页右上角的Deploy图标
+点击网页左下角的Quick Deploy图标
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v2.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-2.PNG)
 
-在下拉菜单中，点击Deploy New Server
+点击 Instances
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-1.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-3.PNG)
 
 服务器类型选择Shared CPU，选择服务器位置。不同的服务器位置速度会有所不同。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-2.png)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-4.PNG)
 
 选择服务器套餐。有的服务器的最低价格会不同，一般纽约等位置的价格最低，有3.5美元/月的，可根据自己的需求来选择。推荐洛杉矶服务器，延迟较低且比较稳定。注意：2.5美元/月的套餐只提供ipv6，没有ipv4。
+
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-2.png)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-3.png)
 
@@ -74,9 +81,6 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 点击图中的系统名字，会弹出具体系统版本，推荐Debian 11
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-7.png)
-
-选择ipv4，不要选择ipv6，当同时选择ipv4和ipv6时，ipv4会被禁用。
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/2025vultr-8.png)
 
@@ -84,9 +88,9 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 **完成购买后，找到系统的密码记下来，部署服务器时需要用到。vps系统的密码获取方法如下图：**
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v9.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-5.PNG)
 
-点击Products——Compute就可以看到购买的服务器列表
+点击Compute——Instances就可以看到购买的服务器列表
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v10.jpg)
 
@@ -94,9 +98,10 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 
 在服务器的最右边，点击三个点，再点击Server Details就可以看到该服务器的详细信息。
 
-![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/v12.jpg)
+![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/pac2/softimag/vultr2026-6.PNG)
 
 服务器ip和系统密码可以看到并能复制。
+
 
 **删掉服务器步骤如下图**：
 
@@ -105,6 +110,7 @@ vultr实际上是折算成小时来计费的，比如服务器是5美元1个月�
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/ss/de2.PNG)
 
 ![](https://cdn.jsdelivr.net/gh/Alvin9999-newpac/PAC/ss/de5.png)
+
 
 **第二步：部署VPS服务器**
 
