@@ -44,18 +44,6 @@
 
 ***
 
-### 🌍 翻墙后推荐网站
-
-🔍 **搜索类**：[Google](https://www.google.com)  
-📰 **新闻类**：[动态网](http://dongtaiwang.com) | [大纪元](https://www.epochtimes.com/gb) | [阿波罗新闻网](https://www.aboluowang.com) | [禁书网](https://www.bannedbook.org/bbook.php)  
-📺 **视频类**：[YouTube](https://www.youtube.com) | [干净世界](https://www.ganjing.com/zh-CN) | [新唐人电视台](https://www.ntdtv.com)  
-🌐 **社交类**：[X(推特)](https://x.com/)  
-📻 **广播电台类**：[希望之声](https://www.soundofhope.org)  
-🎨 **文化艺术类**：[神韵](https://zh-cn.shenyun.org/what-is-shen-yun) | [神韵作品](https://www.shenyuncreations.com/zh-CN)  
-📚 **百科类**：[维基百科](https://zh.wikipedia.org/wiki/Wikipedia:%E9%A6%96%E9%A1%B5)  
-🤖 **AI 类**：[ChatGPT](https://chatgpt.com/) | [DuckDuckGo-AIChat](https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat&duckai=1) | [Grok](https://grok.com/) | [Gemini](https://gemini.google.com/app) | [Copilot](https://copilot.microsoft.com/)   | [DeepAI](https://deepai.org/)
-
-
 
 **▶️ YouTube频道推荐**
 
@@ -75,17 +63,6 @@
 - [“三阿哥”的戏剧人生（上）](https://www.ntdtv.com/gb/2021/02/12/a103052600.html)
 - [“三阿哥”的戏剧人生（中）](https://www.ntdtv.com/gb/2021/02/25/a103061565.html)
 - [“三阿哥”的戏剧人生（下）](https://www.ntdtv.com/gb/2021/03/24/a103080241.html)
-
-**📺 神韵视频推荐**
-
-- [2026神韵晚会预告片](https://www.shenyuncreations.com/zh-CN/video/_video_67f730a0899c4920875572a35e7158f6/Shen-Yun-2026-Official-Trailer)
-- [神韵晚会观众反馈(2025)](https://www.shenyuncreations.com/zh-CN/video/_video_84840ca70db041bea52603b4bb464b2e/Shen-Yun-Audience-Reviews-2025)
-- [关于神韵的五个事实](https://www.shenyuncreations.com/zh-CN/video/_video_6383b459b549440897914760fe302331/5-Things-About-Shen-Yun-You-Probably-Didnt-Know?pid=up-next)
-- [如何炼就神韵制作部](https://www.shenyuncreations.com/zh-CN/video/_video_a81c6d107bc242299e1779afb3f2ae9e/What-Does-It-Take-to-be-a-Shen-Yun-Production-Member?pid=p_QN0mwWlwQQWV&view=)
-- [神韵领舞演员专访-王琛](https://www.shenyuncreations.com/zh-CN/video/_video_83840b81df8a4aaeae36addd762cd715/Meet-Principal-Dancer-Angelia-Wang?pid=p_Q3bw9EA4TyKu&view=)
-- [神韵艺术团简介](https://www.shenyuncreations.com/zh-CN/video/_video_98e3a94cfcda495e9364572c3481f938/Shen-Yun-Performing-Arts-Intro?pid=up-next)
-- [神韵艺术家的摇篮—飞天大学剪影](https://www.shenyuncreations.com/zh-CN/video/_video_d02cce6f428843d3bafa1acf596d6f22/Student-Life-at-Fei-Tian-College?pid=p_EVJnxzchTYmh&view=)
-
 
 ***
 
