@@ -47,7 +47,7 @@
 
 ***
 
-**更新时间：** 北京时间2026年5月29日16点00分更新节点3。
+**更新时间：** 北京时间2026年6月3日8点00分更新节点3
 
 **⚠️注意：** SSR和SS是比较老的一种协议，可能安全性不强，建议更换为[免费v2ray账号](https://github.com/Alvin9999-newpac/fanqiang/wiki/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7)
 
@@ -73,11 +73,9 @@
 
 **🚀 节点1（SSR）**
 
-使用IPv6节点，本地网络需要开启IPv6支持。手机的电话卡流量通常自带IPv6网络，可以使用IPv6地址。手机可以通过热点功能将IPv6网络共享给电脑，这样电脑也能连接到IPv6网络。如果希望电脑自动启用宽带的IPv6网络，请参考相关的[IPv6开启与配置教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B)。
-
 | 节点  | 地址                      | 端口 | 密码             | 加密方式 | 协议          | 混淆                     |
 |-------|---------------------------|------|------------------|----------|---------------|--------------------------|
-| IPv6/IPv4 节点 | ssr2.762988.xyz          | 33336| dongtaiwang.com  | chacha20-ietf     | auth_chain_a  | tls1.2_ticket_auth                    |
+| IPv4 节点 | ssr2.762988.xyz          | 33336| dongtaiwang.com  | chacha20-ietf     | auth_chain_a  | tls1.2_ticket_auth                    |
 
 **SSR节点链接**
 
@@ -107,11 +105,11 @@ ss://YWVzLTI1Ni1nY206Z2l0aHViLmNvbS9BbHZpbjk5OTktbmV3cGFjL2ZhbnFpYW5n@[2a02:6ea0
 
 | 节点参数               | 参数值                              |
 |--------------------|-----------------------------------|
-| Address（地址）    | 2001:bc8:32d7:302::10|
-| Port（端口）       | 43115|
+| Address（地址）    | 62.210.26.173 |
+| Port（端口）       | 64772|
 | Password（密码）     | github.com/Alvin9999-newpac/fanqiang |
 | TLS（传输层安全）   | tls                           |
-| SNI (serverName)   | www.microsoft.com               |
+| SNI (serverName)   | bing.com               |
 | Alpn | h3                            |
 | AllowInsecure （跳过证书验证） | true|
 
@@ -119,7 +117,7 @@ ss://YWVzLTI1Ni1nY206Z2l0aHViLmNvbS9BbHZpbjk5OTktbmV3cGFjL2ZhbnFpYW5n@[2a02:6ea0
 **节点3（hysteria2）一键导入链接**
 
 ```bash
-hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@[2001:bc8:32d7:302::10]:43115?sni=www.microsoft.com&insecure=1#hysteria2%E8%8A%82%E7%82%B9
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.26.173:64772?sni=bing.com&insecure=1#hysteria2-ipv4-2
 ```
 
 **如果想搭建自己的ss/ssr节点，参考[自建ss/ssr服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B)。或者考虑[付费ss账号](https://github.com/Alvin9999-newpac/fanqiang/wiki/V2free%E6%9C%BA%E5%9C%BA) 或搬瓦工付费ss/ssr账号-[Just My Socks](https://github.com/Alvin9999-newpac/fanqiang/wiki/Just-My-Socks)。**
