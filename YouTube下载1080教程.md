@@ -1,4 +1,4 @@
-**2026年1月19日更新。**
+**2026年6月19日更新。**
 
 **YouTube(油管)下载特点**：
 - 利用在线视频转换网站来解析YouTube(油管)视频地址，从而实现下载YouTube(油管)视频的目的
@@ -18,7 +18,6 @@
 
 网站4：https://ssyoutube.online/en1/  （视频质量最高设置为4k）
 
-网站5：https://youtube4kdownloader.com  （视频质量最高设置为4k）
 
 ***
 

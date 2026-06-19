@@ -135,7 +135,7 @@
 | [谷歌镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%B0%B7%E6%AD%8C%E9%95%9C%E5%83%8F) | 2026年3月10日更新            |
 | [YouTube镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E9%95%9C%E5%83%8F) | 2026年3月5日更新             |
 | [平板电脑翻墙方法](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E5%B9%B3%E6%9D%BF%E7%94%B5%E8%84%91%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2023年11月6日更新             |
-| [YouTube下载1080教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E4%B8%8B%E8%BD%BD1080%E6%95%99%E7%A8%8B) | 2026年1月19日更新             |
+| [YouTube下载1080教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/YouTube%E4%B8%8B%E8%BD%BD1080%E6%95%99%E7%A8%8B) | 2026年6月19日更新             |
 | [自建ss/ssr服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAss%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2026年4月16日更新             |
 | [自建hysteria服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAhysteria%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2026年4月16日更新             |
 | [自建v2ray服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAv2ray%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2026年4月16日更新             |
