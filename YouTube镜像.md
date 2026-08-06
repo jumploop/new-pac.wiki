@@ -46,13 +46,6 @@
 
 - 请在 App Store 商店下载。
 
-**💻 电脑版下载**
-
-- [Windows谷歌136](https://edgedl.me.gvt1.com/edgedl/release2/chrome/mjku4bnxbbbb6a7tn4n2lxpzaa_136.0.7103.49/136.0.7103.49_chrome_installer.exe)（需 Win 10/11 系统 ）
-
-- [Windows谷歌109](https://edgedl.me.gvt1.com/edgedl/release2/chrome/acihtkcueyye3ymoj2afvv7ulzxa_109.0.5414.120/109.0.5414.120_chrome_installer.exe)（需 Win 7/8 系统 ）
-
-- [Mac谷歌136](https://edgedl.me.gvt1.com/edgedl/release2/chrome/dz4uae22obgiqcnhey5k6wspvu_136.0.7103.49/GoogleChrome-136.0.7103.49.dmg)（ARM64 / X64 通用 ）
 
 ***
 
