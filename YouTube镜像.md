@@ -1,4 +1,4 @@
-**北京时间2026年8月23日更新。** 
+**北京时间2026年8月28日更新。** 
 
 | 备用网址 | 描述 |
 |---------------------|-------------------------------------------|
@@ -63,7 +63,6 @@
 
 - [YouTube/网站导航](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/ytb.html)  
 
-- [YouTube/网站导航2](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/ytb2.html)  
 
 ***
 
