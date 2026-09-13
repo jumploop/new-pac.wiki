@@ -59,21 +59,30 @@
 
 **🔔 近期重要更新提醒**
 
-**北京时间 2026 年 7 月 15 日**：
-- 更新Chrome 150 集合版，更新浏览器内核到Chrome 150，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
-- 更新Chrome 135 集合版，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
-- 更新Chrome 109 集合版，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
-- 更新Chrome 150 Quick版，更新浏览器内核到Chrome 149，更新quick工具至最新版。
+**北京时间 2026 年 9 月 12 日**：
+- 更新Chrome 153 集合版，更新浏览器内核到Chrome 153，更新clash.meta、hysteria2、sing-box、mieru、shadowquic工具至最新版。
+- 更新Chrome 135 集合版，更新clash.meta、hysteria2、sing-box、mieru、shadowquic工具至最新版。
+- 更新Chrome 109 集合版，更新clash.meta、sing-box工具至最新版。
+- 更新Chrome 153 Quick版，更新浏览器内核到Chrome 153，更新quick工具至最新版。
 - 更新Chrome 135 Quick版，更新quick工具至最新版。
 - 更新Chrome 109 Quick版，更新quick工具至最新版。
-- 更新 Supermium 126 集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
-- 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
+- 更新 Supermium 126 集合版，更新clash.meta、sing-box工具至最新版。
+- 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box工具至最新版。
 - Alvin999 GitHub账号已被屏蔽，其它网站不受影响。请多收藏一些备用网站，以备不时之需。
 
 ---
 
 <details>
     <summary>历史更新 history（点击即可展开或收起）</summary>
+    - 北京时间 2026 年 7 月 15 日：
+        - 更新Chrome 150 集合版，更新浏览器内核到Chrome 150，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
+        - 更新Chrome 135 集合版，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
+        - 更新Chrome 109 集合版，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
+        - 更新Chrome 150 Quick版，更新浏览器内核到Chrome 150，更新quick工具至最新版。
+        - 更新Chrome 135 Quick版，更新quick工具至最新版。
+        - 更新Chrome 109 Quick版，更新quick工具至最新版。
+        - 更新 Supermium 126 集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
+        - 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
 
     - 北京时间 2026 年 6 月 18 日：
         - 更新Chrome 149 集合版，更新浏览器内核到Chrome 149，更新clash.meta、hysteria2、sing-box、naiveproxy、mieru、shadowquic工具至最新版，更新ip更新地址。
@@ -96,17 +105,6 @@
         - 更新 Firefox 142 高内核集合版，更新clash.meta、sing-box、hysteria2、mieru工具至最新版。
 
 
-    - 北京时间 2026 年 4 月 12 日：
-        - 更新Chrome 147 集合版，更新浏览器内核到Chrome 147，更新clash.meta、xray、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
-        - 更新Chrome 135 集合版，更新clash.meta、xray、hysteria2、sing-box、naiveproxy、mieru工具至最新版。
-        - 更新Chrome 109 集合版，更新clash.meta、xray、sing-box工具至最新版，重新编译hysteria2、mieru工具提高对win7系统的兼容性，增加juicity工具。
-        - 更新Chrome 147 Quick版，更新浏览器内核到Chrome 147，更新quick工具至最新版。
-        - 更新Chrome 135 Quick版，更新quick工具至最新版。
-        - 更新Chrome 109 Quick版，更新quick工具至最新版。
-        - 更新 Supermium 126 集合版，更新clash.meta、xray、sing-box工具至最新版，重新编译hysteria2、mieru工具提高对win7系统的兼容性，增加juicity工具。
-        - 更新 Firefox 142 高内核集合版，更新clash.meta、xray、sing-box工具至最新版，重新编译hysteria2、mieru工具提高对win7系统的兼容性，增加juicity工具。
-
-
 
 
 
@@ -122,9 +120,9 @@
 
 | 网址                                                                 | 说明                          |
 |----------------------------------------------------------------------|-------------------------------|
-| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2026年7月17日更新            |
-| [Supermium翻墙浏览器](https://github.com/Alvin9999-newpac/fanqiang/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2026年7月15日更新  |
-| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2026年7月15日更新  |
+| [谷歌翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88/) | 2026年9月12日更新            |
+| [Supermium翻墙浏览器](https://github.com/Alvin9999-newpac/fanqiang/wiki/Supermium%E7%BF%BB%E5%A2%99%E6%B5%8F%E8%A7%88%E5%99%A8) | 2026年9月12日更新  |
+| [火狐翻墙浏览器高内核版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%81%AB%E7%8B%90%E9%AB%98%E5%86%85%E6%A0%B8%E7%89%88) | 2026年9月12日更新  |
 | [IPv6开启与配置教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B) | 2025年10月26日更新  |
 | [iOS翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2026年8月22日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2025年8月21日更新              |
