@@ -48,7 +48,6 @@
 
 | 网址                                             | 说明                          |
 |--------------------------------------------------|-------------------------------|              
-| [https://5github.com/Alvin9999-newpac/fanqiang/wiki](https://5github.com/Alvin9999-newpac/fanqiang/wiki) | GitHub镜像，仅限大陆地区访问 |  
 | [https://gitlab.com/zhifan999/fq/-/wikis](https://gitlab.com/zhifan999/fq/-/wikis)         | GitLab 网站，建议保存                      | 
 | [https://alvin9999.com](https://alvin9999.com) |Free Air官网，独立站点，长久地址，建议保存，如果被墙请翻墙打开|  
 | [https://s3.dualstack.us-east-1.amazonaws.com/zhifan/wiki.html](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/wiki.html)         | Free Air镜像，建议保存|    
@@ -57,6 +56,10 @@
 
 
 **🔔 近期重要更新提醒**
+
+**北京时间 2026 年 11 月 1 日**：
+- 【更新 IP 的正确方法】：先关闭当前工具和它自动打开的所有浏览器窗口，免得旧窗口还在用原来的 IP 和代理模式，然后再打开新工具获取新 IP。
+
 
 **北京时间 2026 年 9 月 12 日**：
 - 更新Chrome 153 集合版，更新浏览器内核到Chrome 153，更新clash.meta、hysteria2、sing-box、mieru、shadowquic工具至最新版。
