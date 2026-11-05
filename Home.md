@@ -128,7 +128,7 @@
 | [IPv6开启与配置教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/IPv6%E5%BC%80%E5%90%AF%E4%B8%8E%E9%85%8D%E7%BD%AE%E6%95%99%E7%A8%8B) | 2025年10月26日更新  |
 | [iOS翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2026年10月28日更新            |
 | [iOS注册美区Apple ID教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/iOS%E6%B3%A8%E5%86%8C%E7%BE%8E%E5%8C%BAApple-ID%E6%95%99%E7%A8%8B) | 2025年8月21日更新              |
-| [安卓手机版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2026年11月3日更新            |
+| [安卓手机版](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E5%AE%89%E5%8D%93%E6%89%8B%E6%9C%BA%E7%89%88) | 2026年11月5日更新            |
 | [Mac翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91MAC%E7%BF%BB%E5%A2%99%E8%BD%AF%E4%BB%B6) | 2025年11月26日更新             |
 | [Linux系统翻墙软件](https://github.com/Alvin9999-newpac/fanqiang/wiki/Linux%E7%B3%BB%E7%BB%9F%E7%BF%BB%E5%A2%99%E6%96%B9%E6%B3%95) | 2026年3月27日更新             |
 | [虚拟机搭建教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%90%AD%E5%BB%BA%E6%95%99%E7%A8%8B) | 2025年9月6日更新             |
@@ -144,7 +144,7 @@
 | [vps解锁Gemini、ChatGPT、Netflix等网站教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/vps%E8%A7%A3%E9%94%81Gemini%E3%80%81ChatGPT%E3%80%81Netflix%E7%AD%89%E7%BD%91%E7%AB%99%E6%95%99%E7%A8%8B) | 2026年4月16日更新             |
 | [自建trojan服务器教程](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E5%BB%BAtrojan%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%95%99%E7%A8%8B) | 2025年12月21日更新             |
 | [一键搭建科学上网工具ProxySU](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E4%B8%80%E9%94%AE%E6%90%AD%E5%BB%BA%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E5%B7%A5%E5%85%B7ProxySU) | 2026年4月16日更新             |
-| [自由门和无界](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E7%94%B1%E9%97%A8%E5%92%8C%E6%97%A0%E7%95%8C) | 2026年1月20日更新             |
+| [自由门和无界](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E8%87%AA%E7%94%B1%E9%97%A8%E5%92%8C%E6%97%A0%E7%95%8C) | 2026年11月5日更新             |
 | [Github镜像](https://github.com/Alvin9999-newpac/fanqiang/wiki/github%E9%95%9C%E5%83%8F) | 2026年4月13日更新           |
 | [翻墙后看什么](https://github.com/Alvin9999-newpac/fanqiang/wiki/%E7%BF%BB%E5%A2%99%E5%90%8E%E7%9C%8B%E4%BB%80%E4%B9%88) | 2025年11月22日更新           |
 
